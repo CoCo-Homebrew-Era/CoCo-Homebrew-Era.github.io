@@ -1,0 +1,43 @@
+---
+import '../styles/site.css';
+import { url, REPO_URL } from '../lib/url';
+
+interface Props { title?: string; description?: string }
+const { title, description = 'A catalogue and news site for Tandy Color Computer projects made after Tandy left the market in 1991.' } = Astro.props;
+const fullTitle = title ? `${title} · CoCo Homebrew Era` : 'CoCo Homebrew Era';
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <link rel="alternate" type="application/rss+xml" title="CoCo Homebrew Era news" href={url('/rss.xml')} />
+    <link rel="icon" href={url('/favicon.svg')} type="image/svg+xml" />
+  </head>
+  <body>
+    <header class="masthead">
+      <div class="wrap">
+        <a class="brand" href={url('/')}>
+          <span class="screen">COCO HOMEBREW ERA</span>
+        </a>
+        <nav>
+          <a href={url('/')}>Catalogue</a>
+          <a href={url('/news/')}>News</a>
+          <a href={url('/about/')}>About</a>
+          <a href={url('/rss.xml')}>RSS</a>
+        </nav>
+      </div>
+    </header>
+    <main class="wrap">
+      <slot />
+    </main>
+    <footer class="wrap">
+      <p>
+        Community catalogue of Color Computer projects since 1991.
+        Spotted a mistake or a missing project? <a href={`${REPO_URL}/issues/new/choose`}>Tell us on GitHub</a>.
+      </p>
+    </footer>
+  </body>
+</html>

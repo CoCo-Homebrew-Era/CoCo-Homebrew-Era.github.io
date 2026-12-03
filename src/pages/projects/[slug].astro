@@ -1,0 +1,65 @@
+---
+import Base from '../../layouts/Base.astro';
+import { getCollection, render } from 'astro:content';
+import { url, statusClass, REPO_URL } from '../../lib/url';
+
+export async function getStaticPaths() {
+  const projects = await getCollection('projects');
+  return projects.map((p) => ({ params: { slug: p.id }, props: { project: p } }));
+}
+
+const { project } = Astro.props;
+const d = project.data;
+const { Content } = await render(project);
+const hasBody = (project.body ?? '').replace(/<!--[\s\S]*?-->/g, '').trim().length > 0;
+const related = (await getCollection('news'))
+  .filter((n) => n.data.projects.includes(project.id))
+  .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
+const editUrl = `${REPO_URL}/edit/main/src/content/projects/${project.id}.md`;
+const correctionUrl = `${REPO_URL}/issues/new?template=correction.yml&title=${encodeURIComponent('Correction: ' + d.name)}`;
+const yearText = d.year ? (d.yearConfidence === 'approx.' ? `c. ${d.year}` : String(d.year)) : 'Unknown';
+---
+<Base title={d.name} description={d.description}>
+  <p><a href={url('/')}>← Catalogue</a></p>
+  <h1>{d.name}</h1>
+  <p class="lede">{d.description}</p>
+
+  <dl class="facts">
+    <dt>Status</dt><dd><span class={`status ${statusClass(d.status)}`}>{d.status}</span></dd>
+    <dt>Category</dt><dd>{d.category} ({d.type})</dd>
+    <dt>Maker</dt><dd>{d.maker ?? 'Unknown'}</dd>
+    <dt>First released</dt><dd>{yearText}{d.yearConfidence !== 'confirmed' && d.year ? ' (approximate)' : ''}{d.yearNote && <span class="approx"> — {d.yearNote}</span>}</dd>
+    {d.cocopedia && d.cocopedia !== 'Not checked' && <><dt>CoCopedia</dt><dd>{d.cocopedia}</dd></>}
+    {d.cca && d.cca !== 'Not checked' && <><dt>Color Computer Archive</dt><dd>{d.cca}</dd></>}
+    {d.boyle && !['n/a','Not checked'].includes(d.boyle) && <><dt>Curtis Boyle's game list</dt><dd>{d.boyle}</dd></>}
+  </dl>
+
+  {hasBody ? <Content /> : (
+    <p class="notice">
+      No write-up yet. If you know this project, <a href={editUrl}>add one on GitHub</a> or <a href={correctionUrl}>send us the details</a>.
+    </p>
+  )}
+
+  {related.length > 0 && (
+    <>
+      <h2>News</h2>
+      <ul class="post-list">
+        {related.map((n) => (
+          <li>
+            <time datetime={n.data.date.toISOString()}>{n.data.date.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' })}</time>
+            <a href={url(`/news/${n.id}/`)}>{n.data.title}</a>
+          </li>
+        ))}
+      </ul>
+    </>
+  )}
+
+  <h2>Sources</h2>
+  {d.sources.length > 0 ? (
+    <ul>{d.sources.map((s) => <li><a href={s}>{s}</a></li>)}</ul>
+  ) : (
+    <p>None linked yet.</p>
+  )}
+
+  <p class="edit"><a href={editUrl}>Edit this page</a> · <a href={correctionUrl}>Report a correction</a></p>
+</Base>

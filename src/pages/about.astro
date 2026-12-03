@@ -1,0 +1,45 @@
+---
+import Base from '../layouts/Base.astro';
+import { url, REPO_URL } from '../lib/url';
+---
+<Base title="About">
+  <h1>About this site</h1>
+  <p class="lede">
+    CoCo Homebrew Era tracks projects for the Tandy Color Computer (CoCo 1, 2 and 3) made after Tandy discontinued the line in 1991.
+  </p>
+
+  <h2>What's here</h2>
+  <p>
+    Each project gets one page that says who made it, when it first appeared, and whether you can still get it.
+    Pages link out to the sources they're based on. This site is a companion to the community's existing references, not a replacement:
+  </p>
+  <ul>
+    <li><a href="https://www.cocopedia.com/">CoCopedia</a>, the community wiki</li>
+    <li><a href="https://colorcomputerarchive.com/">Color Computer Archive</a>, the software and documentation archive</li>
+    <li><a href="https://lcurtisboyle.com/nitros9/coco_game_list.html">L. Curtis Boyle's CoCo game list</a></li>
+  </ul>
+
+  <h2>How sure are the dates?</h2>
+  <p>
+    A plain year is confirmed by a source. "c. 2019" means approximate: for example the year it was first mentioned,
+    or the year it was added to the archive. Every project page says where its date came from.
+  </p>
+
+  <h2>Status</h2>
+  <ul>
+    <li><span class="status status-active">Active</span> still developed, updated or sold</li>
+    <li><span class="status status-available">Available</span> finished and still obtainable</li>
+    <li><span class="status status-announced">Announced</span> revealed but not shipping yet</li>
+    <li><span class="status status-discontinued">Discontinued</span> no longer made or supported</li>
+    <li><span class="status status-never-released">Never released</span> proposals that didn't ship</li>
+    <li><span class="status status-unknown">Unknown</span> we don't know yet</li>
+  </ul>
+
+  <h2>Help out</h2>
+  <p>
+    Makers and users are welcome to fix their own entries. <a href={`${REPO_URL}/issues/new/choose`}>Open an issue</a>
+    to add a project, report a correction or send a news tip, or edit the Markdown files directly
+    in the <a href={REPO_URL}>GitHub repository</a>.
+  </p>
+  <p><a href={url('/')}>Back to the catalogue</a></p>
+</Base>

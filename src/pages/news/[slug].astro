@@ -1,0 +1,29 @@
+---
+import Base from '../../layouts/Base.astro';
+import { getCollection, getEntry, render } from 'astro:content';
+import { url } from '../../lib/url';
+
+export async function getStaticPaths() {
+  const posts = await getCollection('news');
+  return posts.map((p) => ({ params: { slug: p.id }, props: { post: p } }));
+}
+
+const { post } = Astro.props;
+const { Content } = await render(post);
+const projects = (await Promise.all(post.data.projects.map((id) => getEntry('projects', id)))).filter(Boolean);
+---
+<Base title={post.data.title} description={post.data.summary}>
+  <p><a href={url('/news/')}>← News</a></p>
+  <h1>{post.data.title}</h1>
+  <p class="approx"><time datetime={post.data.date.toISOString()}>{post.data.date.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' })}</time></p>
+  <Content />
+  {projects.length > 0 && (
+    <p class="tags">Projects: {projects.map((p) => <a href={url(`/projects/${p!.id}/`)}>{p!.data.name}</a>)}</p>
+  )}
+  {post.data.sources.length > 0 && (
+    <>
+      <h2>Sources</h2>
+      <ul>{post.data.sources.map((s) => <li><a href={s}>{s}</a></li>)}</ul>
+    </>
+  )}
+</Base>

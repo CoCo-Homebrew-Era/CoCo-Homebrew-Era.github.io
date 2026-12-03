@@ -1,0 +1,33 @@
+name: Add a project
+description: Suggest a CoCo project that isn't in the catalogue yet.
+title: "New project: "
+labels: [new-project]
+body:
+  - type: input
+    id: name
+    attributes: { label: Project name }
+    validations: { required: true }
+  - type: dropdown
+    id: type
+    attributes:
+      label: Type
+      options: [Hardware, Software]
+    validations: { required: true }
+  - type: input
+    id: maker
+    attributes: { label: Maker, description: Person, group or company behind it }
+  - type: input
+    id: year
+    attributes: { label: Year first released, description: "Say if it's approximate" }
+  - type: dropdown
+    id: status
+    attributes:
+      label: Status
+      options: [Active, Available, Announced, Discontinued, Never released, Unknown]
+  - type: textarea
+    id: description
+    attributes: { label: What is it?, description: One or two sentences }
+    validations: { required: true }
+  - type: textarea
+    id: sources
+    attributes: { label: Links, description: "Project page, GitHub, forum thread, store page — one per line" }

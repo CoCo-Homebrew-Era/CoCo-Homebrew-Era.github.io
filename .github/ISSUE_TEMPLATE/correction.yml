@@ -1,0 +1,16 @@
+name: Report a correction
+description: Something on a project page is wrong or out of date.
+title: "Correction: "
+labels: [correction]
+body:
+  - type: input
+    id: project
+    attributes: { label: Which project?, description: Name or page link }
+    validations: { required: true }
+  - type: textarea
+    id: wrong
+    attributes: { label: What's wrong, and what should it say? }
+    validations: { required: true }
+  - type: textarea
+    id: source
+    attributes: { label: How do you know?, description: "A link, or 'I'm the maker' is fine" }
