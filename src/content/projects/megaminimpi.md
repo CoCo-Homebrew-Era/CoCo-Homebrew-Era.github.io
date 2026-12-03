@@ -16,4 +16,11 @@ sources:
   - "https://exileinparadise.com/tandy_color_computer:mega_mini_multi-pak_interface"
 ---
 
-<!-- Write-up goes here. Keep it factual and link your sources above. -->
+The MEGA mini MPI is Ed Snider's ("Zippster") replacement for Tandy's Multi-Pak Interface, the box that lets a CoCo use several cartridges at once. It provides:
+
+- four cartridge slots
+- a Yamaha OPL3 (YMF262) FM synthesizer, compatible with AdLib Gold 1000 software; OPL2 (YM3812) chips are supported too
+- two high-speed 16550-type serial ports (UARTs), with a USB dongle available
+- software control over which cartridge's sound reaches the CoCo, plus interrupt control
+
+It was on sale by mid-2021, when the Glenside club newsletter ran a feature on programming its FM sound, and early batches sold out. Community tools include an OPL3 composer from Snider and a VGM music player for OS-9 by Todd Wallace.

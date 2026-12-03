@@ -15,4 +15,4 @@ sources:
   - "https://github.com/n6il/pyDriveWire"
 ---
 
-<!-- Write-up goes here. Keep it factual and link your sources above. -->
+PyDriveWire is Mike Furman's [DriveWire](../drivewire/) server, written in Python. It's one of several independent servers that grew up alongside the original DriveWire 3 and Aaron Wolfe's Java DriveWire 4. Versions 0.5b and 0.5c came out in April 2020. The official DriveWire repository lists it as a server implementation.

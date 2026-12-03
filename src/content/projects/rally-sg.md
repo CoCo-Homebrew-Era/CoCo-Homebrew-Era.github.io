@@ -15,4 +15,6 @@ sources:
   - "https://www.cocopedia.com/wiki/Nickolas_Marentes"
 ---
 
-<!-- Write-up goes here. Keep it factual and link your sources above. -->
+Rally-SG is Nick Marentes' take on Namco's arcade game Rally-X, released in July 2020. As the "SG" suggests, it uses the CoCo's semigraphics modes, the block-graphics character modes that every CoCo can display. It runs on the CoCo 1, 2 and 3 and on the Dragon, and needs 64K.
+
+Marentes has been writing CoCo games since the 1980s. Recent releases include GunStar (2020, for a CoCo 3 with 512K and a 6309), Pipes (2020) and a free update of [Neutroid](../neutroid-2-015/).

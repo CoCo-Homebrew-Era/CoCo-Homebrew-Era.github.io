@@ -16,4 +16,15 @@ sources:
   - "https://www.vintageisthenewold.com/game-master-cartridge-enables-better-games-for-coco"
 ---
 
-<!-- Write-up goes here. Keep it factual and link your sources above. -->
+The Game Master Cartridge (GMC) is John Linville's game-cartridge platform for the Color Computer. It was previewed in the Glenside club newsletter in winter 2017; CoCopedia dates it to February 2018.
+
+A normal CoCo 1 or 2 game cartridge holds about 16K. The GMC raises that to nearly 64K of flash ROM through bank switching. It also adds a Texas Instruments SN76489 sound chip, so games get proper multi-voice music and sound effects. Programs running from a cartridge can also use the CoCo 1 and 2's faster clock speed. Most people get GMC hardware built into a game cartridge, not as a standalone device. The idea was bigger, better cartridge games for a small increase in price.
+
+Games and tools that use the GMC include:
+
+- Linville's own Fahrfall: Master Edition and Pandemic Edition
+- Ciaran Anscomb's Dunjunz and Blockdown
+- Sheldon MacDonald's [Treasure Island Defense](../treasure-island-defense/)
+- a CoCo chiptunes player
+
+[XRoar](../xroar/) emulates the GMC, sound chip included.

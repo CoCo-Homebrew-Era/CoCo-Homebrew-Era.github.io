@@ -15,4 +15,12 @@ sources:
   - "https://misterfpga.org/viewtopic.php?p=40366"
 ---
 
-<!-- Write-up goes here. Keep it factual and link your sources above. -->
+MiSTer is a popular open FPGA platform that recreates many computers and consoles, and the Color Computer 3 is one of them. Roger Taylor had a CoCo 3 port on MiSTer by 2019, which he then moved to the older [MiST](../mist-mistica-coco-3/) board.
+
+The CoCo 3 core distributed with MiSTer today was released in December 2021 by Stan Hodge. It descends from Gary Becker's [CoCo3FPGA](../coco3fpga/) and needs MiSTer's SDRAM add-on. Hodge keeps improving it:
+
+- early 2022 releases made [CoCoSDC](../cocosdc/) emulation run reliably at the 7.16 MHz turbo speed
+- they also added a [GIME-X](../gime-x/)-compatible turbo interface with 2.68 MHz and 9.54 MHz modes
+- later updates, including in 2024, refined cycle-accurate 6809 timing
+
+A separate MiSTer core covers the CoCo 1 and 2.

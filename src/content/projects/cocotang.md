@@ -16,4 +16,13 @@ sources:
   - "https://www.hackster.io/news/it-s-never-too-late-to-upgrade-your-coco-5e4d6831bf15"
 ---
 
-<!-- Write-up goes here. Keep it factual and link your sources above. -->
+CoCoTANG is Felipe Antoniosi's open-source upgrade that gives the Color Computer 1 and 2 the abilities of a CoCo 3. Tandy never offered CoCo 1 and 2 owners an upgrade path; getting CoCo 3 features meant buying a new computer.
+
+The board is built around a Tang Nano 20K FPGA. It isn't an emulator: the CoCo's own MC6809E processor and motherboard PIAs keep running. The FPGA takes over the GIME video and memory system, adding:
+
+- CoCo 3 graphics modes
+- up to 8 MB of RAM
+- HDMI and analog video output
+- an SD-card-backed IDE interface compatible with the [Glenside IDE controller](../glenside-ide-controller/)
+
+The project is a set of boards: a main board carrying the CPU and FPGA, daughterboards for the two PIAs, adapter boards for the 74LS138 decoders, optional component/RGB and composite/S-Video output boards, and an optional HDB-DOS ROM cartridge. KiCad files, FPGA sources, manufacturing files and a bill of materials are all in the GitHub repository. Hackster covered the project in December 2026.

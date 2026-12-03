@@ -13,6 +13,9 @@ cca: "Yes"
 boyle: "Yes"
 sources:
   - "https://lcurtisboyle.com/nitros9/defender.html"
+  - "https://forums.atariage.com/topic/325313-coco-3-defender-port-from-arcade-source-now-available/"
 ---
 
-<!-- Write-up goes here. Keep it factual and link your sources above. -->
+Glen Hewlett's CoCo 3 version of Williams' 1981 arcade game Defender came out in September 2021, a month after his [Joust](../joust-coco-3/) conversion. Like Joust, it starts from the original 6809 arcade code.
+
+Defender was the harder job: the screen gets much busier and there are more sound effects, so the game takes two disks. Hewlett recreated the arcade sound hardware with the GIME's programmable timer interrupts and raw sound samples. It needs a CoCo 3 with expanded memory.

@@ -15,4 +15,6 @@ sources:
   - "https://www.cocopedia.com/wiki/CoCo-X"
 ---
 
-<!-- Write-up goes here. Keep it factual and link your sources above. -->
+CoCo-X was Gary Becker's 2013 plan to turn his [CoCo3FPGA](../coco3fpga/) design into a production replacement motherboard for the CoCo 3, funded through Kickstarter. The campaign launched in spring 2013 but didn't reach its goal, so no CoCo-X boards were made.
+
+It still mattered: the campaign brought a lot of new attention to CoCo3FPGA, and more people began running the design on off-the-shelf FPGA boards.

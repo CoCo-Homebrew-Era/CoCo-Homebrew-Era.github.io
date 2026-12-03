@@ -15,4 +15,6 @@ sources:
   - "https://www.cococommunity.net/2018/05"
 ---
 
-<!-- Write-up goes here. Keep it factual and link your sources above. -->
+FUZIX is a small Unix-like operating system for 8-bit and other limited computers, started by Alan Cox. Brett Gordon ported it to the Color Computer 3, and it was shown working in May 2018, which led to talk of "UNIX for the CoCo".
+
+FUZIX also runs on Dragon and CoCo 1/2 machines fitted with Tormod Volden's [MOOH](../mooh/) memory board. The MOOH SD-card images can boot either NitrOS-9 or FUZIX on the same card.
