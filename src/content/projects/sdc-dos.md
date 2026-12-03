@@ -14,4 +14,4 @@ boyle: "n/a"
 sources: []
 ---
 
-<!-- Write-up goes here. Keep it factual and link your sources above. -->
+SDC-DOS is the Disk BASIC that runs the [CoCoSDC](../cocosdc/). It's a patched Disk Extended Color BASIC 1.1, stored in one bank of the SDC's flash, with new commands for mounting disk images from the SD card, programming the flash and running ROM images. It also supports DriveWire disks. Version 1.6 was current as of 2021.

@@ -13,4 +13,4 @@ boyle: "n/a"
 sources: []
 ---
 
-<!-- Write-up goes here. Keep it factual and link your sources above. -->
+CC-Five was a collaborative effort on CoCopedia to write specifications for a next-generation Color Computer. The plan was emulation first: build the design as an emulator, then turn it into hardware, keeping the two compatible. Discussion pages date to 2007 and earlier. It produced no hardware, but the same goals were later pursued by projects such as [CoCo3FPGA](../coco3fpga/) and [CoCo-X](../coco-x/).

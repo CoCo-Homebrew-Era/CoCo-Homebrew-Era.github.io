@@ -9,7 +9,9 @@ status: "Active"
 cocopedia: "Mentioned"
 cca: "Not checked"
 boyle: "n/a"
-sources: []
+sources:
+  - "https://sourceforge.net/p/toolshed/wiki"
+  - "https://github.com/nitros9project/toolshed"
 ---
 
-<!-- Write-up goes here. Keep it factual and link your sources above. -->
+ToolShed is a set of command-line tools for working with CoCo disk images on a modern computer. It reads and writes both Disk BASIC and OS-9/[NitrOS-9](../nitros-9/) disks, and includes an assembler. It's maintained alongside NitrOS-9, by Tormod Volden, Boisy Pitre and Tim Lindner among others, and has moved from SourceForge to GitHub. Its repository is also where current [HDB-DOS](../hdb-dos/) ROM builds come from.

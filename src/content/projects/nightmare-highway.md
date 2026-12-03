@@ -14,4 +14,4 @@ sources:
   - "https://kenscococorner.itch.io"
 ---
 
-<!-- Write-up goes here. Keep it factual and link your sources above. -->
+Nightmare Highway is a racing game from Ken's CoCo Corner for the CoCo 1, 2 and 3. It has an original edition, a Final Edition and a CoCoFEST 2025 edition, all on itch.io.

@@ -13,4 +13,4 @@ sources:
   - "https://www.6809.org.uk/blockdown/"
 ---
 
-<!-- Write-up goes here. Keep it factual and link your sources above. -->
+Blockdown is Ciaran Anscomb's falling-blocks puzzle game for one or two players, written entirely in machine code. It uses the [Game Master Cartridge](../game-master-cartridge/) and has been sold on cartridge.

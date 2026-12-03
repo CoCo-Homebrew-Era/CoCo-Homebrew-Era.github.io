@@ -14,4 +14,4 @@ sources:
   - "https://github.com/barberd/cocousbhost"
 ---
 
-<!-- Write-up goes here. Keep it factual and link your sources above. -->
+The CoCo USB Host is Don Barber's cartridge that gives the Color Computer a USB 2.0 host controller, the CH376S, so the CoCo itself can use USB devices. He built it after his [CoCo USB Serial Pak](../coco-usb-serial-pak/): that cartridge links a CoCo to a PC, but many people expected it to let the CoCo use USB devices, which it can't. The design is open source on GitHub.

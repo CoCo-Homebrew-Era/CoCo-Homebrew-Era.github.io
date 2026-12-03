@@ -13,4 +13,4 @@ boyle: "n/a"
 sources: []
 ---
 
-<!-- Write-up goes here. Keep it factual and link your sources above. -->
+Cloud-9's keyboard adapter lets a CoCo use an ordinary PS/2 (AT-style) PC keyboard, through a hardware emulation of the CoCo keyboard. It's useful when an original keyboard has failed. Cloud-9 still offered it in 2014.

@@ -12,4 +12,4 @@ boyle: "Yes"
 sources: []
 ---
 
-<!-- Write-up goes here. Keep it factual and link your sources above. -->
+Sock Master (John Kowalski) ported the original arcade Donkey Kong code to run on the CoCo 3, so it plays like the arcade machine, the first such port anyone in the community knew of. He later released Donkey Kong Remixed, with changes such as a reversed-barrels stage. Both are in the Color Computer Archive.

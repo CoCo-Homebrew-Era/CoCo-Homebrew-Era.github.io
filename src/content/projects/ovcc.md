@@ -15,4 +15,4 @@ sources:
   - "https://www.cocopedia.com/wiki/OVCC"
 ---
 
-<!-- Write-up goes here. Keep it factual and link your sources above. -->
+OVCC is a portable fork of [VCC](../vcc/), the CoCo 3 emulator, for Linux and macOS. Its aim is to give non-Windows users a native version of VCC. It was developed from VCC 1.43 (2.01) and is GPL-licensed.

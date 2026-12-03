@@ -13,4 +13,4 @@ sources:
   - "https://thezippsterzone.com/author/zippster278/page/2/"
 ---
 
-<!-- Write-up goes here. Keep it factual and link your sources above. -->
+CoCo OPL Composer is Ed Snider's tool and example code for writing music for the OPL3 FM chip in his [MEGA mini MPI](../megaminimpi/). It shows the basic setup, such as switching the CoCo's sound source to the cartridge port, as a starting point for programmers.

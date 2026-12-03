@@ -15,4 +15,4 @@ sources:
   - "https://www.cocopedia.com/wiki/CoCoBrew"
 ---
 
-<!-- Write-up goes here. Keep it factual and link your sources above. -->
+Bomb Squad is John Strong's cartridge game, released at CoCoFEST! in 2016 in a box styled after the original Radio Shack packaging.

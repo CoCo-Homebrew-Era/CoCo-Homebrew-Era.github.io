@@ -14,4 +14,4 @@ boyle: "Not found"
 sources: []
 ---
 
-<!-- Write-up goes here. Keep it factual and link your sources above. -->
+Glen Hewlett's port of Rick Dangerous for the CoCo 3 came out in August 2026 and needs 2MB of RAM and a 6309 CPU. It's mainly a 6809/6309 assembly conversion of XRick, a C rewrite of the original game. Hewlett laid the groundwork in 2023 with a CoCo 3 sprite library. It's on GitHub and in the Color Computer Archive.

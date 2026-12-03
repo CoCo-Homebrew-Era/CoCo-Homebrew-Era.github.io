@@ -12,4 +12,4 @@ boyle: "n/a"
 sources: []
 ---
 
-<!-- Write-up goes here. Keep it factual and link your sources above. -->
+MAME, which absorbed the MESS home-computer emulator, emulates the CoCo 1, 2 and 3, the Dragon and the MC-10, along with many add-ons. These include the [Becker Port](../becker-port/), with an HDB-DOS ROM image that uses it, and the [SuperSprite FM+](../super-sprite-fm-plus/). The Color Computer Archive supplies the GIME and 6847 ROM sets MAME needs.

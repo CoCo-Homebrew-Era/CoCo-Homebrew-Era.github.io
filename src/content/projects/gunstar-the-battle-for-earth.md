@@ -15,4 +15,4 @@ sources:
   - "https://www.cocopedia.com/wiki/Nickolas_Marentes"
 ---
 
-<!-- Write-up goes here. Keep it factual and link your sources above. -->
+GunStar - The Battle for Earth is Nick Marentes' arcade shoot-'em-up for the CoCo 3, released in February 2020. It needs 512K of RAM and a Hitachi 6309 CPU. Its graphics engine also powers his later [Zero Hour](../zero-hour/).

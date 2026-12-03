@@ -15,4 +15,4 @@ sources:
   - "https://github.com/wavemotion-dave/DracoDS"
 ---
 
-<!-- Write-up goes here. Keep it factual and link your sources above. -->
+Draco-DS is wavemotion-dave's Dragon and Tandy CoCo emulator for the Nintendo DS. Version 1.1 came out in July 2025, with fixes that got more games running, such as Sailor Man, Atom and Trapfall, and a 50% speed-up that lets it run well even on older DS models. It has controller mappings for games such as Dungeons of Daggorath.

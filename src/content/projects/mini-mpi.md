@@ -15,4 +15,4 @@ sources:
   - "http://zippsterzone.com/2018/05/07/mini-mpi/"
 ---
 
-<!-- Write-up goes here. Keep it factual and link your sources above. -->
+The mini-MPI is Ed Snider's compact replacement for Tandy's Multi-Pak Interface, which lets a CoCo use several cartridges at once. It was followed by the [MEGA mini MPI](../megaminimpi/), which adds FM sound and fast serial ports. The mini-MPI's manual is in the Color Computer Archive.

@@ -12,4 +12,4 @@ boyle: "n/a"
 sources: []
 ---
 
-<!-- Write-up goes here. Keep it factual and link your sources above. -->
+Mark McDougall built a CoCo 1 into PACE, his framework for recreating arcade machines and computers on FPGAs. It's one of the early FPGA CoCo projects, listed on CoCopedia alongside other next-generation CoCo work.

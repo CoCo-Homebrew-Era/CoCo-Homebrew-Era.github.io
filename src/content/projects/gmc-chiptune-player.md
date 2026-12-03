@@ -15,4 +15,4 @@ sources:
   - "https://retrotinker.blogspot.com/"
 ---
 
-<!-- Write-up goes here. Keep it factual and link your sources above. -->
+John Linville's chiptune player for his [Game Master Cartridge](../game-master-cartridge/) plays music converted from VGM files and stored in a ROM image. He showed it in March 2019 and planned a disk-loading version.

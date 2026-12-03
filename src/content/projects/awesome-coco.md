@@ -13,4 +13,4 @@ sources:
   - "https://github.com/dougmasten/awesome-coco"
 ---
 
-<!-- Write-up goes here. Keep it factual and link your sources above. -->
+awesome-coco is Doug Masten's curated GitHub list of Color Computer resources: hardware projects, software, emulators, documentation, source code and community links, including GIME-X, CoCo-FujiNet, the CoCo motherboard recreations and many tools on this site.

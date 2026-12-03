@@ -12,4 +12,4 @@ boyle: "n/a"
 sources: []
 ---
 
-<!-- Write-up goes here. Keep it factual and link your sources above. -->
+The Glenside IDE controller is a hard-drive interface cartridge from the Glenside Color Computer Club, the Chicago group that runs CoCoFEST!. Its manual and schematics are in the Color Computer Archive. Its design became a standard: [XRoar](../xroar/) emulates it, and the new [CoCoTANG](../cocotang/) upgrade includes a Glenside-compatible IDE interface backed by an SD card.

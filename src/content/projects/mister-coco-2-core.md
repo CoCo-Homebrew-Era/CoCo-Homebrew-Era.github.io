@@ -13,4 +13,4 @@ boyle: "n/a"
 sources: []
 ---
 
-<!-- Write-up goes here. Keep it factual and link your sources above. -->
+Alongside the [CoCo 3 core](../mister-coco-3-core/), the MiSTer FPGA platform has a separate core for the CoCo 1 and 2. Since the CoCo 2 differs from the CoCo 3 in ways that matter to some software, a dedicated core improves compatibility. It's maintained by alanswx, who updates several MiSTer computer cores.

@@ -12,4 +12,4 @@ boyle: "n/a"
 sources: []
 ---
 
-<!-- Write-up goes here. Keep it factual and link your sources above. -->
+qbancoffee has redrawn the Color Computer's motherboards in KiCad and published them as open source: schematics and board designs that can be built today. Athena recreates the CoCo 3 board (catalog 26-3334). The designs make replacement boards possible for damaged machines.

@@ -13,4 +13,4 @@ sources:
   - "https://www.cocopedia.com/wiki/Nickolas_Marentes"
 ---
 
-<!-- Write-up goes here. Keep it factual and link your sources above. -->
+Zero Hour is Nick Marentes' platform game for the CoCo 3, built on the [GunStar](../gunstar-the-battle-for-earth/) graphics engine. CoCopedia describes it as a multi-level game in the spirit of his 1980s Rupert Rythym: you work your way up through an automated factory to defuse a bomb on the top floor. It's listed on itch.io.

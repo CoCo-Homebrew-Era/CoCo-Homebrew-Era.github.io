@@ -12,4 +12,4 @@ boyle: "n/a"
 sources: []
 ---
 
-<!-- Write-up goes here. Keep it factual and link your sources above. -->
+GIME-R was Roger Taylor's proposed enhanced GIME for the CoCo 3, discussed alongside Ed Snider's [GIME-X](../gime-x/). Each was to keep all the standard CoCo 3 features and add its own "CoCo 4" features. Taylor has since said his FPGA clones will aim for GIME-X compatibility.

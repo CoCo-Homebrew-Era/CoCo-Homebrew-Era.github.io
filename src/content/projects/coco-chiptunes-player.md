@@ -13,4 +13,4 @@ sources:
   - "https://thezippsterzone.com/author/zippster278/page/2/"
 ---
 
-<!-- Write-up goes here. Keep it factual and link your sources above. -->
+Ed Snider wrote the CoCo Chiptunes Player while developing the [MEGA mini MPI](../megaminimpi/), to play music on its OPL3 FM chip. It also supports the [CoCo PSG](../coco-psg/), with more sound hardware planned, including Jim Brain's [CoCo SDC Extender](../coco-sdc-extender/). It needs a 64K CoCo with a 6309 CPU and a CoCoSDC, plus the sound hardware. Todd Wallace wrote a separate chiptunes player that also supports these cards.

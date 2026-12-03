@@ -13,4 +13,4 @@ sources:
   - "https://itch.io/games/tag-coco"
 ---
 
-<!-- Write-up goes here. Keep it factual and link your sources above. -->
+Omnistar is Rick Adams' puzzle game for the CoCo 3 with an RGB monitor, sold on itch.io.

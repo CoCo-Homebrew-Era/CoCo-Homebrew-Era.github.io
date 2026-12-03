@@ -14,4 +14,4 @@ boyle: "Not found"
 sources: []
 ---
 
-<!-- Write-up goes here. Keep it factual and link your sources above. -->
+Follow Me is John Linville's cartridge game, released at CoCoFEST! in 2016. It started as his Retrochallenge Winter Warmup project in 2013 and was reworked for cartridge, coming in an injection-molded case and a custom die-cut box.

@@ -15,4 +15,4 @@ sources:
   - "https://github.com/TheLittleEngineers/CoCoDragonFlexiMIDI-V1R2"
 ---
 
-<!-- Write-up goes here. Keep it factual and link your sources above. -->
+FlexiMIDI is a MIDI interface cartridge for the CoCo 1, 2 and 3 and the Dragon, originally designed by "Little" John Eric Turner in 2009. The V1R2 project is an updated version on GitHub. It's built around a 6850 serial chip and has jumper-selectable interrupts.

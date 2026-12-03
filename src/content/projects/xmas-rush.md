@@ -15,4 +15,4 @@ sources:
   - "https://www.cocopedia.com/wiki/CoCoBrew"
 ---
 
-<!-- Write-up goes here. Keep it factual and link your sources above. -->
+Xmas Rush is John Linville's cartridge game, released at CoCoFEST! in 2016 in a custom die-cut cardboard box. It followed his [Fahrfall](../fahrfall/) and [Follow Me](../follow-me/) cartridges.

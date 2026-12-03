@@ -15,4 +15,4 @@ sources:
   - "https://www.cocopedia.com/wiki/Timeline"
 ---
 
-<!-- Write-up goes here. Keep it factual and link your sources above. -->
+Roger Taylor's Bluetooth wireless RS-232 pak gives the CoCo a wireless serial link. CoCopedia's timeline lists its release in 2009.

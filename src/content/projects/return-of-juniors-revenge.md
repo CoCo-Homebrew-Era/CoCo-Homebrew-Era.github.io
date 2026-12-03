@@ -14,4 +14,4 @@ boyle: "Yes"
 sources: []
 ---
 
-<!-- Write-up goes here. Keep it factual and link your sources above. -->
+Chet Simpson's version of Return of Junior's Revenge brings arcade-style graphics to the CoCo 3. It's based on Computerware's Return of Junior's Revenge, the enhanced follow-up to their Donkey Kong Jr.-style game Junior's Revenge. It was added to the Color Computer Archive in August 2025.

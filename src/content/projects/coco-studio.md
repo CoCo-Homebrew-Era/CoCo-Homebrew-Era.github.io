@@ -15,4 +15,4 @@ sources:
   - "https://www.cococommunity.net/2024"
 ---
 
-<!-- Write-up goes here. Keep it factual and link your sources above. -->
+CoCo Studio is Roger Taylor's planned development environment for the CoCo, Dragon and 6809/6309, based on his [Phoenix IDE](../phoenix-ide/) but simplified so you can focus on your project. Taylor announced it as coming soon in 2024. It supports several 6809 assemblers and the [ugBASIC](../ugbasic/) compiler.

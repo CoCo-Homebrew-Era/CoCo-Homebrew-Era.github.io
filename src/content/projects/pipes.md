@@ -15,4 +15,4 @@ sources:
   - "https://www.cocopedia.com/wiki/Nickolas_Marentes"
 ---
 
-<!-- Write-up goes here. Keep it factual and link your sources above. -->
+Pipes is Nick Marentes' puzzle arcade game from November 2020. It runs on the CoCo 1, 2 and 3 and the Dragon with as little as 16K.

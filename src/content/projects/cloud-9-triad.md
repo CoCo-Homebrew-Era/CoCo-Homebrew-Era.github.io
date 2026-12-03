@@ -13,4 +13,4 @@ boyle: "n/a"
 sources: []
 ---
 
-<!-- Write-up goes here. Keep it factual and link your sources above. -->
+The Triad is Cloud-9's 512K static-RAM memory upgrade for the CoCo 3, bringing a 128K machine up to the 512K that OS-9 Level Two, NitrOS-9 and many later games use. Cloud-9 also made a 512K SIMM-based upgrade, whose manual is in the Color Computer Archive.

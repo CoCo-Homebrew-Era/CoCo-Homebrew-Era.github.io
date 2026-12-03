@@ -14,4 +14,4 @@ boyle: "Yes"
 sources: []
 ---
 
-<!-- Write-up goes here. Keep it factual and link your sources above. -->
+Neutroid 2.015 is a free updated release of Nick Marentes' game Neutroid. It runs on any Color Computer with at least 16K. Marentes published Neutroid II through Novasoft in 1987.

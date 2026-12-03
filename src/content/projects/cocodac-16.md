@@ -15,4 +15,4 @@ sources:
   - "http://zippsterzone.com/2018/05/08/cocodac-16/"
 ---
 
-<!-- Write-up goes here. Keep it factual and link your sources above. -->
+The CoCoDAC-16 is Ed Snider's recreation of the Orchestra-90 CC (catalog 26-3143), the stereo music-synthesizer cartridge Software Affair and Tandy sold in the 1980s. Software written for the Orchestra-90 can use it, and Snider's [CoCo Chiptunes Player](../coco-chiptunes-player/) and other new tools support it.

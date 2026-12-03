@@ -13,4 +13,4 @@ boyle: "Not checked"
 sources: []
 ---
 
-<!-- Write-up goes here. Keep it factual and link your sources above. -->
+Jim Gerrie has written a large, ever-growing collection of BASIC games, mostly for the MC-10 with many CoCo versions. The Color Computer Archive updates his collection several times a year, and in 2025 alone it added dozens of titles. His work shows how much can still be done in BASIC.

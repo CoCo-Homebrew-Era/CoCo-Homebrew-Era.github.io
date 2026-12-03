@@ -15,4 +15,4 @@ sources:
   - "https://www.cocopedia.com/wiki/The_Coco_Nation_News_stories_for_Episode_403,_March_8,_2025"
 ---
 
-<!-- Write-up goes here. Keep it factual and link your sources above. -->
+Pere Serrat has ported dozens of games built with the AGD (Arcade Game Designer) engine to the [SuperSprite FM+](../super-sprite-fm-plus/). He first converted the engine to the V9958 video chip and YM2149 sound chip on the Dragon, then made his conversions work on the CoCo too. The games come in numbered packs: the 10th pack (March 2025) included Funky Fungus Reloaded World 1, Kyd Cadet and Sophia II Part 1, and pack NP14 (April 2025) brought five more with corrected palettes.

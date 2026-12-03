@@ -15,4 +15,4 @@ sources:
   - "https://www.cococommunity.net/mist-fpga-coco-3-in-development/"
 ---
 
-<!-- Write-up goes here. Keep it factual and link your sources above. -->
+Roger Taylor ported his CoCo 3 clone to the MiST FPGA board, and its successor the MiSTica, in 2019, after people asked for a version that didn't need a MiSTer. The MiSTer version had used 512K of FPGA block RAM for the CoCo ROMs, but the MiST's older Cyclone III FPGA couldn't do that, so Taylor reworked the clone to run entirely from SDRAM.

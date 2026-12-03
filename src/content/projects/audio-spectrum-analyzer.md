@@ -14,4 +14,4 @@ boyle: "n/a"
 sources: []
 ---
 
-<!-- Write-up goes here. Keep it factual and link your sources above. -->
+Chet Simpson's Audio Spectrum Analyzer displays live audio frequencies on the CoCo 3. Version .51 was added to the Color Computer Archive in August 2025.

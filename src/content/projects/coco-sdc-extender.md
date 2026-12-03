@@ -15,4 +15,10 @@ sources:
   - "https://www.go4retro.com/projects/coco-sdc-extender/"
 ---
 
-<!-- Write-up goes here. Keep it factual and link your sources above. -->
+The CoCo SDC Extender is Jim Brain's companion board for the [CoCoSDC](../cocosdc/). It plugs into the SDC and adds hardware without taking away any of its functions, and the two fit in one case, so no Multi-Pak Interface is needed. It adds:
+
+- 512K of static RAM, mapped in as extra banked memory
+- 512K of rewritable flash ROM
+- a Yamaha OPL3 (YMF262) FM sound chip, with external stereo output and internal audio routed to the TV or monitor
+
+A partly built prototype exists, from around early 2019. Brain wrote that if the board proved successful its design would probably be folded into a later CoCoSDC. Ed Snider's chiptunes player lists support for it as planned. No sale date has been announced.

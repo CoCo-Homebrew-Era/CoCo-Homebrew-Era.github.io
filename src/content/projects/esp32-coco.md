@@ -13,4 +13,4 @@ boyle: "n/a"
 sources: []
 ---
 
-<!-- Write-up goes here. Keep it factual and link your sources above. -->
+ESP32 CoCo is a small standalone CoCo 3 emulator that runs on an ESP32 microcontroller. A blogger who bought one in May 2026 found it worked well and considered fitting it inside a real CoCo case in place of a Raspberry Pi.

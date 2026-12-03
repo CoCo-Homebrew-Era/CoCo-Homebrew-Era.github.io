@@ -13,4 +13,4 @@ sources:
   - "https://www.6809.org.uk/dunjunz/"
 ---
 
-<!-- Write-up goes here. Keep it factual and link your sources above. -->
+Dunjunz is Ciaran Anscomb's monster-and-magic game for the Dragon and CoCo, rewritten from Julian Avis's BBC Micro original. It has 25 levels and supports one to four players at the same time. There's a [Game Master Cartridge](../game-master-cartridge/) edition with music.

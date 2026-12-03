@@ -13,4 +13,4 @@ sources:
   - "https://kenscococorner.itch.io"
 ---
 
-<!-- Write-up goes here. Keep it factual and link your sources above. -->
+Robot Nightmare is a game from Ken's CoCo Corner: you fight robots in a maze drawn in semigraphics. It runs on the CoCo 1, 2 and 3 and the Dragon 32/64, and is sold on itch.io.

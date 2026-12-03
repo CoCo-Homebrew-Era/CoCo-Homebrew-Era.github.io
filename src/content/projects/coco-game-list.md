@@ -13,4 +13,4 @@ sources:
   - "https://lcurtisboyle.com/nitros9/coco_game_list.html"
 ---
 
-<!-- Write-up goes here. Keep it factual and link your sources above. -->
+L. Curtis Boyle's CoCo game list tries to catalogue every game ever released for the CoCo 1, 2 or 3: commercial, public domain, shareware and homebrew. As of May 2025 it listed 859 games, 232 of them available to download or buy. It has indexes by year, author and publisher, and individual pages for many games. Boyle was one of the original authors of [NitrOS-9](../nitros-9/).

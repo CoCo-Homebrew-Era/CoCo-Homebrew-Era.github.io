@@ -15,4 +15,4 @@ sources:
   - "http://zippsterzone.com/2018/05/09/coco3fpga-analog-board/"
 ---
 
-<!-- Write-up goes here. Keep it factual and link your sources above. -->
+The CoCo3FPGA analog board is an add-on for Gary Becker's [CoCo3FPGA](../coco3fpga/), designed by Becker and built by Ed Snider. It adds 4MB of SRAM, two analog CoCo joystick ports, a WiFi module, a battery-backed real-time clock and a second RS-232 port to the Terasic DE-1 board CoCo3FPGA runs on.

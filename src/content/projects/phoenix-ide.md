@@ -13,4 +13,4 @@ sources:
   - "https://www.cococommunity.net/?p=2345"
 ---
 
-<!-- Write-up goes here. Keep it factual and link your sources above. -->
+Phoenix IDE is Roger Taylor's Windows development environment for 6809 and 6309 programming, sold through his store. Taylor's earlier IDEs include [Rainbow IDE](../rainbow-ide/) and [Portal-9 IDE](../portal-9-ide/). Phoenix is the basis for his simplified [CoCo Studio](../coco-studio/).

@@ -13,4 +13,4 @@ sources:
   - "https://www.lcurtisboyle.com/nitros9/nitros9_docs.html"
 ---
 
-<!-- Write-up goes here. Keep it factual and link your sources above. -->
+NitrOS-9 Ease of Use (EOU) is a ready-to-boot packaging of [NitrOS-9](../nitros-9/) for the CoCo 3, with utilities and settings already in place, so new users can start without building a system themselves. Curtis Boyle hosts its documentation and downloads. Beta 5 updates came in April 2020, bringing the 6809 version closer to the 6309 one.

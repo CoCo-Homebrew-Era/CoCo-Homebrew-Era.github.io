@@ -15,4 +15,4 @@ sources:
   - "https://www.cocopedia.com/wiki/GIME"
 ---
 
-<!-- Write-up goes here. Keep it factual and link your sources above. -->
+Project 256 is Roger Taylor's investigation into a long-rumored 256-color mode in the CoCo 3's GIME chip. He began in November 2021 by sending several GIME chips to be decapped, so the dies could be photographed and studied to learn exactly how the chip works.

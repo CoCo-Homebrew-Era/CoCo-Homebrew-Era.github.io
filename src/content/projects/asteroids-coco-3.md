@@ -15,4 +15,6 @@ sources:
   - "https://nowhereman999.wordpress.com/"
 ---
 
-<!-- Write-up goes here. Keep it factual and link your sources above. -->
+Glen Hewlett's Asteroids for the CoCo 3 came out in October 2026. Like his earlier [Pac-Man](../pac-man-coco-3/), it's a transcode of the original arcade code; this time from the 6502 to the 6809. It needs a CoCo 3 with 512K. It's available on GitHub and in the Color Computer Archive.
+
+It's a different project from [Asteroids RX](../asteroids-rx/) by Allan Turvey and Pere Serrat.

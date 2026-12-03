@@ -15,4 +15,4 @@ sources:
   - "https://www.cocopedia.com/"
 ---
 
-<!-- Write-up goes here. Keep it factual and link your sources above. -->
+CoCopedia is the community wiki for the Tandy/Radio Shack Color Computer, started on October 29, 2004 by its editor, "OS-9 Al". It covers hardware, software, people and companies, CoCoFEST! history and news from The CoCo Nation show. In 2026 the wiki was reinstalled after years of upgrades, and Don Barber hosts a read-only backup mirror.

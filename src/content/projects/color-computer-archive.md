@@ -13,4 +13,4 @@ sources:
   - "https://colorcomputerarchive.com/"
 ---
 
-<!-- Write-up goes here. Keep it factual and link your sources above. -->
+The Color Computer Archive is the main preservation archive for CoCo software and documentation: disks, cassettes, ROMs, manuals and magazines. It also hosts XRoar Online, so anyone can run a CoCo in a browser, and publishes ready-made SD-card image sets for the [CoCoSDC](../cocosdc/). It adds new homebrew releases and long-lost commercial software through the year, and keeps a running update log.
