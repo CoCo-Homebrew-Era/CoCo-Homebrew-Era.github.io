@@ -1,0 +1,18 @@
+---
+name: "Bomb Squad"
+category: "Games"
+type: "Software"
+description: "ROM-Pak game released at CoCoFEST! in a reproduction Radio Shack box."
+maker: "John Strong"
+year: 2016
+yearConfidence: "confirmed"
+yearNote: "Per CoCopedia's CoCoBrew list."
+status: "Unknown"
+cocopedia: "Mentioned"
+cca: "Not checked"
+boyle: "Not checked"
+sources:
+  - "https://www.cocopedia.com/wiki/CoCoBrew"
+---
+
+<!-- Write-up goes here. Keep it factual and link your sources above. -->

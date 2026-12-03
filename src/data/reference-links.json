@@ -1,38 +1,80 @@
 {
   "_comment": "Exact pages on CoCopedia (cocopedia), the Color Computer Archive (cca) and L. Curtis Boyle's game list (boyle) for each project slug. If a project is marked as present but has no entry here, the site falls back to a CoCopedia search, the archive's home page, or Boyle's main list.",
-  "coco-x": { "cocopedia": "https://www.cocopedia.com/wiki/CoCo-X" },
-  "pace-coco-1": { "cocopedia": "https://www.cocopedia.com/wiki/Work_Allocation" },
-  "cc-five-spec": { "cocopedia": "https://www.cocopedia.com/wiki/CoCo_Next_Generation" },
-  "coco-pi": { "cocopedia": "https://www.cocopedia.com/wiki/Emulators" },
-  "gime-x": { "cocopedia": "https://www.cocopedia.com/wiki/Hardware" },
-  "cocovga": { "cocopedia": "https://www.cocopedia.com/wiki/Hardware" },
-  "rgbtohdmi": { "cocopedia": "https://www.cocopedia.com/wiki/Hardware" },
-  "coco-3-rgb-to-scart-to-hdmi-cable": { "cocopedia": "https://www.cocopedia.com/wiki/Hardware" },
-  "super-sprite-fm-plus": { "cocopedia": "https://www.cocopedia.com/wiki/The_Coco_Nation_News_stories_for_Episode_403,_March_8,_2025" },
-  "coco-psg": { "cocopedia": "https://www.cocopedia.com/wiki/CoCo_PSG" },
-  "game-master-cartridge": { "cocopedia": "https://www.cocopedia.com/wiki/Game_Master_Cart" },
+  "coco-x": {
+    "cocopedia": "https://www.cocopedia.com/wiki/CoCo-X"
+  },
+  "pace-coco-1": {
+    "cocopedia": "https://www.cocopedia.com/wiki/Work_Allocation"
+  },
+  "cc-five-spec": {
+    "cocopedia": "https://www.cocopedia.com/wiki/CoCo_Next_Generation"
+  },
+  "coco-pi": {
+    "cocopedia": "https://www.cocopedia.com/wiki/Emulators"
+  },
+  "gime-x": {
+    "cocopedia": "https://www.cocopedia.com/wiki/Hardware"
+  },
+  "cocovga": {
+    "cocopedia": "https://www.cocopedia.com/wiki/Hardware"
+  },
+  "rgbtohdmi": {
+    "cocopedia": "https://www.cocopedia.com/wiki/Hardware"
+  },
+  "coco-3-rgb-to-scart-to-hdmi-cable": {
+    "cocopedia": "https://www.cocopedia.com/wiki/Hardware"
+  },
+  "super-sprite-fm-plus": {
+    "cocopedia": "https://www.cocopedia.com/wiki/The_Coco_Nation_News_stories_for_Episode_403,_March_8,_2025"
+  },
+  "coco-psg": {
+    "cocopedia": "https://www.cocopedia.com/wiki/CoCo_PSG"
+  },
+  "game-master-cartridge": {
+    "cocopedia": "https://www.cocopedia.com/wiki/Game_Master_Cart"
+  },
   "cocosdc": {
     "cocopedia": "https://www.cocopedia.com/wiki/CoCoSDC",
     "cca": "https://colorcomputerarchive.com/repo/Documents/Manuals/Hardware/CoCo%20SDC%20User%20Guide%20v4%20(Darren%20Atkinson).pdf"
   },
-  "drivewire": { "cocopedia": "https://www.cocopedia.com/wiki/DriveWire" },
-  "becker-port": { "cocopedia": "https://www.cocopedia.com/wiki/VCC_1.4.3b_and_DW4_Installation_Guide" },
-  "pydrivewire": { "cocopedia": "https://www.cocopedia.com/wiki/Timeline" },
-  "superide": { "cocopedia": "https://www.cocopedia.com/wiki/index.php/Cloud-9_SuperIDE_Interface" },
+  "drivewire": {
+    "cocopedia": "https://www.cocopedia.com/wiki/DriveWire"
+  },
+  "becker-port": {
+    "cocopedia": "https://www.cocopedia.com/wiki/VCC_1.4.3b_and_DW4_Installation_Guide"
+  },
+  "pydrivewire": {
+    "cocopedia": "https://www.cocopedia.com/wiki/Timeline"
+  },
+  "superide": {
+    "cocopedia": "https://www.cocopedia.com/wiki/index.php/Cloud-9_SuperIDE_Interface"
+  },
   "glenside-ide-controller": {
     "cocopedia": "https://www.cocopedia.com/wiki/Hardware",
     "cca": "https://colorcomputerarchive.com/repo/Documents/Manuals/Hardware/"
   },
-  "mooh": { "cocopedia": "https://www.cocopedia.com/wiki/The_Coco_Nation_News_stories_for_Episode_460,_April_11,_2026_(April_4-10)" },
-  "coco-fujinet": { "cca": "https://colorcomputerarchive.com/repo/Documents/Manuals/Hardware/" },
-  "cloud-9-triad": { "cocopedia": "https://www.cocopedia.com/wiki/Hardware" },
+  "mooh": {
+    "cocopedia": "https://www.cocopedia.com/wiki/The_Coco_Nation_News_stories_for_Episode_460,_April_11,_2026_(April_4-10)"
+  },
+  "coco-fujinet": {
+    "cca": "https://colorcomputerarchive.com/repo/Documents/Manuals/Hardware/"
+  },
+  "cloud-9-triad": {
+    "cocopedia": "https://www.cocopedia.com/wiki/Hardware"
+  },
   "megaminimpi": {
     "cocopedia": "https://www.cocopedia.com/wiki/MEGA_mini_MPI",
     "cca": "https://colorcomputerarchive.com/repo/Documents/Manuals/Hardware/"
   },
-  "cloud-9-ps-2-keyboard-adapter": { "cocopedia": "https://www.cocopedia.com/wiki/Hardware" },
-  "coco-keys2usb-kit": { "cocopedia": "https://www.cocopedia.com/wiki/CoCo_Keys2USB_Kit" },
-  "development-eprom-cartridges": { "cocopedia": "https://www.cocopedia.com/wiki/CoCoEPROMpak" },
+  "cloud-9-ps-2-keyboard-adapter": {
+    "cocopedia": "https://www.cocopedia.com/wiki/Hardware"
+  },
+  "coco-keys2usb-kit": {
+    "cocopedia": "https://www.cocopedia.com/wiki/CoCo_Keys2USB_Kit"
+  },
+  "development-eprom-cartridges": {
+    "cocopedia": "https://www.cocopedia.com/wiki/CoCoEPROMpak"
+  },
   "xroar": {
     "cocopedia": "https://www.cocopedia.com/wiki/Emulators",
     "cca": "https://colorcomputerarchive.com/xroar-online"
@@ -41,30 +83,137 @@
     "cocopedia": "https://www.cocopedia.com/wiki/VCC",
     "cca": "https://colorcomputerarchive.com/repo/Emulators/Windows/Vcc/"
   },
-  "ovcc": { "cocopedia": "https://www.cocopedia.com/wiki/OVCC" },
-  "mame-formerly-mess": { "cocopedia": "https://www.cocopedia.com/wiki/Emulators" },
-  "jeff-vavasours-coco-emulator": { "cocopedia": "https://www.cocopedia.com/wiki/Emulators" },
-  "coconut": { "cocopedia": "https://www.cocopedia.com/wiki/CoCoNut" },
-  "nitros-9": { "cocopedia": "https://www.cocopedia.com/wiki/NitrOS9" },
+  "ovcc": {
+    "cocopedia": "https://www.cocopedia.com/wiki/OVCC"
+  },
+  "mame-formerly-mess": {
+    "cocopedia": "https://www.cocopedia.com/wiki/Emulators"
+  },
+  "jeff-vavasours-coco-emulator": {
+    "cocopedia": "https://www.cocopedia.com/wiki/Emulators"
+  },
+  "coconut": {
+    "cocopedia": "https://www.cocopedia.com/wiki/CoCoNut"
+  },
+  "nitros-9": {
+    "cocopedia": "https://www.cocopedia.com/wiki/NitrOS9"
+  },
   "hdb-dos": {
     "cocopedia": "https://www.cocopedia.com/wiki/Hardware",
     "cca": "https://colorcomputerarchive.com/repo/Documents/Manuals/Hardware/"
   },
-  "sdc-dos": { "cocopedia": "https://www.cocopedia.com/wiki/CoCoSDC" },
-  "lwtools": { "cocopedia": "https://www.cocopedia.com/wiki/index.php/CoCo_Links" },
-  "toolshed": { "cocopedia": "https://www.cocopedia.com/wiki/index.php/CoCo_Links" },
-  "rally-sg": { "cocopedia": "https://www.cocopedia.com/wiki/Nickolas_Marentes" },
+  "sdc-dos": {
+    "cocopedia": "https://www.cocopedia.com/wiki/CoCoSDC"
+  },
+  "lwtools": {
+    "cocopedia": "https://www.cocopedia.com/wiki/index.php/CoCo_Links"
+  },
+  "toolshed": {
+    "cocopedia": "https://www.cocopedia.com/wiki/index.php/CoCo_Links"
+  },
+  "rally-sg": {
+    "cocopedia": "https://www.cocopedia.com/wiki/Nickolas_Marentes"
+  },
   "fahrfall": {
     "cocopedia": "https://www.cocopedia.com/wiki/Fahrfall",
     "boyle": "https://lcurtisboyle.com/nitros9/fahrfall.html"
   },
-  "follow-me": { "cocopedia": "https://www.cocopedia.com/wiki/CoCoBrew" },
-  "temple-of-rom-ii": { "cocopedia": "https://www.cocopedia.com/wiki/Temple_of_ROM" },
+  "follow-me": {
+    "cocopedia": "https://www.cocopedia.com/wiki/CoCoBrew"
+  },
+  "temple-of-rom-ii": {
+    "cocopedia": "https://www.cocopedia.com/wiki/Temple_of_ROM"
+  },
   "treasure-island-defense": {
     "cocopedia": "https://www.cocopedia.com/wiki/Game_Master_Cart",
     "boyle": "https://lcurtisboyle.com/nitros9/treasure_island_defense.html"
   },
-  "defender-coco-3": { "boyle": "https://lcurtisboyle.com/nitros9/defender.html" },
-  "audio-spectrum-analyzer": { "cocopedia": "https://www.cocopedia.com/wiki/Audio_Spectrum_Analyzer" },
-  "coco-game-list": { "cocopedia": "https://www.cocopedia.com/wiki/Curtis_Boyle" }
+  "defender-coco-3": {
+    "boyle": "https://lcurtisboyle.com/nitros9/defender.html"
+  },
+  "audio-spectrum-analyzer": {
+    "cocopedia": "https://www.cocopedia.com/wiki/Audio_Spectrum_Analyzer"
+  },
+  "coco-game-list": {
+    "cocopedia": "https://www.cocopedia.com/wiki/Curtis_Boyle"
+  },
+  "digger-iii-the-saints-ascension": {
+    "boyle": "https://www.lcurtisboyle.com/nitros9/diggeriii.html",
+    "cca": "https://colorcomputerarchive.com/repo/Documents/Manuals/Games/"
+  },
+  "bomb-squad": {
+    "cocopedia": "https://www.cocopedia.com/wiki/CoCoBrew"
+  },
+  "xmas-rush": {
+    "cocopedia": "https://www.cocopedia.com/wiki/CoCoBrew"
+  },
+  "pop-star-pilot": {
+    "cocopedia": "https://www.cocopedia.com/wiki/CoCoBrew"
+  },
+  "coco-ethernet": {
+    "cocopedia": "https://www.cocopedia.com/wiki/CoCo_Ethernet"
+  },
+  "coco-hid": {
+    "cocopedia": "https://www.cocopedia.com/wiki/CoCo_HID"
+  },
+  "arduinococo": {
+    "cocopedia": "https://www.cocopedia.com/wiki/ArduinoCoCo"
+  },
+  "project-256": {
+    "cocopedia": "https://www.cocopedia.com/wiki/Project_256"
+  },
+  "cocodac-16": {
+    "cocopedia": "https://www.cocopedia.com/wiki/CoCoDAC-16"
+  },
+  "gunstar-the-battle-for-earth": {
+    "cocopedia": "https://www.cocopedia.com/wiki/Nickolas_Marentes"
+  },
+  "pipes": {
+    "cocopedia": "https://www.cocopedia.com/wiki/Nickolas_Marentes"
+  },
+  "zero-hour": {
+    "cocopedia": "https://www.cocopedia.com/wiki/Nickolas_Marentes"
+  },
+  "jumping-joey": {
+    "cocopedia": "https://www.cocopedia.com/wiki/Timeline"
+  },
+  "color-computer-rsa": {
+    "cocopedia": "https://www.cocopedia.com/wiki/Timeline"
+  },
+  "bluetooth-wireless-rs232-pak": {
+    "cocopedia": "https://www.cocopedia.com/wiki/Timeline"
+  },
+  "ya-dos": {
+    "cocopedia": "https://www.cocopedia.com/wiki/Timeline"
+  },
+  "coco-usb-serial-pak": {
+    "cocopedia": "https://www.cocopedia.com/wiki/Timeline"
+  },
+  "coco-am9511-pak": {
+    "cocopedia": "https://www.cocopedia.com/wiki/Timeline"
+  },
+  "jeweled": {
+    "cocopedia": "https://www.cocopedia.com/wiki/index.php/Software"
+  },
+  "copico-centipede": {
+    "cocopedia": "https://www.cocopedia.com/wiki/The_Coco_Nation_News_stories_for_Episode_460,_April_11,_2026_(April_4-10)"
+  },
+  "supersprite-fm-plus-game-packs": {
+    "cocopedia": "https://www.cocopedia.com/wiki/The_Coco_Nation_News_stories_for_Episode_403,_March_8,_2025"
+  },
+  "dunjunz": {
+    "cocopedia": "https://www.cocopedia.com/wiki/Game_Master_Cart"
+  },
+  "blockdown": {
+    "cocopedia": "https://www.cocopedia.com/wiki/Game_Master_Cart"
+  },
+  "basto6809": {
+    "cocopedia": "https://www.cocopedia.com/wiki/The_Coco_Nation_News_stories_for_Episode_407,_April_5,_2025"
+  },
+  "mini-mpi": {
+    "cca": "https://colorcomputerarchive.com/repo/Documents/Manuals/Hardware/"
+  },
+  "drive-paks-and-coconet": {
+    "cca": "https://colorcomputerarchive.com/repo/Documents/Manuals/Hardware/MicroSD%20Drive%20Pak%20Quick%20Docs%20(Roger%20Taylor).pdf"
+  }
 }
