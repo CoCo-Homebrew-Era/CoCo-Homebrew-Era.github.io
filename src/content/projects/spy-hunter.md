@@ -4,6 +4,8 @@ category: "Games"
 type: "Software"
 description: "Homebrew Spy Hunter, updated 2025."
 maker: "Rich Natili"
+makers:
+  - "Rich Natili"
 yearConfidence: "unknown"
 yearNote: "Updated 2025; first release earlier."
 status: "Available"

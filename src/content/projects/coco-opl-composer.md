@@ -4,6 +4,8 @@ category: "Demos & utilities"
 type: "Software"
 description: "Tool and examples for writing OPL3 FM music on the CoCo."
 maker: "Ed Snider (Zippster)"
+makers:
+  - "Ed Snider (Zippster)"
 yearConfidence: "unknown"
 status: "Available"
 cocopedia: "Not checked"

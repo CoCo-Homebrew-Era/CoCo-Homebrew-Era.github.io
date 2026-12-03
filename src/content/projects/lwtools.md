@@ -4,6 +4,8 @@ category: "Dev tools"
 type: "Software"
 description: "lwasm/lwlink cross-assembler and linker for 6809/6309."
 maker: "William Astle"
+makers:
+  - "William Astle"
 year: 2009
 yearConfidence: "confirmed"
 yearNote: "First release Jan 29, 2009 (begun 2006)."

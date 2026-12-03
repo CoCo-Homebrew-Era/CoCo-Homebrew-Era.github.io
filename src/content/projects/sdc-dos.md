@@ -4,6 +4,8 @@ category: "Operating systems"
 type: "Software"
 description: "Disk BASIC extension that drives the CoCoSDC."
 maker: "Darren Atkinson"
+makers:
+  - "Darren Atkinson"
 year: 2009
 yearConfidence: "approx."
 yearNote: "Same year as CoCoSDC."

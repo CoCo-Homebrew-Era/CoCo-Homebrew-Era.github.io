@@ -4,6 +4,8 @@ category: "Dev tools"
 type: "Software"
 description: "6809 cross assembler."
 maker: "Roger Taylor"
+makers:
+  - "Roger Taylor"
 yearConfidence: "unknown"
 status: "Unknown"
 cocopedia: "Not checked"

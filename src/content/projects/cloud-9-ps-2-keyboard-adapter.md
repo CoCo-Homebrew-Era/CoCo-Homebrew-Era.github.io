@@ -4,6 +4,8 @@ category: "Peripherals & I/O"
 type: "Hardware"
 description: "Hardware keyboard emulator that lets any PS/2 keyboard drive a CoCo."
 maker: "Cloud-9"
+makers:
+  - "Cloud-9"
 yearConfidence: "approx."
 yearNote: "After 1994 (Cloud-9 founded 1994)."
 status: "Unknown"

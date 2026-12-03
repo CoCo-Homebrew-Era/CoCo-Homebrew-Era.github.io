@@ -9,3 +9,7 @@ export function statusClass(status: string): string {
 }
 
 export const REPO_URL = 'https://github.com/CoCo-Homebrew-Era/CoCo-Homebrew-Era.github.io';
+
+export function makerSlug(name: string): string {
+  return name.toLowerCase().replace(/\(.*?\)/g, '').replace(/['"]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+}

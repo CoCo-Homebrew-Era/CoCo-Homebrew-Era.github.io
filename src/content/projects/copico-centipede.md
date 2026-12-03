@@ -4,6 +4,8 @@ category: "Peripherals & I/O"
 type: "Hardware"
 description: "Cartridge that monitors and logs everything on the CoCo bus, and can supply 64K RAM and a Disk BASIC ROM to a CoCo without them."
 maker: "Henry Strickland"
+makers:
+  - "Henry Strickland"
 year: 2026
 yearConfidence: "approx."
 yearNote: "Shown on video April 2026."

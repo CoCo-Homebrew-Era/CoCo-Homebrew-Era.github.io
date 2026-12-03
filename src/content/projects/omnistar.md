@@ -4,6 +4,8 @@ category: "Games"
 type: "Software"
 description: "Puzzle game for the CoCo 3 with an RGB monitor."
 maker: "Rick Adams"
+makers:
+  - "Rick Adams"
 yearConfidence: "unknown"
 status: "Available"
 cocopedia: "Not checked"

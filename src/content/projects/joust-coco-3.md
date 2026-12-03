@@ -4,6 +4,8 @@ category: "Games"
 type: "Software"
 description: "Conversion of Williams' arcade Joust."
 maker: "Glen Hewlett"
+makers:
+  - "Glen Hewlett"
 year: 2021
 yearConfidence: "confirmed"
 yearNote: "Released Aug 2021."

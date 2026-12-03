@@ -4,6 +4,8 @@ category: "Video"
 type: "Hardware"
 description: "Cable route from CoCo 3 analog RGB to modern HDMI displays."
 maker: "Barry Nelson"
+makers:
+  - "Barry Nelson"
 yearConfidence: "unknown"
 status: "Unknown"
 cocopedia: "Mentioned"

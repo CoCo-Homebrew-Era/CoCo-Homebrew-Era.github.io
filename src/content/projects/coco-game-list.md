@@ -4,6 +4,8 @@ category: "Archives & references"
 type: "Software"
 description: "Catalogue of every known CoCo game (859 listed as of 2025)."
 maker: "L. Curtis Boyle"
+makers:
+  - "L. Curtis Boyle"
 yearConfidence: "unknown"
 status: "Active"
 cocopedia: "Mentioned"

@@ -4,6 +4,8 @@ category: "Games"
 type: "Software"
 description: "Conversion of Williams' arcade Defender."
 maker: "Glen Hewlett"
+makers:
+  - "Glen Hewlett"
 year: 2021
 yearConfidence: "confirmed"
 yearNote: "Released Sept 2021."

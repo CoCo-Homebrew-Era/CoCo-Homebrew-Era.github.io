@@ -4,6 +4,8 @@ category: "Demos & utilities"
 type: "Software"
 description: "ROM-based player for VGM-derived music on the Game Master Cartridge."
 maker: "John Linville"
+makers:
+  - "John Linville"
 year: 2019
 yearConfidence: "confirmed"
 yearNote: "Shown March 2019."

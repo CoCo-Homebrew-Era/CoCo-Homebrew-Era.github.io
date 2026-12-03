@@ -4,6 +4,8 @@ category: "FPGA machines & boards"
 type: "Hardware"
 description: "Next-generation CoCo design project that followed CoCo3FPGA."
 maker: "Gary Becker"
+makers:
+  - "Gary Becker"
 year: 2013
 yearConfidence: "confirmed"
 yearNote: "Kickstarter launched spring 2013; not funded."

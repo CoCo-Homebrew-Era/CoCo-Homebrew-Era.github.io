@@ -4,6 +4,8 @@ category: "Video"
 type: "Hardware"
 description: "Cartridge for Dragon and CoCo with a Yamaha V9958 video chip, YM2413 FM sound and a YM2149 sound generator."
 maker: "John Whitworth (DragonPlus Electronics)"
+makers:
+  - "John Whitworth"
 year: 2021
 yearConfidence: "approx."
 yearNote: "Buyers awaiting delivery Dec 2021."

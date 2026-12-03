@@ -4,6 +4,8 @@ category: "Games"
 type: "Software"
 description: "Port of the original arcade code, so it plays like the arcade game; a remixed variant followed."
 maker: "John Kowalski (Sock Master)"
+makers:
+  - "John Kowalski (Sock Master)"
 yearConfidence: "unknown"
 status: "Unknown"
 cocopedia: "Not checked"

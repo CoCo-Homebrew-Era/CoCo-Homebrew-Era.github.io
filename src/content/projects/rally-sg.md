@@ -4,6 +4,8 @@ category: "Games"
 type: "Software"
 description: "Semigraphics take on Namco's Rally-X for CoCo and Dragon."
 maker: "Nick Marentes"
+makers:
+  - "Nick Marentes"
 year: 2020
 yearConfidence: "confirmed"
 yearNote: "Released July 2020 per Nick Marentes' CoCopedia page."

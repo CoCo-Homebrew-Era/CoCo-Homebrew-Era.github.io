@@ -4,6 +4,8 @@ category: "Games"
 type: "Software"
 description: "Halloween-themed arcade platformer."
 maker: "Paranoid Cactus"
+makers:
+  - "Paranoid Cactus"
 yearConfidence: "unknown"
 status: "Available"
 cocopedia: "Not checked"

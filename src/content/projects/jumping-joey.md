@@ -4,6 +4,8 @@ category: "Games"
 type: "Software"
 description: "Game released in 2022."
 maker: "Nick Marentes"
+makers:
+  - "Nick Marentes"
 year: 2022
 yearConfidence: "confirmed"
 yearNote: "Per CoCopedia's timeline."

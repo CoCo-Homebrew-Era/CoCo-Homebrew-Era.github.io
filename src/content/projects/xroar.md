@@ -4,6 +4,8 @@ category: "Emulators"
 type: "Software"
 description: "Cross-platform Dragon, CoCo 1/2/3 and MC-10 emulator; XRoar Online runs it in a browser."
 maker: "Ciaran Anscomb"
+makers:
+  - "Ciaran Anscomb"
 year: 2003
 yearConfidence: "confirmed"
 yearNote: "Copyright runs from 2003."

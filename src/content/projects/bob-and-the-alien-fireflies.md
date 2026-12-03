@@ -4,6 +4,8 @@ category: "Games"
 type: "Software"
 description: "Bob sets up home on a new 8-bit computer; CoCo/Dragon version."
 maker: "8bitsinthebasement"
+makers:
+  - "8bitsinthebasement"
 yearConfidence: "unknown"
 status: "Available"
 cocopedia: "Not checked"

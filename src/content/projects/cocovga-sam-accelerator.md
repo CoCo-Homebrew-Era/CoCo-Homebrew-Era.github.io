@@ -4,6 +4,8 @@ category: "Memory & CPU"
 type: "Hardware"
 description: "Speed-up board for CoCo 1/2 machines fitted with CoCoVGA."
 maker: "Ed Snider (Zippster)"
+makers:
+  - "Ed Snider (Zippster)"
 year: 2019
 yearConfidence: "approx."
 yearNote: "Project page dated April 2019."

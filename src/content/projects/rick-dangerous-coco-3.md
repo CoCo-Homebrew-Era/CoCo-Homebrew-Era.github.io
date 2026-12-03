@@ -4,6 +4,8 @@ category: "Games"
 type: "Software"
 description: "Port needing a 6309 and 2MB RAM (2026)."
 maker: "Glen Hewlett"
+makers:
+  - "Glen Hewlett"
 year: 2026
 yearConfidence: "confirmed"
 yearNote: "Added to the archive Oct 2026."

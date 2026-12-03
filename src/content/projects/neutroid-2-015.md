@@ -4,6 +4,8 @@ category: "Games"
 type: "Software"
 description: "Free updated release of Neutroid; runs on any CoCo with 16K."
 maker: "Nick Marentes"
+makers:
+  - "Nick Marentes"
 year: 2015
 yearConfidence: "approx."
 yearNote: "Inferred from the version name."

@@ -4,6 +4,9 @@ category: "Games"
 type: "Software"
 description: "CoCo 3 game added to the Color Computer Archive in June 2025."
 maker: "Roland Knight and Dave Schewchun"
+makers:
+  - "Roland Knight"
+  - "Dave Schewchun"
 year: 2025
 yearConfidence: "approx."
 yearNote: "Added to the archive June 2025."

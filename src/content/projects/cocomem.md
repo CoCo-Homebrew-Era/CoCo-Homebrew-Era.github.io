@@ -4,6 +4,8 @@ category: "Memory & CPU"
 type: "Hardware"
 description: "No-solder CoCo 3 memory expansion that leaves the original RAM in place and can be returned to stock."
 maker: "Jim Brain (RETRO Innovations)"
+makers:
+  - "Jim Brain"
 yearConfidence: "unknown"
 yearNote: "Product page says it's still in development."
 status: "Announced"

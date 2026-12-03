@@ -4,6 +4,8 @@ category: "Games"
 type: "Software"
 description: "Falling-blocks puzzle game for 1 or 2 players, written in machine code."
 maker: "Ciaran Anscomb"
+makers:
+  - "Ciaran Anscomb"
 yearConfidence: "unknown"
 status: "Available"
 cocopedia: "Mentioned"

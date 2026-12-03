@@ -4,6 +4,8 @@ category: "Peripherals & I/O"
 type: "Hardware"
 description: "Arduino-based interface: CoCo joysticks and keyboards on a modern computer, or USB mice and keyboards on a CoCo."
 maker: "Allen Huffman"
+makers:
+  - "Allen Huffman"
 yearConfidence: "unknown"
 status: "Unknown"
 cocopedia: "Own page"

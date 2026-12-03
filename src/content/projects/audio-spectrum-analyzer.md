@@ -4,6 +4,8 @@ category: "Demos & utilities"
 type: "Software"
 description: "CoCo 3 audio spectrum display (2025)."
 maker: "Chet Simpson"
+makers:
+  - "Chet Simpson"
 year: 2025
 yearConfidence: "approx."
 yearNote: "Added to the archive Aug 2025."

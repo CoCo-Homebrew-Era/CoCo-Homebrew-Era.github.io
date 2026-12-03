@@ -4,6 +4,8 @@ category: "Video"
 type: "Hardware"
 description: "Add-on board giving the CoCo 2 composite video output; Snider's first CoCo project."
 maker: "Ed Snider (Zippster)"
+makers:
+  - "Ed Snider (Zippster)"
 year: 2018
 yearConfidence: "approx."
 yearNote: "Project page dated May 2018."

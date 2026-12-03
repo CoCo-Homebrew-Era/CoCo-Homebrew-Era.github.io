@@ -4,6 +4,8 @@ category: "Games"
 type: "Software"
 description: "Released 2025."
 maker: "Steven Dufresne"
+makers:
+  - "Steven Dufresne"
 year: 2025
 yearConfidence: "approx."
 yearNote: "Added to the archive Oct 2025."

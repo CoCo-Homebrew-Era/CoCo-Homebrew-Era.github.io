@@ -4,6 +4,8 @@ category: "Games"
 type: "Software"
 description: "Racing game; Final and CoCoFEST 2025 editions."
 maker: "Ken's CoCo Corner"
+makers:
+  - "Ken's CoCo Corner"
 yearConfidence: "unknown"
 yearNote: "CoCoFEST 2025 edition; first release earlier."
 status: "Available"

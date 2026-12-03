@@ -4,6 +4,8 @@ category: "Storage"
 type: "Hardware"
 description: "MicroSD and USB Drive Paks giving a virtual disk system without a Multi-Pak, with the CoCoNet PC server for remote disks."
 maker: "Roger Taylor"
+makers:
+  - "Roger Taylor"
 yearConfidence: "unknown"
 status: "Unknown"
 cocopedia: "Not checked"

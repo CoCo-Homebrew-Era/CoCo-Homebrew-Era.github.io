@@ -4,6 +4,8 @@ category: "Video"
 type: "Hardware"
 description: "Reverse-engineering of the GIME chip from decapped die images, investigating a rumored 256-color mode."
 maker: "Roger Taylor"
+makers:
+  - "Roger Taylor"
 year: 2021
 yearConfidence: "confirmed"
 yearNote: "Begun November 2021."

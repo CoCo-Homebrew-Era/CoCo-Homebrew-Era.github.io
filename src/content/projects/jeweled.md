@@ -4,6 +4,8 @@ category: "Games"
 type: "Software"
 description: "Bejeweled-style puzzle game for a CoCo 3 with 512K."
 maker: "Roger Taylor"
+makers:
+  - "Roger Taylor"
 year: 2008
 yearConfidence: "confirmed"
 yearNote: "Per CoCopedia's software list."

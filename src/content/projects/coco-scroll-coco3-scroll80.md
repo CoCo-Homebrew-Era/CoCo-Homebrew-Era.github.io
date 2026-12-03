@@ -4,6 +4,8 @@ category: "Dev tools"
 type: "Software"
 description: "Text-scrolling tools for BASIC programmers, for the 32x16 screen and the CoCo 3's 80-column screen."
 maker: "Glen Hewlett"
+makers:
+  - "Glen Hewlett"
 year: 2023
 yearConfidence: "confirmed"
 yearNote: "Released Aug 2023."

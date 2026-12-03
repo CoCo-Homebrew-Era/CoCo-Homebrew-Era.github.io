@@ -4,6 +4,8 @@ category: "Games"
 type: "Software"
 description: "Puzzle game for CoCo 1/2/3 or Dragon."
 maker: "Rick Adams"
+makers:
+  - "Rick Adams"
 yearConfidence: "unknown"
 status: "Available"
 cocopedia: "No page"

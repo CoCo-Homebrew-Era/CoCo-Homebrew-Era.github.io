@@ -4,6 +4,8 @@ category: "Sound"
 type: "Hardware"
 description: "Cartridge with a YMF2149 sound chip, 512K flash, 512K RAM and two 9-pin joystick ports."
 maker: "Ed Snider (Zippster)"
+makers:
+  - "Ed Snider (Zippster)"
 yearConfidence: "unknown"
 status: "Unknown"
 cocopedia: "Own page"

@@ -4,6 +4,8 @@ category: "Memory & CPU"
 type: "Hardware"
 description: "Cartridge adding an AMD Am9511 math coprocessor; about 10x faster floating-point than the BASIC ROM."
 maker: "Don Barber"
+makers:
+  - "Don Barber"
 year: 2023
 yearConfidence: "confirmed"
 yearNote: "Announced March 2023."

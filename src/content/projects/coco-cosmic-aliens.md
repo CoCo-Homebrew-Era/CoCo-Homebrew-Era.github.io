@@ -4,6 +4,8 @@ category: "Games"
 type: "Software"
 description: "Shooter for CoCo 1/2/3 and Dragon."
 maker: "Steve Strow"
+makers:
+  - "Steve Strow"
 yearConfidence: "unknown"
 status: "Available"
 cocopedia: "No page"

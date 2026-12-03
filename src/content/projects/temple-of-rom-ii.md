@@ -4,6 +4,8 @@ category: "Games"
 type: "Software"
 description: "Update of the classic Temple of ROM, CoCo 1/2/3."
 maker: "Rick Adams"
+makers:
+  - "Rick Adams"
 year: 2020
 yearConfidence: "confirmed"
 yearNote: "Released 2020."

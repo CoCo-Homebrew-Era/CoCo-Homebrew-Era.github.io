@@ -4,6 +4,8 @@ category: "Demos & utilities"
 type: "Software"
 description: "Music player for the MEGA mini MPI's OPL3 chip and the CoCo PSG."
 maker: "Ed Snider (Zippster)"
+makers:
+  - "Ed Snider (Zippster)"
 yearConfidence: "unknown"
 status: "Available"
 cocopedia: "Not checked"

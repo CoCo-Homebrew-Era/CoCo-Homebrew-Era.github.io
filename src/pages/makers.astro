@@ -1,0 +1,35 @@
+---
+import Base from '../layouts/Base.astro';
+import { getCollection } from 'astro:content';
+import { url, makerSlug } from '../lib/url';
+
+const projects = await getCollection('projects');
+const byMaker = new Map<string, typeof projects>();
+for (const p of projects) {
+  for (const m of p.data.makers) {
+    if (!byMaker.has(m)) byMaker.set(m, []);
+    byMaker.get(m)!.push(p);
+  }
+}
+const sortKey = (s: string) => s.replace(/^["']+/, '').toLowerCase();
+const makers = [...byMaker.keys()].sort((a, b) => sortKey(a).localeCompare(sortKey(b)));
+const letters = [...new Set(makers.map((m) => sortKey(m)[0].toUpperCase()))];
+---
+<Base title="Makers" description="Everyone behind the projects in the catalogue, with links to their work.">
+  <h1>Makers</h1>
+  <p class="lede">The people, groups and companies behind the projects in the catalogue.</p>
+  <p class="letters">{letters.map((l) => <a href={`#letter-${l}`}>{l}</a>)}</p>
+  {letters.map((letter) => (
+    <section class="makers">
+      <h2 id={`letter-${letter}`}>{letter}</h2>
+      <dl>
+        {makers.filter((m) => sortKey(m)[0].toUpperCase() === letter).map((m) => (
+          <>
+            <dt id={makerSlug(m)}>{m}</dt>
+            <dd>{byMaker.get(m)!.sort((a, b) => a.data.name.localeCompare(b.data.name)).map((p, j) => <>{j > 0 && ' · '}<a href={url(`/projects/${p.id}/`)}>{p.data.name}</a></>)}</dd>
+          </>
+        ))}
+      </dl>
+    </section>
+  ))}
+</Base>

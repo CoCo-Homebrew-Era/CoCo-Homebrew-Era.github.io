@@ -4,6 +4,8 @@ category: "Games"
 type: "Software"
 description: "Semigraphics game added to the archive in 2025."
 maker: "Nick Marentes"
+makers:
+  - "Nick Marentes"
 year: 2025
 yearConfidence: "approx."
 yearNote: "Added to the archive Dec 2025."

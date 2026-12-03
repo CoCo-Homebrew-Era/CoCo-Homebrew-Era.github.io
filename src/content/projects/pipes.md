@@ -4,6 +4,8 @@ category: "Games"
 type: "Software"
 description: "Puzzle arcade game for CoCo 1/2/3 and Dragon (16K)."
 maker: "Nick Marentes"
+makers:
+  - "Nick Marentes"
 year: 2020
 yearConfidence: "confirmed"
 yearNote: "Released Nov 2020."

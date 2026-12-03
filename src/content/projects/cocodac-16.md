@@ -4,6 +4,8 @@ category: "Sound"
 type: "Hardware"
 description: "Recreation of the Orchestra-90 CC stereo music synthesizer cartridge."
 maker: "Ed Snider (Zippster)"
+makers:
+  - "Ed Snider (Zippster)"
 year: 2018
 yearConfidence: "approx."
 yearNote: "Project page dated May 2018."

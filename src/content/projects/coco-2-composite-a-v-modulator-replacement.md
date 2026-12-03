@@ -4,6 +4,8 @@ category: "Video"
 type: "Hardware"
 description: "Drop-in replacement for the CoCo 2's RF modulator, giving composite video and audio."
 maker: "Ed Snider (Zippster)"
+makers:
+  - "Ed Snider (Zippster)"
 year: 2018
 yearConfidence: "approx."
 yearNote: "Project page dated Oct 2018."

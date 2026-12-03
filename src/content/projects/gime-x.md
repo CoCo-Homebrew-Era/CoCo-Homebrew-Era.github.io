@@ -4,6 +4,9 @@ category: "Video"
 type: "Hardware"
 description: "FPGA drop-in replacement for the CoCo 3 GIME chip, adding VGA output and a faster CPU clock mode."
 maker: "Gary Becker (Verilog) and Ed Snider (hardware)"
+makers:
+  - "Gary Becker"
+  - "Ed Snider (Zippster)"
 year: 2019
 yearConfidence: "approx."
 yearNote: "Project page dated March 2019."

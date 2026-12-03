@@ -4,6 +4,8 @@ category: "Storage"
 type: "Hardware"
 description: "IDE hard drive controller cartridge."
 maker: "Glenside Color Computer Club"
+makers:
+  - "Glenside Color Computer Club"
 yearConfidence: "unknown"
 status: "Unknown"
 cocopedia: "Mentioned"

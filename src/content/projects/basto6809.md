@@ -4,6 +4,8 @@ category: "Dev tools"
 type: "Software"
 description: "BASIC-to-6809 compiler written in QB64pe, with binaries for major operating systems."
 maker: "Glen Hewlett"
+makers:
+  - "Glen Hewlett"
 year: 2024
 yearConfidence: "confirmed"
 yearNote: "Released July 2024; updated 2026."

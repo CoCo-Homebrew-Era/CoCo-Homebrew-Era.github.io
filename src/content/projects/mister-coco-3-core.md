@@ -4,6 +4,9 @@ category: "FPGA machines & boards"
 type: "Hardware"
 description: "CoCo 3 core for the MiSTer FPGA platform, with up to 2MB RAM, virtual floppies and hard drives."
 maker: "Stan Hodge (current core, from CoCo3FPGA); earlier port by Roger Taylor"
+makers:
+  - "Stan Hodge"
+  - "Roger Taylor"
 year: 2019
 yearConfidence: "approx."
 yearNote: "Roger Taylor's port existed by 2019; Stan Hodge's core released Dec 2021."

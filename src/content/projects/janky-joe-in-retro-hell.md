@@ -4,6 +4,8 @@ category: "Games"
 type: "Software"
 description: "Platformer with Dragon and CoCo versions."
 maker: "Sloanysoft"
+makers:
+  - "Sloanysoft"
 yearConfidence: "unknown"
 status: "Available"
 cocopedia: "Not checked"

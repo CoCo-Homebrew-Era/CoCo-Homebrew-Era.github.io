@@ -4,6 +4,8 @@ category: "Demos & utilities"
 type: "Software"
 description: "RSA encryption implementation for the CoCo."
 maker: "Don Barber"
+makers:
+  - "Don Barber"
 year: 2022
 yearConfidence: "confirmed"
 yearNote: "Per CoCopedia's timeline."

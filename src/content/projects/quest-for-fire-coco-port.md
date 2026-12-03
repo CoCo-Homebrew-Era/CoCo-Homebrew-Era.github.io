@@ -4,6 +4,8 @@ category: "Games"
 type: "Software"
 description: "Port of a Sanyo/CIP game (2025)."
 maker: "JimG"
+makers:
+  - "JimG"
 year: 2025
 yearConfidence: "approx."
 yearNote: "Added to the archive Sept 2025."

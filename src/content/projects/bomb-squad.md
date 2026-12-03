@@ -4,6 +4,8 @@ category: "Games"
 type: "Software"
 description: "ROM-Pak game released at CoCoFEST! in a reproduction Radio Shack box."
 maker: "John Strong"
+makers:
+  - "John Strong"
 year: 2016
 yearConfidence: "confirmed"
 yearNote: "Per CoCopedia's CoCoBrew list."

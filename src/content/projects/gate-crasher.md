@@ -4,6 +4,8 @@ category: "Games"
 type: "Software"
 description: "CoCo 3 arcade-style game."
 maker: "Nick Marentes"
+makers:
+  - "Nick Marentes"
 yearConfidence: "unknown"
 yearNote: "Maker confirmed: 'Gate Crasher Demo (Nick Marentes) (Coco 3)' is in the Color Computer Archive. Year still unknown."
 status: "Unknown"

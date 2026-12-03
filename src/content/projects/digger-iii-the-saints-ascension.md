@@ -4,6 +4,8 @@ category: "Games"
 type: "Software"
 description: "Arcade platformer in the Lode Runner tradition, with 30+ levels and parallax scrolling; final part of the Digger trilogy. Needs a CoCo 3 with 512K."
 maker: "Chet Simpson (HyperTech Gaming)"
+makers:
+  - "Chet Simpson"
 year: 2020
 yearConfidence: "confirmed"
 yearNote: "Per Curtis Boyle's game list."

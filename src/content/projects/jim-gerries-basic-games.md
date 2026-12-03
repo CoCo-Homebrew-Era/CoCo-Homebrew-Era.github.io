@@ -4,6 +4,8 @@ category: "Games"
 type: "Software"
 description: "Large, ever-growing collection of BASIC games, mostly MC-10 with many CoCo versions."
 maker: "Jim Gerrie"
+makers:
+  - "Jim Gerrie"
 yearConfidence: "unknown"
 yearNote: "Ongoing for years."
 status: "Active"

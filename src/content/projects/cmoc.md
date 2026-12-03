@@ -4,6 +4,8 @@ category: "Dev tools"
 type: "Software"
 description: "C compiler targeting the CoCo and Dragon."
 maker: "Pierre Sarrazin"
+makers:
+  - "Pierre Sarrazin"
 yearConfidence: "unknown"
 status: "Active"
 cocopedia: "No page"

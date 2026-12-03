@@ -4,6 +4,10 @@ category: "Video"
 type: "Hardware"
 description: "FPGA daughterboard in the 6847 socket giving CoCo 1/2 a VGA output."
 maker: "Brendan Donahe, Ed Snider and Steve Spiller"
+makers:
+  - "Brendan Donahe"
+  - "Ed Snider (Zippster)"
+  - "Steve Spiller"
 year: 2017
 yearConfidence: "confirmed"
 yearNote: "Per CoCopedia's timeline."

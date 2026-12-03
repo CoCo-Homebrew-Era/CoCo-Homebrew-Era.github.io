@@ -4,6 +4,8 @@ category: "FPGA machines & boards"
 type: "Hardware"
 description: "Port of the MiSTer CoCo 3 to the older MiST board, reworked to run entirely from SDRAM."
 maker: "Roger Taylor"
+makers:
+  - "Roger Taylor"
 year: 2019
 yearConfidence: "confirmed"
 yearNote: "Port begun 2019."

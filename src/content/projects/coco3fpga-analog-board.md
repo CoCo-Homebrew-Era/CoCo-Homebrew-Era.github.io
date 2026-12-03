@@ -4,6 +4,9 @@ category: "FPGA machines & boards"
 type: "Hardware"
 description: "Add-on for CoCo3FPGA with 4MB SRAM, analog joystick ports, WiFi, RTC and a second serial port; designed by Gary Becker."
 maker: "Ed Snider (Zippster), design by Gary Becker"
+makers:
+  - "Ed Snider (Zippster)"
+  - "Gary Becker"
 year: 2018
 yearConfidence: "approx."
 yearNote: "Project page dated May 2018."

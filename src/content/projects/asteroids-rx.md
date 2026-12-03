@@ -4,6 +4,9 @@ category: "Games"
 type: "Software"
 description: "Asteroids-style shooter (2025)."
 maker: "Allan Turvey and Pere Serrat"
+makers:
+  - "Allan Turvey"
+  - "Pere Serrat"
 year: 2025
 yearConfidence: "approx."
 yearNote: "Added to the archive Oct 2025."

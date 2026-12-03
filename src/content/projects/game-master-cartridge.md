@@ -4,6 +4,8 @@ category: "Sound"
 type: "Hardware"
 description: "Game cartridge platform with an SN76489 sound chip and bank-switched ROM."
 maker: "John Linville"
+makers:
+  - "John Linville"
 year: 2018
 yearConfidence: "confirmed"
 yearNote: "CoCopedia dates it Feb 15, 2018; previewed Winter 2017. ROM is bank-switched flash (~64K)."

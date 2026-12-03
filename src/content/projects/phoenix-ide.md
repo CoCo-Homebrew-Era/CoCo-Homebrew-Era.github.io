@@ -4,6 +4,8 @@ category: "Dev tools"
 type: "Software"
 description: "Windows IDE for 6809/6309 development."
 maker: "Roger Taylor"
+makers:
+  - "Roger Taylor"
 yearConfidence: "unknown"
 status: "Available"
 cocopedia: "Not checked"

@@ -4,6 +4,8 @@ category: "Games"
 type: "Software"
 description: "Hunt the Wumpus for the 64K CoCo 2, and a 3D maze game."
 maker: "Evan Wright"
+makers:
+  - "Evan Wright"
 yearConfidence: "unknown"
 status: "Available"
 cocopedia: "Not checked"

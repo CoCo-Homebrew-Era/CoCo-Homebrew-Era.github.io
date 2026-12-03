@@ -4,6 +4,8 @@ category: "FPGA machines & boards"
 type: "Hardware"
 description: "System board project listed on The Zippster Zone; no details published yet."
 maker: "Ed Snider (Zippster)"
+makers:
+  - "Ed Snider (Zippster)"
 yearConfidence: "unknown"
 status: "Unknown"
 cocopedia: "Not checked"

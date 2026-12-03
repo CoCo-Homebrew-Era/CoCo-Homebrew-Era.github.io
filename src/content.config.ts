@@ -11,6 +11,8 @@ const projects = defineCollection({
     type: z.enum(['Hardware', 'Software']),
     description: z.string(),
     maker: z.string().optional(),
+    // Normalized names for the Makers index (people, groups or companies)
+    makers: z.array(z.string()).default([]),
     year: z.number().int().optional(),
     // How sure we are of the year: confirmed | approx. | unknown
     yearConfidence: z.enum(['confirmed', 'approx.', 'unknown']).default('unknown'),

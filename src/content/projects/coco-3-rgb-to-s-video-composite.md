@@ -4,6 +4,8 @@ category: "Video"
 type: "Hardware"
 description: "Converts the CoCo 3's analog RGB output to S-video and composite."
 maker: "Ed Snider (Zippster)"
+makers:
+  - "Ed Snider (Zippster)"
 year: 2018
 yearConfidence: "approx."
 yearNote: "Project page dated June 2018."

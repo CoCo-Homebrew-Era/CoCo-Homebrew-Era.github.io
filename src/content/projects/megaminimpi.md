@@ -4,6 +4,8 @@ category: "Peripherals & I/O"
 type: "Hardware"
 description: "Four-slot Multi-Pak Interface replacement that adds an OPL3 FM synth and two high-speed UARTs."
 maker: "Ed Snider (Zippster)"
+makers:
+  - "Ed Snider (Zippster)"
 year: 2021
 yearConfidence: "approx."
 yearNote: "On sale and selling out by mid-2021."

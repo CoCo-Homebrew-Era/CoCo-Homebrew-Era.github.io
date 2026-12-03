@@ -4,6 +4,8 @@ category: "FPGA machines & boards"
 type: "Hardware"
 description: "Proposed enhanced GIME with 'CoCo 4' features, spec'd alongside GIME-X."
 maker: "Roger Taylor"
+makers:
+  - "Roger Taylor"
 yearConfidence: "unknown"
 status: "Never released"
 cocopedia: "No page"

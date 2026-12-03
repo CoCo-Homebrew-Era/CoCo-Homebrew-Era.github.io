@@ -4,6 +4,8 @@ category: "Emulators"
 type: "Software"
 description: "Multi-system emulator covering CoCo 1/2/3, Dragon and MC-10."
 maker: "MAME team"
+makers:
+  - "MAME team"
 yearConfidence: "unknown"
 status: "Active"
 cocopedia: "Mentioned"

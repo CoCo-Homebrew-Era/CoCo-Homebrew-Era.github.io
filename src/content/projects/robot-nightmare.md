@@ -4,6 +4,8 @@ category: "Games"
 type: "Software"
 description: "Semigraphics maze shooter for CoCo and Dragon."
 maker: "Ken's CoCo Corner"
+makers:
+  - "Ken's CoCo Corner"
 yearConfidence: "unknown"
 status: "Available"
 cocopedia: "Not checked"

@@ -4,6 +4,8 @@ category: "Dev tools"
 type: "Software"
 description: "Drag-and-drop tool for moving files in and out of .DSK images, with a hex viewer."
 maker: "Glen Hewlett"
+makers:
+  - "Glen Hewlett"
 year: 2026
 yearConfidence: "confirmed"
 yearNote: "Released June 2026."

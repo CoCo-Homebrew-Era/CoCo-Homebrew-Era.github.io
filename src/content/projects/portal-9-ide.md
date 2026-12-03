@@ -4,6 +4,8 @@ category: "Dev tools"
 type: "Software"
 description: "Earlier Windows IDE for CoCo development."
 maker: "Roger Taylor"
+makers:
+  - "Roger Taylor"
 yearConfidence: "unknown"
 status: "Unknown"
 cocopedia: "Not checked"

@@ -4,6 +4,8 @@ category: "Dev tools"
 type: "Software"
 description: "Simplified IDE for CoCo, Dragon and 6809/6309, based on Phoenix; supports ugBASIC and several assemblers."
 maker: "Roger Taylor"
+makers:
+  - "Roger Taylor"
 year: 2024
 yearConfidence: "approx."
 yearNote: "Announced as coming soon in 2024."

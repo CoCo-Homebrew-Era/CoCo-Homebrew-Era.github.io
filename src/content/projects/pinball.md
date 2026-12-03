@@ -4,6 +4,8 @@ category: "Games"
 type: "Software"
 description: "Vintage-style pinball for the CoCo 3."
 maker: "Nick Marentes"
+makers:
+  - "Nick Marentes"
 yearConfidence: "unknown"
 status: "Available"
 cocopedia: "Not checked"

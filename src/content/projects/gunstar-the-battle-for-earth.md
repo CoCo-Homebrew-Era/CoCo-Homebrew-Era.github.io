@@ -4,6 +4,8 @@ category: "Games"
 type: "Software"
 description: "Arcade shoot-'em-up for a CoCo 3 with 512K and a 6309."
 maker: "Nick Marentes"
+makers:
+  - "Nick Marentes"
 year: 2020
 yearConfidence: "confirmed"
 yearNote: "Released Feb 2020."

@@ -4,6 +4,8 @@ category: "Sound"
 type: "Hardware"
 description: "MIDI interface cartridge for CoCo 1/2/3 and Dragon; update of a 2009 design."
 maker: "\"Little\" John Eric Turner"
+makers:
+  - "\"Little\" John Eric Turner"
 year: 2009
 yearConfidence: "confirmed"
 yearNote: "Original 2009 design; V1R2 is a later update."

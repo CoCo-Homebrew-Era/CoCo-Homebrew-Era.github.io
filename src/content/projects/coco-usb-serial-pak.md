@@ -4,6 +4,8 @@ category: "Networking"
 type: "Hardware"
 description: "Cartridge that looks like a Tandy Deluxe RS-232 Pak to the CoCo and a USB serial device to a PC. Open source."
 maker: "Don Barber"
+makers:
+  - "Don Barber"
 year: 2022
 yearConfidence: "confirmed"
 yearNote: "Per CoCopedia's timeline and the designer."

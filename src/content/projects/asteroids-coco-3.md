@@ -4,6 +4,8 @@ category: "Games"
 type: "Software"
 description: "Transcode of Atari's arcade Asteroids from 6502 to 6809; needs a CoCo 3 with 512K."
 maker: "Glen Hewlett"
+makers:
+  - "Glen Hewlett"
 year: 2026
 yearConfidence: "confirmed"
 yearNote: "Released Oct 18, 2026."

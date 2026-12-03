@@ -4,6 +4,8 @@ category: "Storage"
 type: "Software"
 description: "DriveWire server written in Python."
 maker: "Mike Furman"
+makers:
+  - "Mike Furman"
 year: 2016
 yearConfidence: "confirmed"
 yearNote: "v0.1 in 2016 per CoCopedia's timeline; v0.5c in April 2020."

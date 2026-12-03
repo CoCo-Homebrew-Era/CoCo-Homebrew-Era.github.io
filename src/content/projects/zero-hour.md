@@ -4,6 +4,8 @@ category: "Games"
 type: "Software"
 description: "Platform arcade game for the CoCo 3, built on the GunStar engine."
 maker: "Nick Marentes"
+makers:
+  - "Nick Marentes"
 yearConfidence: "unknown"
 status: "Available"
 cocopedia: "Mentioned"

@@ -4,6 +4,8 @@ category: "Networking"
 type: "Hardware"
 description: "Project to connect a CoCo to Ethernet."
 maker: "Allen Huffman"
+makers:
+  - "Allen Huffman"
 yearConfidence: "unknown"
 status: "Unknown"
 cocopedia: "Own page"

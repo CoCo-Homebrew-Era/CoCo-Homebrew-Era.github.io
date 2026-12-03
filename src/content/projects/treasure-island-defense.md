@@ -4,6 +4,8 @@ category: "Games"
 type: "Software"
 description: "CoCo 3 game, v1.1 released 2025."
 maker: "Sheldon MacDonald"
+makers:
+  - "Sheldon MacDonald"
 yearConfidence: "approx."
 yearNote: "Sold on cartridge first (PSG or GMC versions); free DAC version 2023."
 status: "Available"

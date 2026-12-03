@@ -4,6 +4,8 @@ category: "Demos & utilities"
 type: "Software"
 description: "CoCo 3 graphics demos (2025)."
 maker: "Andrew Ayers"
+makers:
+  - "Andrew Ayers"
 year: 2025
 yearConfidence: "approx."
 yearNote: "Added to the archive Aug-Sept 2025."

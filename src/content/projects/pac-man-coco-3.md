@@ -4,6 +4,8 @@ category: "Games"
 type: "Software"
 description: "Transcode of the arcade Pac-Man from Z80 to 6809."
 maker: "Glen Hewlett"
+makers:
+  - "Glen Hewlett"
 year: 2017
 yearConfidence: "approx."
 yearNote: "Date from the blog post's URL."

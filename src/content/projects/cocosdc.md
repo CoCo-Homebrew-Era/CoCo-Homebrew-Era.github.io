@@ -4,6 +4,8 @@ category: "Storage"
 type: "Hardware"
 description: "SD-card cartridge that emulates floppy drives and hard disks, with flash ROM banks; runs SDC-DOS."
 maker: "Darren Atkinson"
+makers:
+  - "Darren Atkinson"
 year: 2009
 yearConfidence: "approx."
 yearNote: "Year per CoCopedia."

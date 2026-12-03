@@ -4,6 +4,8 @@ category: "Storage"
 type: "Software"
 description: "Lightweight DriveWire server."
 maker: "William Astle"
+makers:
+  - "William Astle"
 yearConfidence: "unknown"
 status: "Unknown"
 cocopedia: "Not checked"

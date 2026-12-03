@@ -4,6 +4,8 @@ category: "Games"
 type: "Software"
 description: "Text adventure for CoCo 1/2/3."
 maker: "Ken's CoCo Corner"
+makers:
+  - "Ken's CoCo Corner"
 yearConfidence: "unknown"
 status: "Available"
 cocopedia: "Not checked"

@@ -4,6 +4,8 @@ category: "Networking"
 type: "Hardware"
 description: "Cartridge giving the CoCo a wireless Bluetooth serial link."
 maker: "Roger Taylor"
+makers:
+  - "Roger Taylor"
 year: 2009
 yearConfidence: "confirmed"
 yearNote: "Per CoCopedia's timeline."

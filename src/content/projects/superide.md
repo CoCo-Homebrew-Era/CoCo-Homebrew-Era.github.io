@@ -4,6 +4,8 @@ category: "Storage"
 type: "Hardware"
 description: "IDE/CompactFlash hard drive interface cartridge."
 maker: "Cloud-9"
+makers:
+  - "Cloud-9"
 yearConfidence: "approx."
 yearNote: "After 1994 (Cloud-9 founded 1994)."
 status: "Unknown"

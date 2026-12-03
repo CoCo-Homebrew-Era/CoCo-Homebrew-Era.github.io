@@ -4,6 +4,8 @@ category: "FPGA machines & boards"
 type: "Hardware"
 description: "Ed Snider's clone system board compatible with the CoCo 1 and 2."
 maker: "Ed Snider (Zippster)"
+makers:
+  - "Ed Snider (Zippster)"
 yearConfidence: "unknown"
 status: "Unknown"
 cocopedia: "Not checked"

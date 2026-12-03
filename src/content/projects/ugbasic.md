@@ -4,6 +4,8 @@ category: "Dev tools"
 type: "Software"
 description: "Multi-platform compiled BASIC with CoCo and Dragon targets."
 maker: "Marco Spedaletti (spotlessmind1975)"
+makers:
+  - "Marco Spedaletti (spotlessmind1975)"
 yearConfidence: "unknown"
 status: "Unknown"
 cocopedia: "Not checked"

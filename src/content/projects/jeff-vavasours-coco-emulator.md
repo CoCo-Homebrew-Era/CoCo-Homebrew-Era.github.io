@@ -4,6 +4,8 @@ category: "Emulators"
 type: "Software"
 description: "Early MS-DOS CoCo emulator from the 1990s."
 maker: "Jeff Vavasour"
+makers:
+  - "Jeff Vavasour"
 year: 1993
 yearConfidence: "confirmed"
 yearNote: "CoCo 2 emulator v1.30 is (C) 1993-94."

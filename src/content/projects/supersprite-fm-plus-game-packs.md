@@ -4,6 +4,8 @@ category: "Games"
 type: "Software"
 description: "Packs of AGD games ported to the Super Sprite FM+ for Dragon and CoCo; at least 14 packs by 2025."
 maker: "Pere Serrat"
+makers:
+  - "Pere Serrat"
 year: 2025
 yearConfidence: "approx."
 yearNote: "10th pack released March 2025, NP14 April 2025."

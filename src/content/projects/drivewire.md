@@ -4,6 +4,10 @@ category: "Storage"
 type: "Software"
 description: "Virtual disks, printer and networking served from a PC over the CoCo's bit-banger serial port; DW4 added a Java server."
 maker: "Cloud-9 (Boisy Pitre); DW4 by Aaron Wolfe"
+makers:
+  - "Cloud-9"
+  - "Boisy Pitre"
+  - "Aaron Wolfe"
 year: 2003
 yearConfidence: "confirmed"
 yearNote: "DriveWire began in 2003."

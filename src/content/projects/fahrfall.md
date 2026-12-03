@@ -4,6 +4,8 @@ category: "Games"
 type: "Software"
 description: "Falling-platform action game."
 maker: "John Linville"
+makers:
+  - "John Linville"
 year: 2012
 yearConfidence: "confirmed"
 yearNote: "Written Jan 2012; cartridge release 2014-15."

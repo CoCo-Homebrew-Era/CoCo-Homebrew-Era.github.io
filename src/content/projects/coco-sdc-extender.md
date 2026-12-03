@@ -4,6 +4,8 @@ category: "Storage"
 type: "Hardware"
 description: "Companion board for the CoCoSDC adding 512K RAM, 512K flash and an OPL3 stereo sound chip."
 maker: "Jim Brain (RETRO Innovations)"
+makers:
+  - "Jim Brain"
 year: 2019
 yearConfidence: "approx."
 yearNote: "Prototype photos uploaded around Feb 2019."

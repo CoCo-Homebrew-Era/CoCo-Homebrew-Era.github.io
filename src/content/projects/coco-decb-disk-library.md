@@ -4,6 +4,8 @@ category: "Dev tools"
 type: "Software"
 description: "Assembly library for LOADM, SAVEM and file I/O without the Disk BASIC ROM."
 maker: "Glen Hewlett"
+makers:
+  - "Glen Hewlett"
 year: 2026
 yearConfidence: "confirmed"
 yearNote: "Released Aug 2026."

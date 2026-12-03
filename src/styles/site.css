@@ -68,3 +68,10 @@ dl.facts dd { margin: 0; }
 .post-list li { border-bottom: 1px solid var(--line); padding: .8rem 0; }
 .post-list time { color: var(--muted); font-size: .88rem; display: block; }
 .tags a { font-size: .85rem; margin-right: .5rem; }
+
+/* Makers index */
+.letters a { margin-right: .6rem; font-weight: 600; text-decoration: none; }
+.makers h2 { border-bottom: 1px solid var(--line); padding-bottom: .2rem; }
+.makers dt { font-weight: 600; margin-top: .9rem; scroll-margin-top: 1rem; }
+.makers dd { margin: .15rem 0 0; }
+.makers dt:target { background: #eaf6e8; }

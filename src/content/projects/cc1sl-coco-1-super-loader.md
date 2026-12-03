@@ -4,6 +4,8 @@ category: "Dev tools"
 type: "Software"
 description: "Makes large machine-language programs loadable on the CoCo 1."
 maker: "Glen Hewlett"
+makers:
+  - "Glen Hewlett"
 year: 2024
 yearConfidence: "confirmed"
 yearNote: "Released July 2024."

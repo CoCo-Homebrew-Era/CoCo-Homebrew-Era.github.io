@@ -4,6 +4,8 @@ category: "Memory & CPU"
 type: "Hardware"
 description: "Smaller companion to CocoMEM; no details published yet."
 maker: "Jim Brain (RETRO Innovations)"
+makers:
+  - "Jim Brain"
 yearConfidence: "unknown"
 status: "Announced"
 cocopedia: "Not checked"

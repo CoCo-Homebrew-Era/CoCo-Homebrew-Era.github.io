@@ -22,6 +22,7 @@ category: "Storage"
 type: "Hardware"          # Hardware | Software
 description: "One or two sentences."
 maker: "Darren Atkinson"
+makers: ["Darren Atkinson"] # names for the Makers index; one entry per person or group
 year: 2009
 yearConfidence: "approx." # confirmed | approx. | unknown
 yearNote: "Where the year came from."

@@ -4,6 +4,8 @@ category: "FPGA machines & boards"
 type: "Hardware"
 description: "Open-source KiCad recreations of CoCo 2 and CoCo 3 motherboards; Athena recreates the 26-3334 CoCo 3 board."
 maker: "qbancoffee"
+makers:
+  - "qbancoffee"
 yearConfidence: "unknown"
 status: "Available"
 cocopedia: "Not checked"

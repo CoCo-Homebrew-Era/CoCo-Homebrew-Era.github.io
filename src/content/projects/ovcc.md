@@ -4,6 +4,8 @@ category: "Emulators"
 type: "Software"
 description: "Portable fork of VCC for Linux and macOS."
 maker: "Joseph Forgione (per CoCopedia)"
+makers:
+  - "Joseph Forgione"
 year: 2023
 yearConfidence: "approx."
 yearNote: "Year per CoCopedia."

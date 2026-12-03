@@ -4,6 +4,8 @@ category: "Peripherals & I/O"
 type: "Hardware"
 description: "Project to interface an Arduino to the CoCo."
 maker: "Boisy Pitre"
+makers:
+  - "Boisy Pitre"
 yearConfidence: "unknown"
 status: "Unknown"
 cocopedia: "Own page"

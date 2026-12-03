@@ -4,6 +4,8 @@ category: "Games"
 type: "Software"
 description: "Cartridge game released at the 2016 CoCoFEST in a molded case and printed box."
 maker: "John Linville"
+makers:
+  - "John Linville"
 year: 2016
 yearConfidence: "confirmed"
 yearNote: "Released at the 2016 CoCoFEST."

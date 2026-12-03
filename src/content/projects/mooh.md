@@ -4,6 +4,8 @@ category: "Storage"
 type: "Hardware"
 description: "Cartridge combining 512K memory expansion with an SD card interface, for Dragon and CoCo."
 maker: "Tormod Volden and team"
+makers:
+  - "Tormod Volden"
 year: 2018
 yearConfidence: "approx."
 yearNote: "Working board shown April 2018."

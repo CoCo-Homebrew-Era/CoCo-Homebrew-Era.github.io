@@ -4,6 +4,8 @@ category: "Memory & CPU"
 type: "Hardware"
 description: "512K SRAM memory upgrade for the CoCo 3."
 maker: "Cloud-9"
+makers:
+  - "Cloud-9"
 yearConfidence: "approx."
 yearNote: "After 1994 (Cloud-9 founded 1994)."
 status: "Unknown"

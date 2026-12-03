@@ -4,6 +4,8 @@ category: "Operating systems"
 type: "Software"
 description: "Disk operating system for the CoCo; version 0.5A released May 2020."
 maker: "Brett Gordon"
+makers:
+  - "Brett Gordon"
 year: 2020
 yearConfidence: "approx."
 yearNote: "v0.5A released May 2020; earlier versions possible."

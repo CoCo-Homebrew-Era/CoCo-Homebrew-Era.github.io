@@ -4,6 +4,8 @@ category: "Video"
 type: "Hardware"
 description: "Pi Zero-based scaler with CoCo support; CoCo 3 RGB needs an extra ADC board, and artifact colors are emulated."
 maker: "hoglet67 (David Banks)"
+makers:
+  - "David Banks (hoglet67)"
 yearConfidence: "unknown"
 status: "Active"
 cocopedia: "Mentioned"
