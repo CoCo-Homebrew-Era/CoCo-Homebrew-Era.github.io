@@ -2,7 +2,7 @@
 name: "Ken's CoCo Corner (other titles)"
 category: "Games"
 type: "Software"
-description: "Spy, Nutroid, Target Jumper, Mr. Maze, Interplanetary Trash Collector, Air Raid and Darn It!, beyond the titles listed separately."
+description: "Spy, Nutroid, Target Jumper, Mr. Maze, Interplanetary Trash Collector, Air Raid, Darn It!, Meteor Mess, Minefield and NiMC-10, beyond the titles listed separately."
 maker: "Ken's CoCo Corner"
 makers:
   - "Ken's CoCo Corner"
