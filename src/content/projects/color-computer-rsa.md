@@ -15,4 +15,4 @@ sources:
   - "https://www.cocopedia.com/wiki/Timeline"
 ---
 
-<!-- Write-up goes here. Keep it factual and link your sources above. -->
+Color Computer RSA is Don Barber's implementation of RSA public-key encryption for the CoCo, released in 2022. It was one of a run of projects that also included his [USB Serial Pak](../coco-usb-serial-pak/) and [Am9511 Pak](../coco-am9511-pak/).

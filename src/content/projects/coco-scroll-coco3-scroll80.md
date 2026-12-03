@@ -15,4 +15,4 @@ sources:
   - "https://nowhereman999.wordpress.com/"
 ---
 
-<!-- Write-up goes here. Keep it factual and link your sources above. -->
+CoCo_Scroll and CoCo3_Scroll80 are Glen Hewlett's text-scrolling tools for BASIC programmers. The first works on the standard 32x16 text screen and the second on the CoCo 3's 80-column screen. Released August 2023, on GitHub.

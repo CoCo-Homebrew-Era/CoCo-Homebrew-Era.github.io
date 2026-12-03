@@ -15,4 +15,4 @@ sources:
   - "https://nowhereman999.wordpress.com/"
 ---
 
-<!-- Write-up goes here. Keep it factual and link your sources above. -->
+cc1sl (CoCo 1 Super Loader) is Glen Hewlett's utility for making large machine-language programs loadable on a CoCo 1. It's written in QB64pe and came out in July 2024, alongside his [BasTo6809](../basto6809/) compiler.

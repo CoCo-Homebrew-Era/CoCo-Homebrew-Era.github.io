@@ -15,4 +15,4 @@ sources:
   - "https://nowhereman999.wordpress.com/"
 ---
 
-<!-- Write-up goes here. Keep it factual and link your sources above. -->
+Glen Hewlett's CoCo DECB Disk Library is a standalone assembly library for loading and saving machine-language files (LOADM and SAVEM) and reading or writing files byte by byte. It works without the Disk BASIC ROM, so game programmers can use disk files after switching the ROM out. Released August 2026, on GitHub.

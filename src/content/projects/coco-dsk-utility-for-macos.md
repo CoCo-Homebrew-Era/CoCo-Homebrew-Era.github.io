@@ -15,4 +15,4 @@ sources:
   - "https://nowhereman999.wordpress.com/"
 ---
 
-<!-- Write-up goes here. Keep it factual and link your sources above. -->
+Glen Hewlett's CoCo DSK Utility is a drag-and-drop Mac app for moving files in and out of .DSK disk images, with a hex viewer. It's built around the decb command-line tool from [ToolShed](../toolshed/) and comes in Apple-silicon and Intel versions. Released June 2026, on GitHub.

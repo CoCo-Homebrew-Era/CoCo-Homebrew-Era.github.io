@@ -12,4 +12,4 @@ boyle: "n/a"
 sources: []
 ---
 
-<!-- Write-up goes here. Keep it factual and link your sources above. -->
+Rainbow IDE is Roger Taylor's Windows development environment for CoCo assembly projects. It's still sold through his store, and was followed by his [Portal-9](../portal-9-ide/) and [Phoenix](../phoenix-ide/) IDEs.

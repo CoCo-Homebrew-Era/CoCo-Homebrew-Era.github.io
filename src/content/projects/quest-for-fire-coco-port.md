@@ -14,4 +14,4 @@ boyle: "Not found"
 sources: []
 ---
 
-<!-- Write-up goes here. Keep it factual and link your sources above. -->
+This is a CoCo port, by "JimG", of Quest for Fire, a game credited to Sanyo and the CIP. It was added to the Color Computer Archive in September 2025, on disk and cassette.

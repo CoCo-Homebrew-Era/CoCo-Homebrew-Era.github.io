@@ -15,4 +15,4 @@ sources:
   - "https://www.cocopedia.com/wiki/index.php/Software"
 ---
 
-<!-- Write-up goes here. Keep it factual and link your sources above. -->
+Jeweled is Roger Taylor's 2008 Bejeweled-style puzzle game for the CoCo 3. It needs 512K.

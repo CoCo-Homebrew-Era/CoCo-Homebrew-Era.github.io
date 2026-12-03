@@ -14,4 +14,4 @@ boyle: "Not found"
 sources: []
 ---
 
-<!-- Write-up goes here. Keep it factual and link your sources above. -->
+Mister Mind is Chris Bilodeau's Mastermind-style code-breaking game for the CoCo 3. Version 2.1 was added to the Color Computer Archive in August 2025.

@@ -12,4 +12,4 @@ boyle: "n/a"
 sources: []
 ---
 
-<!-- Write-up goes here. Keep it factual and link your sources above. -->
+ugBASIC is Marco Spedaletti's compiled BASIC that targets many 8-bit computers, the CoCo and Dragon among them, from the same source code. Spedaletti (spotlessmind1975) uses it for his BASIC 10-Liner contest entries such as [Dojo Floats](../dojo-floats-beyond-the-door/), which run on the CoCo and several other machines. Roger Taylor added ugBASIC support to his [CoCo Studio](../coco-studio/) IDE.

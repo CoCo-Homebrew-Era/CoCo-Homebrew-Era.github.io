@@ -14,4 +14,4 @@ boyle: "n/a"
 sources: []
 ---
 
-<!-- Write-up goes here. Keep it factual and link your sources above. -->
+CoCoSDC 2 is the successor to Darren Atkinson's [CoCoSDC](../cocosdc/), from Tuc. It was kept quiet until its announcement at the end of November 2026. Details of what it adds over the original haven't been published yet. Jim Brain wrote years earlier that his [CoCo SDC Extender](../coco-sdc-extender/) design might be folded into a later CoCoSDC, but there's no word yet on whether CoCoSDC 2 is connected.

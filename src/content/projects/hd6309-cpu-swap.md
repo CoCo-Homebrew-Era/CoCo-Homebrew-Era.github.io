@@ -13,4 +13,6 @@ boyle: "n/a"
 sources: []
 ---
 
-<!-- Write-up goes here. Keep it factual and link your sources above. -->
+The Hitachi HD6309 is a drop-in replacement for the CoCo's Motorola 6809. It runs all 6809 code, but also has extra registers and instructions and a faster "native" mode. Those features weren't documented by Hitachi; they became widely known in the early 1990s after Hirotsugu Kakugawa posted details to Usenet.
+
+The discovery led directly to [NitrOS-9](../nitros-9/), which was written to use the 6309's native mode. Swapping in a 6309 is now a common CoCo 3 upgrade, and several new games require one, including [GunStar](../gunstar-the-battle-for-earth/) and [Rick Dangerous](../rick-dangerous-coco-3/).

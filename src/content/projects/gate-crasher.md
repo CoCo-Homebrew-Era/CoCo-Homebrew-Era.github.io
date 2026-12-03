@@ -13,4 +13,4 @@ boyle: "Yes"
 sources: []
 ---
 
-<!-- Write-up goes here. Keep it factual and link your sources above. -->
+Gate Crasher is a CoCo 3 game by Nick Marentes. A demo version, "Gate Crasher Demo", is in the Color Computer Archive and Curtis Boyle's game list includes it, but we haven't confirmed its release date or whether a full version came out.
