@@ -3,16 +3,18 @@ name: "BATTLEZ"
 category: "Games"
 type: "Software"
 description: "Tank shoot-out with obstacles, for the CoCo 3 or a 64K CoCo."
-maker: "blade-oh"
+maker: "Grant Bloedow (blade-oh)"
 makers:
-  - "blade-oh"
-yearConfidence: "unknown"
-yearNote: "Details from the itch.io listing title; the page itself was not reachable."
+  - "Grant Bloedow (blade-oh)"
+year: 2026
+yearConfidence: "approx."
+yearNote: "Added to the archive Oct 22, 2026, credited to Grant Bloedow."
 status: "Available"
-cocopedia: "Not checked"
-cca: "Not checked"
+cocopedia: "No page"
+cca: "Yes"
 boyle: "Not checked"
 sources:
+  - "https://colorcomputerarchive.com/updates/2026"
   - "https://blade-oh.itch.io/battlzn-1"
 ---
 

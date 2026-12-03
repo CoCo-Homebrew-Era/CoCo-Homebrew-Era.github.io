@@ -3,16 +3,18 @@ name: "Galactus (blade-oh)"
 category: "Games"
 type: "Software"
 description: "Homage to a famous arcade game, for a CoCo 3 with 512K, with an optional 6309 mode."
-maker: "blade-oh"
+maker: "Grant Bloedow (blade-oh)"
 makers:
-  - "blade-oh"
-yearConfidence: "unknown"
-yearNote: "Details from the itch.io listing title; the page itself was not reachable."
+  - "Grant Bloedow (blade-oh)"
+year: 2026
+yearConfidence: "approx."
+yearNote: "Added to the archive Oct 22, 2026 (Coco 3), credited to Grant Bloedow."
 status: "Available"
-cocopedia: "Not checked"
-cca: "Not checked"
+cocopedia: "No page"
+cca: "Yes"
 boyle: "Not checked"
 sources:
+  - "https://colorcomputerarchive.com/updates/2026"
   - "https://blade-oh.itch.io/galactus"
 ---
 

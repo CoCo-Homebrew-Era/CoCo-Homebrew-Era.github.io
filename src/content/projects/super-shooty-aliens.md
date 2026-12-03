@@ -9,8 +9,8 @@ makers:
 yearConfidence: "unknown"
 yearNote: "Platform taken from itch.io tags; the page itself was not reachable to confirm."
 status: "Available"
-cocopedia: "Not checked"
-cca: "Not checked"
+cocopedia: "No page"
+cca: "Not found"
 boyle: "Not checked"
 sources:
   - "https://8bitsinthebasement.itch.io/super-shooty-aliens"

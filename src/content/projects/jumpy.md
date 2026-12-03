@@ -6,12 +6,15 @@ description: "Doodle Jump clone for the CoCo, with support for the CoCo PSG soun
 maker: "MatchyGames"
 makers:
   - "MatchyGames"
-yearConfidence: "unknown"
+year: 2020
+yearConfidence: "approx."
+yearNote: "Added to the archive Nov 2020 (SG-12, CoCo PSG)."
 status: "Available"
-cocopedia: "Not checked"
-cca: "Not checked"
+cocopedia: "No page"
+cca: "Yes"
 boyle: "Not checked"
 sources:
+  - "https://colorcomputerarchive.com/updates/2020"
   - "https://matchygames.itch.io/jumpy"
 ---
 

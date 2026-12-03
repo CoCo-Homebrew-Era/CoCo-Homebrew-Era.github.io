@@ -6,12 +6,15 @@ description: "Mini shooter recreating the opening stages of an Atari 2600 tank g
 maker: "MatchyGames"
 makers:
   - "MatchyGames"
-yearConfidence: "unknown"
+year: 2021
+yearConfidence: "approx."
+yearNote: "Added to the archive March 2021 (SG-24, CoCo PSG)."
 status: "Available"
-cocopedia: "Not checked"
-cca: "Not checked"
+cocopedia: "No page"
+cca: "Yes"
 boyle: "Not checked"
 sources:
+  - "https://colorcomputerarchive.com/updates/2021"
   - "https://matchygames.itch.io/tank-out"
 ---
 

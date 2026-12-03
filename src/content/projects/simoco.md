@@ -8,8 +8,8 @@ makers:
   - "8bitsinthebasement"
 yearConfidence: "unknown"
 status: "Available"
-cocopedia: "Not checked"
-cca: "Not checked"
+cocopedia: "No page"
+cca: "Not found"
 boyle: "Not checked"
 sources:
   - "https://8bitsinthebasement.itch.io/simoco"

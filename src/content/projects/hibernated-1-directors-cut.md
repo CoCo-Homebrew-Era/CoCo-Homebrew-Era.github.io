@@ -10,8 +10,8 @@ year: 2021
 yearConfidence: "confirmed"
 yearNote: "CoCo version added in release 7, 6 June 2021."
 status: "Available"
-cocopedia: "Not checked"
-cca: "Not checked"
+cocopedia: "No page"
+cca: "Not found"
 boyle: "Not checked"
 sources:
   - "https://8bitgames.itch.io/hibernated1"

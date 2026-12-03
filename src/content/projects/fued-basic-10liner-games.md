@@ -10,8 +10,8 @@ year: 2025
 yearConfidence: "confirmed"
 yearNote: "Both entered in BASIC 10Liner 2025."
 status: "Available"
-cocopedia: "Not checked"
-cca: "Not checked"
+cocopedia: "No page"
+cca: "Not found"
 boyle: "Not checked"
 sources:
   - "https://bunsen.itch.io/5-tides-at-the-purple-oyster-beach-trs-80-color-computer-by-fued"

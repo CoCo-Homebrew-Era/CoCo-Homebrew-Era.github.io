@@ -8,12 +8,13 @@ makers:
   - "Nick Marentes"
 year: 2026
 yearConfidence: "confirmed"
-yearNote: "Created in 1992 but never finished; first released on itch.io in November 2026."
+yearNote: "Created in 1992 (CoCopedia's software list gives 1992) but never finished; the archive has had its mini manual since 2021. First released on itch.io in November 2026."
 status: "Available"
-cocopedia: "Not checked"
-cca: "Not checked"
+cocopedia: "Mentioned"
+cca: "Related (mini manual only)"
 boyle: "Not checked"
 sources:
+  - "https://www.cocopedia.com/wiki/index.php/Software"
   - "https://nickolasmarentes.itch.io/cosmic-ambush"
 ---
 

@@ -53,7 +53,7 @@ const yearText = d.year ? (d.yearConfidence === 'approx.' ? `c. ${d.year}` : Str
     {refs.map((r) => (
       <>
         <dt>{r.label}</dt>
-        <dd>{PRESENT.includes(r.value!) ? <a href={r.href}>{r.value}</a> : r.value}</dd>
+        <dd>{(PRESENT.includes(r.value!) || r.value!.startsWith('Related')) ? <a href={r.href}>{r.value}</a> : r.value}</dd>
       </>
     ))}
   </dl>

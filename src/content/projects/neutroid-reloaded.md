@@ -10,8 +10,8 @@ year: 2026
 yearConfidence: "confirmed"
 yearNote: "Published on itch.io in November 2026."
 status: "Available"
-cocopedia: "Not checked"
-cca: "Not checked"
+cocopedia: "No page"
+cca: "Not found"
 boyle: "Own page"
 sources:
   - "https://nickolasmarentes.itch.io/neutroid-reloaded"

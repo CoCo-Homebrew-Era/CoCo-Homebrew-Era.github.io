@@ -11,8 +11,8 @@ year: 2022
 yearConfidence: "approx."
 yearNote: "File names on the itch.io page are dated 2022."
 status: "Available"
-cocopedia: "Not checked"
-cca: "Not checked"
+cocopedia: "No page"
+cca: "Not found"
 boyle: "Not checked"
 sources:
   - "https://sloanysoft.itch.io/hitchdragon"
