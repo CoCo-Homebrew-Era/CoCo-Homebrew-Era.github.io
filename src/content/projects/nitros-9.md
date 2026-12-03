@@ -1,5 +1,6 @@
 ---
 name: "NitrOS-9"
+section: "OS"
 category: "Operating systems"
 type: "Software"
 description: "Community rewrite of OS-9 Level 1/2, tuned for the 6309 and also built for the 6809."

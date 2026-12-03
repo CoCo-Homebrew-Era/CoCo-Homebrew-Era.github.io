@@ -1,5 +1,6 @@
 ---
 name: "CoCo PSG"
+section: "Peripherals"
 category: "Sound"
 type: "Hardware"
 description: "Cartridge with a YMF2149 sound chip, 512K flash, 512K RAM and two 9-pin joystick ports."

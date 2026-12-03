@@ -1,5 +1,6 @@
 ---
 name: "Portal-9 IDE"
+section: "Applications"
 category: "Dev tools"
 type: "Software"
 description: "Earlier Windows IDE for CoCo development."

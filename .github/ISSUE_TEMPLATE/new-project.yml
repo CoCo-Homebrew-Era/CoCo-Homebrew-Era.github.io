@@ -8,10 +8,10 @@ body:
     attributes: { label: Project name }
     validations: { required: true }
   - type: dropdown
-    id: type
+    id: section
     attributes:
-      label: Type
-      options: [Hardware, Software]
+      label: Section
+      options: [Games, Applications, OS, Internal hardware, Peripherals, Other]
     validations: { required: true }
   - type: input
     id: maker
@@ -26,7 +26,7 @@ body:
       options: [Active, Available, Announced, Discontinued, Never released, Unknown]
   - type: textarea
     id: description
-    attributes: { label: What is it?, description: One or two sentences }
+    attributes: { label: "What is it?", description: One or two sentences }
     validations: { required: true }
   - type: textarea
     id: sources

@@ -1,5 +1,6 @@
 ---
 name: "GMC chiptune player"
+section: "Applications"
 category: "Demos & utilities"
 type: "Software"
 description: "ROM-based player for VGM-derived music on the Game Master Cartridge."

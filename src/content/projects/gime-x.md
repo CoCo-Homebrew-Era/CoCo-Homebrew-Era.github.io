@@ -1,5 +1,6 @@
 ---
 name: "GIME-X"
+section: "Internal hardware"
 category: "Video"
 type: "Hardware"
 description: "FPGA drop-in replacement for the CoCo 3 GIME chip, adding VGA output and a faster CPU clock mode."

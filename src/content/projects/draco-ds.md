@@ -1,5 +1,6 @@
 ---
 name: "Draco-DS"
+section: "Applications"
 category: "Emulators"
 type: "Software"
 description: "Dragon/CoCo emulator for the Nintendo DS (2025)."

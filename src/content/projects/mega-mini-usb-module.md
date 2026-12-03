@@ -1,5 +1,6 @@
 ---
 name: "Mega-mini USB module"
+section: "Peripherals"
 category: "Peripherals & I/O"
 type: "Hardware"
 description: "USB add-on for the MEGA mini MPI's high-speed serial ports."

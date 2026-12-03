@@ -1,5 +1,6 @@
 ---
 name: "CoCo 2 USB power mod"
+section: "Internal hardware"
 category: "Peripherals & I/O"
 type: "Hardware"
 description: "Replaces the CoCo 2 linear supply with USB power."

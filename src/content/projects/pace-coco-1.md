@@ -1,5 +1,6 @@
 ---
 name: "PACE CoCo 1"
+section: "Other"
 category: "FPGA machines & boards"
 type: "Hardware"
 description: "CoCo 1 implemented inside the PACE FPGA arcade/computer framework."

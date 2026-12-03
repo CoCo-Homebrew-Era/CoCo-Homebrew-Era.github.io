@@ -1,5 +1,6 @@
 ---
 name: "BATTLEZ"
+section: "Games"
 category: "Games"
 type: "Software"
 description: "Tank shoot-out with obstacles, for the CoCo 3 or a 64K CoCo."

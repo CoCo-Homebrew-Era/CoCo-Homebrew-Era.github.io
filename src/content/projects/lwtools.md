@@ -1,5 +1,6 @@
 ---
 name: "LWTOOLS"
+section: "Applications"
 category: "Dev tools"
 type: "Software"
 description: "lwasm/lwlink cross-assembler and linker for 6809/6309."

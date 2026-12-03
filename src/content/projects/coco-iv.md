@@ -1,5 +1,6 @@
 ---
 name: "CoCo IV"
+section: "Other"
 category: "FPGA machines & boards"
 type: "Hardware"
 description: "System board project listed on The Zippster Zone; no details published yet."

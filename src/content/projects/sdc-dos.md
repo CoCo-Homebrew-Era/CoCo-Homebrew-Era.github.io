@@ -1,5 +1,6 @@
 ---
 name: "SDC-DOS"
+section: "OS"
 category: "Operating systems"
 type: "Software"
 description: "Disk BASIC extension that drives the CoCoSDC."

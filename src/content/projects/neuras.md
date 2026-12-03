@@ -1,5 +1,6 @@
 ---
 name: "Neuras"
+section: "Games"
 category: "Games"
 type: "Software"
 description: "Released 2025 for disk and cassette."

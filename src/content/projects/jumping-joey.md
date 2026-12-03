@@ -1,5 +1,6 @@
 ---
 name: "Jumping Joey"
+section: "Games"
 category: "Games"
 type: "Software"
 description: "Game released in 2022."

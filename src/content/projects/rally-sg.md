@@ -1,5 +1,6 @@
 ---
 name: "Rally-SG"
+section: "Games"
 category: "Games"
 type: "Software"
 description: "Semigraphics take on Namco's Rally-X for CoCo and Dragon."

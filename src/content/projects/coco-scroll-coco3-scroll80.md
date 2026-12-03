@@ -1,5 +1,6 @@
 ---
 name: "CoCo_Scroll / CoCo3_Scroll80"
+section: "Applications"
 category: "Dev tools"
 type: "Software"
 description: "Text-scrolling tools for BASIC programmers, for the 32x16 screen and the CoCo 3's 80-column screen."

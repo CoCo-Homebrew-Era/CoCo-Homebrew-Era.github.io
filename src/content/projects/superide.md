@@ -1,5 +1,6 @@
 ---
 name: "SuperIDE"
+section: "Peripherals"
 category: "Storage"
 type: "Hardware"
 description: "IDE/CompactFlash hard drive interface cartridge."

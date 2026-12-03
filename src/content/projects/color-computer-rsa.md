@@ -1,5 +1,6 @@
 ---
 name: "Color Computer RSA"
+section: "Applications"
 category: "Demos & utilities"
 type: "Software"
 description: "RSA encryption implementation for the CoCo."

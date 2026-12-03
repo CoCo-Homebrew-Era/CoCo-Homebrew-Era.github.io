@@ -1,5 +1,6 @@
 ---
 name: "Dunjunz"
+section: "Games"
 category: "Games"
 type: "Software"
 description: "25-level monster-and-magic game for 1 to 4 players, rewritten from Julian Avis's BBC Micro original; has a Game Master Cartridge edition."

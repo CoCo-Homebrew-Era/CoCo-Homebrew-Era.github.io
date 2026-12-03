@@ -1,5 +1,6 @@
 ---
 name: "CoCoBan"
+section: "Games"
 category: "Games"
 type: "Software"
 description: "Sokoban-style puzzle game for the CoCo 3, with a few twists."

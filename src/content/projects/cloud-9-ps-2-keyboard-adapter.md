@@ -1,5 +1,6 @@
 ---
 name: "Cloud-9 PS/2 keyboard adapter"
+section: "Internal hardware"
 category: "Peripherals & I/O"
 type: "Hardware"
 description: "Hardware keyboard emulator that lets any PS/2 keyboard drive a CoCo."

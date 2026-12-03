@@ -1,5 +1,6 @@
 ---
 name: "CMOC"
+section: "Applications"
 category: "Dev tools"
 type: "Software"
 description: "C compiler targeting the CoCo and Dragon."

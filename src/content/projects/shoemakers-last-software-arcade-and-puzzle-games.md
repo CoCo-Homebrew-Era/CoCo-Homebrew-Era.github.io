@@ -1,5 +1,6 @@
 ---
 name: "Shoemaker's Last Software arcade and puzzle games"
+section: "Games"
 category: "Games"
 type: "Software"
 description: "Ms Paku, Paku Paku, Ghost Rush (with Halloween and Winter editions), Goop Rush, CoCo Ladder, Camel, Lava Hero, Fire Playtest VII, Christmas Match, Oodles, Lad vs. Sewer Slimes and Dungeon Crawl v2.0; several also have MC-10 versions."

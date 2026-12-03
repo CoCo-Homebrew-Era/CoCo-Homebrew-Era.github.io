@@ -1,5 +1,6 @@
 ---
 name: "CoCoDragonFlexiMIDI"
+section: "Peripherals"
 category: "Sound"
 type: "Hardware"
 description: "MIDI interface cartridge for CoCo 1/2/3 and Dragon; update of a 2009 design."

@@ -1,5 +1,6 @@
 ---
 name: "Space Bandits"
+section: "Games"
 category: "Games"
 type: "Software"
 description: "Homebrew game reviewed on The CoCo Crew Podcast (episode 69)."

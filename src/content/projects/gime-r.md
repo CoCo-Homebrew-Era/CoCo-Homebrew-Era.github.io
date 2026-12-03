@@ -1,5 +1,6 @@
 ---
 name: "GIME-R"
+section: "Internal hardware"
 category: "FPGA machines & boards"
 type: "Hardware"
 description: "Proposed enhanced GIME with 'CoCo 4' features, spec'd alongside GIME-X."

@@ -1,5 +1,6 @@
 ---
 name: "CoCo USB Serial Pak"
+section: "Peripherals"
 category: "Networking"
 type: "Hardware"
 description: "Cartridge that looks like a Tandy Deluxe RS-232 Pak to the CoCo and a USB serial device to a PC. Open source."

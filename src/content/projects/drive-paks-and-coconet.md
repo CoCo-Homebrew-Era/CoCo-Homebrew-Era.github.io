@@ -1,5 +1,6 @@
 ---
 name: "Drive Paks and CoCoNet"
+section: "Peripherals"
 category: "Storage"
 type: "Hardware"
 description: "MicroSD and USB Drive Paks giving a virtual disk system without a Multi-Pak, with the CoCoNet PC server for remote disks."

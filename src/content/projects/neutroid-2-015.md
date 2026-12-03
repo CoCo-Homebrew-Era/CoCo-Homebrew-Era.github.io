@@ -1,5 +1,6 @@
 ---
 name: "Neutroid 2.015"
+section: "Games"
 category: "Games"
 type: "Software"
 description: "Free updated release of Neutroid; runs on any CoCo with 16K."

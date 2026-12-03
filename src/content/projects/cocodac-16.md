@@ -1,5 +1,6 @@
 ---
 name: "CoCoDAC-16"
+section: "Peripherals"
 category: "Sound"
 type: "Hardware"
 description: "Recreation of the Orchestra-90 CC stereo music synthesizer cartridge."

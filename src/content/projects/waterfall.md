@@ -1,5 +1,6 @@
 ---
 name: "Waterfall"
+section: "Games"
 category: "Games"
 type: "Software"
 description: "Semigraphics game by Nick Marentes."

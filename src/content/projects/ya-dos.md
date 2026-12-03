@@ -1,5 +1,6 @@
 ---
 name: "YA-DOS"
+section: "OS"
 category: "Operating systems"
 type: "Software"
 description: "Disk operating system for the CoCo; version 0.5A released May 2020."

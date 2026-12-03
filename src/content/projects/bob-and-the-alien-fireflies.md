@@ -1,5 +1,6 @@
 ---
 name: "Bob and the Alien Fireflies"
+section: "Games"
 category: "Games"
 type: "Software"
 description: "Bob sets up home on a new 8-bit computer; CoCo/Dragon version."

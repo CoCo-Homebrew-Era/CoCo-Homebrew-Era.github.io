@@ -1,5 +1,6 @@
 ---
 name: "GunStar - The Battle for Earth"
+section: "Games"
 category: "Games"
 type: "Software"
 description: "Arcade shoot-'em-up for a CoCo 3 with 512K and a 6309."

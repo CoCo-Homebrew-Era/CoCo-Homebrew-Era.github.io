@@ -1,5 +1,6 @@
 ---
 name: "CoCoNut"
+section: "Applications"
 category: "Emulators"
 type: "Software"
 description: "CoCo 1/2 emulator for PalmOS 5 devices."

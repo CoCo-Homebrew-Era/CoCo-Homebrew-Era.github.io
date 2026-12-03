@@ -1,6 +1,7 @@
 ---
 import '../styles/site.css';
 import { url, REPO_URL } from '../lib/url';
+import { SECTIONS } from '../lib/sections';
 
 interface Props { title?: string; description?: string }
 const { title, description = 'A catalogue and news site for Tandy Color Computer projects made after Tandy left the market in 1991.' } = Astro.props;
@@ -23,13 +24,18 @@ const fullTitle = title ? `${title} · CoCo Homebrew Era` : 'CoCo Homebrew Era';
           <span class="screen">COCO HOMEBREW ERA</span>
         </a>
         <nav>
-          <a href={url('/')}>Catalogue</a>
+          <a href={url('/all/')}>All projects</a>
           <a href={url('/makers/')}>Makers</a>
           <a href={url('/news/')}>News</a>
           <a href={url('/about/')}>About</a>
           <a href={url('/rss.xml')}>RSS</a>
         </nav>
       </div>
+      <nav class="sections" aria-label="Sections">
+        <div class="wrap">
+          {SECTIONS.map((sec) => <a href={url(`/${sec.slug}/`)} aria-current={Astro.url.pathname.startsWith(url(`/${sec.slug}/`)) ? 'page' : undefined}>{sec.name}</a>)}
+        </div>
+      </nav>
     </header>
     <main class="wrap">
       <slot />

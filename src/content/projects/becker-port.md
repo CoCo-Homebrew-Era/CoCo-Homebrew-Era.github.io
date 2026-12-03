@@ -1,5 +1,6 @@
 ---
 name: "Becker Port"
+section: "Other"
 category: "Storage"
 type: "Hardware"
 description: "Fast I/O port used by emulators and FPGA clones to talk DriveWire without serial timing limits."

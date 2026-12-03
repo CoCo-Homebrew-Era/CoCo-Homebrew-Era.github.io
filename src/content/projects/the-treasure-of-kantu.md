@@ -1,5 +1,6 @@
 ---
 name: "The Treasure of Kantu"
+section: "Games"
 category: "Games"
 type: "Software"
 description: "Text adventure for CoCo 1/2/3."

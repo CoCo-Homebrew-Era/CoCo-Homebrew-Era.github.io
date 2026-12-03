@@ -1,5 +1,6 @@
 ---
 name: "MC6847 external character ROM"
+section: "Internal hardware"
 category: "Video"
 type: "Hardware"
 description: "Board letting the CoCo 1/2's 6847 video chip use an external, custom character set."

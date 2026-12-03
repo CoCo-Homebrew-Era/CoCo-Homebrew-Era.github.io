@@ -1,5 +1,6 @@
 ---
 name: "CoCoSDC"
+section: "Peripherals"
 category: "Storage"
 type: "Hardware"
 description: "SD-card cartridge that emulates floppy drives and hard disks, with flash ROM banks; runs SDC-DOS."

@@ -1,5 +1,6 @@
 ---
 name: "CoCo 3 Sierra AGI interpreter"
+section: "Applications"
 category: "Operating systems"
 type: "Software"
 description: "Runs Sierra's AGI adventures on the CoCo 3; updated in 2025 with screen-shake support."

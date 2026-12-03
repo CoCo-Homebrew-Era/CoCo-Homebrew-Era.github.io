@@ -1,5 +1,6 @@
 ---
 name: "CoCo motherboard recreations (incl. Athena)"
+section: "Other"
 category: "FPGA machines & boards"
 type: "Hardware"
 description: "Open-source KiCad recreations of CoCo 2 and CoCo 3 motherboards; Athena recreates the 26-3334 CoCo 3 board."

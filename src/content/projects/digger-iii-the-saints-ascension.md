@@ -1,5 +1,6 @@
 ---
 name: "Digger III: The Saint's Ascension"
+section: "Games"
 category: "Games"
 type: "Software"
 description: "Arcade platformer in the Lode Runner tradition, with 30+ levels and parallax scrolling; final part of the Digger trilogy. Needs a CoCo 3 with 512K."

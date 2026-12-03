@@ -1,5 +1,6 @@
 ---
 name: "Bluetooth wireless RS232 pak"
+section: "Peripherals"
 category: "Networking"
 type: "Hardware"
 description: "Cartridge giving the CoCo a wireless Bluetooth serial link."

@@ -1,5 +1,6 @@
 ---
 name: "Joust (CoCo 3)"
+section: "Games"
 category: "Games"
 type: "Software"
 description: "Conversion of Williams' arcade Joust."

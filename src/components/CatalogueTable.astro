@@ -1,0 +1,79 @@
+---
+import { url, statusClass } from '../lib/url';
+import { STATUSES } from '../content.config';
+import { SECTIONS } from '../lib/sections';
+import type { CollectionEntry } from 'astro:content';
+
+interface Props { projects: CollectionEntry<'projects'>[]; showSection?: boolean }
+const { projects: unsorted, showSection = false } = Astro.props;
+const projects = [...unsorted].sort((a, b) => a.data.name.localeCompare(b.data.name));
+const categories = [...new Set(projects.map((p) => p.data.category))].sort();
+---
+<div class="filters" role="search">
+  <input id="q" type="search" placeholder="Search name, maker or description" aria-label="Search" />
+  {showSection && (
+    <select id="sec" aria-label="Section">
+      <option value="">All sections</option>
+      {SECTIONS.map((s) => <option value={s.name}>{s.name}</option>)}
+    </select>
+  )}
+  {categories.length > 1 && (
+    <select id="cat" aria-label="Category">
+      <option value="">All categories</option>
+      {categories.map((c) => <option value={c}>{c}</option>)}
+    </select>
+  )}
+  <select id="status" aria-label="Status">
+    <option value="">Any status</option>
+    {STATUSES.map((s) => <option value={s}>{s}</option>)}
+  </select>
+</div>
+<p class="count"><span id="shown">{projects.length}</span> of {projects.length} projects</p>
+
+<table class="catalogue">
+  <thead>
+    <tr><th>Project</th><th class="hide-sm">{showSection ? 'Section' : 'Category'}</th><th class="hide-sm">Maker</th><th>Year</th><th>Status</th></tr>
+  </thead>
+  <tbody>
+    {projects.map((p) => (
+      <tr
+        data-sec={p.data.section}
+        data-cat={p.data.category}
+        data-status={p.data.status}
+        data-text={`${p.data.name} ${p.data.maker ?? ''} ${p.data.description} ${p.data.category}`.toLowerCase()}
+      >
+        <td>
+          <a href={url(`/projects/${p.id}/`)}>{p.data.name}</a>
+          <div class="desc">{p.data.description}</div>
+        </td>
+        <td class="hide-sm">{showSection ? p.data.section : p.data.category}</td>
+        <td class="hide-sm">{p.data.maker ?? '—'}</td>
+        <td class="year">
+          {p.data.year ? <span class={p.data.yearConfidence === 'approx.' ? 'approx' : ''}>{p.data.yearConfidence === 'approx.' ? `c. ${p.data.year}` : p.data.year}</span> : '—'}
+        </td>
+        <td><span class={`status ${statusClass(p.data.status)}`}>{p.data.status}</span></td>
+      </tr>
+    ))}
+  </tbody>
+</table>
+
+<script>
+  const get = (id: string) => document.getElementById(id) as HTMLInputElement | HTMLSelectElement | null;
+  const q = get('q')!, sec = get('sec'), cat = get('cat'), status = get('status')!;
+  const shown = document.getElementById('shown')!;
+  const rows = [...document.querySelectorAll<HTMLTableRowElement>('table.catalogue tbody tr')];
+  function apply() {
+    const term = q.value.trim().toLowerCase();
+    let n = 0;
+    for (const r of rows) {
+      const ok = (!term || r.dataset.text!.includes(term)) &&
+        (!sec || !sec.value || r.dataset.sec === sec.value) &&
+        (!cat || !cat.value || r.dataset.cat === cat.value) &&
+        (!status.value || r.dataset.status === status.value);
+      r.hidden = !ok;
+      if (ok) n++;
+    }
+    shown.textContent = String(n);
+  }
+  [q, sec, cat, status].forEach((el) => el?.addEventListener('input', apply));
+</script>

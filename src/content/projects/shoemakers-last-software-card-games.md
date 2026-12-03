@@ -1,5 +1,6 @@
 ---
 name: "Shoemaker's Last Software card games"
+section: "Games"
 category: "Games"
 type: "Software"
 description: "Casino and card games including Video Poker and Poker Squares, with CoCo, CoCo 3 and MC-10 editions."

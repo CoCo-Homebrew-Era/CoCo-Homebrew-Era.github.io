@@ -1,5 +1,6 @@
 ---
 name: "Spy Hunter"
+section: "Games"
 category: "Games"
 type: "Software"
 description: "Homebrew Spy Hunter, updated 2025."

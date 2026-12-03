@@ -1,5 +1,6 @@
 ---
 name: "LogiCall"
+section: "OS"
 category: "Operating systems"
 type: "Software"
 description: "Disk-management environment for the CoCo 3 that works with VCC and DriveWire."

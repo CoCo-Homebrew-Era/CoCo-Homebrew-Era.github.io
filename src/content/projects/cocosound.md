@@ -1,5 +1,6 @@
 ---
 name: "CocoSOUND"
+section: "Peripherals"
 category: "Sound"
 type: "Hardware"
 description: "Stereo cartridge with two AY-3-8910/YM2149 sound chips, 512K flash and four Sega-compatible joystick ports."

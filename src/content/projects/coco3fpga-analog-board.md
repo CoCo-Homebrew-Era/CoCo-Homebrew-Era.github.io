@@ -1,5 +1,6 @@
 ---
 name: "CoCo3FPGA analog board"
+section: "Other"
 category: "FPGA machines & boards"
 type: "Hardware"
 description: "Add-on for CoCo3FPGA with 4MB SRAM, analog joystick ports, WiFi, RTC and a second serial port; designed by Gary Becker."

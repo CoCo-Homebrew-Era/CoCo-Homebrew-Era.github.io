@@ -1,5 +1,6 @@
 ---
 name: "CoCo-FujiNet"
+section: "Peripherals"
 category: "Networking"
 type: "Hardware"
 description: "WiFi multi-peripheral: disk images, printer, clock and network access via the DriveWire protocol."

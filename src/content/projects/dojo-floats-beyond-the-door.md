@@ -1,5 +1,6 @@
 ---
 name: "Dojo Floats / Beyond the Door"
+section: "Games"
 category: "Games"
 type: "Software"
 description: "BASIC 10-Liner contest entries (2025)."

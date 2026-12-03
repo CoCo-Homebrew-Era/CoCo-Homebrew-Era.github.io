@@ -1,5 +1,6 @@
 ---
 name: "Neutroid Reloaded"
+section: "Games"
 category: "Games"
 type: "Software"
 description: "Remake of Nick Marentes' Neutroid with 2-channel sampled sound and 8-colour SG8 graphics. Runs on a CoCo 1, 2 or 3 or a Dragon with 64K."

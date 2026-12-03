@@ -1,5 +1,6 @@
 ---
 name: "CocoMEM"
+section: "Internal hardware"
 category: "Memory & CPU"
 type: "Hardware"
 description: "No-solder CoCo 3 memory expansion that leaves the original RAM in place and can be returned to stock."

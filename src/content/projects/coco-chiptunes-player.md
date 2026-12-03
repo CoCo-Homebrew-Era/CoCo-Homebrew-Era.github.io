@@ -1,5 +1,6 @@
 ---
 name: "CoCo Chiptunes Player"
+section: "Applications"
 category: "Demos & utilities"
 type: "Software"
 description: "Music player for the MEGA mini MPI's OPL3 chip and the CoCo PSG."

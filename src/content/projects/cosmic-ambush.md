@@ -1,5 +1,6 @@
 ---
 name: "Cosmic Ambush"
+section: "Games"
 category: "Games"
 type: "Software"
 description: "Unfinished 1992 CoCo 3 shooter by Nick Marentes, released as freeware in 2026."

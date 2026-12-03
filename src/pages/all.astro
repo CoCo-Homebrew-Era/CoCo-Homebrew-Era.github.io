@@ -1,0 +1,11 @@
+---
+import Base from '../layouts/Base.astro';
+import CatalogueTable from '../components/CatalogueTable.astro';
+import { getCollection } from 'astro:content';
+const projects = await getCollection('projects');
+---
+<Base title="All projects" description="Every project in the catalogue, in one searchable list.">
+  <h1>All projects</h1>
+  <p class="lede">Every project in the catalogue, in one list.</p>
+  <CatalogueTable projects={projects} showSection />
+</Base>

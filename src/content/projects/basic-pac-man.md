@@ -1,5 +1,6 @@
 ---
 name: "Basic Pac-Man"
+section: "Games"
 category: "Games"
 type: "Software"
 description: "Pac-Man in BASIC for the CoCo 3 (2025)."

@@ -1,5 +1,6 @@
 ---
 name: "ugBASIC"
+section: "Applications"
 category: "Dev tools"
 type: "Software"
 description: "Multi-platform compiled BASIC with CoCo and Dragon targets."

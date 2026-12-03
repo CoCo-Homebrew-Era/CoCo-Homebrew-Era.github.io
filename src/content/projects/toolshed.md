@@ -1,5 +1,6 @@
 ---
 name: "ToolShed"
+section: "Applications"
 category: "Dev tools"
 type: "Software"
 description: "Command-line tools for building and editing OS-9 and Disk BASIC disk images on a PC."

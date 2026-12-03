@@ -1,5 +1,6 @@
 ---
 name: "Project 256"
+section: "Other"
 category: "Video"
 type: "Hardware"
 description: "Reverse-engineering of the GIME chip from decapped die images, investigating a rumored 256-color mode."

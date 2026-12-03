@@ -1,5 +1,6 @@
 ---
 name: "Simoco"
+section: "Games"
 category: "Games"
 type: "Software"
 description: "Simon-style memory game for the CoCo and Dragon, released mainly as heavily commented 6809 source to help people learn assembly."

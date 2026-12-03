@@ -1,5 +1,6 @@
 ---
 name: "CoCo 3 Timber Man"
+section: "Games"
 category: "Games"
 type: "Software"
 description: "CoCo 3 version of the mobile reflex game: chop the tree and dodge the branches as the timer speeds up. A Christmas Edition also exists."

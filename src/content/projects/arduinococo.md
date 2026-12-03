@@ -1,5 +1,6 @@
 ---
 name: "ArduinoCoCo"
+section: "Peripherals"
 category: "Peripherals & I/O"
 type: "Hardware"
 description: "Project to interface an Arduino to the CoCo."

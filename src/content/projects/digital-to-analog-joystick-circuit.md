@@ -1,5 +1,6 @@
 ---
 name: "Digital-to-analog joystick circuit"
+section: "Peripherals"
 category: "Peripherals & I/O"
 type: "Hardware"
 description: "Lets digital joysticks and pads work on the CoCo's analog ports."

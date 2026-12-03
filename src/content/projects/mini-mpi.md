@@ -1,5 +1,6 @@
 ---
 name: "mini-MPI"
+section: "Peripherals"
 category: "Peripherals & I/O"
 type: "Hardware"
 description: "Compact Multi-Pak Interface replacement; forerunner of the MEGA mini MPI."

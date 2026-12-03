@@ -1,5 +1,6 @@
 ---
 name: "Super Sprite FM+"
+section: "Peripherals"
 category: "Video"
 type: "Hardware"
 description: "Cartridge for Dragon and CoCo with a Yamaha V9958 video chip, YM2413 FM sound and a YM2149 sound generator."

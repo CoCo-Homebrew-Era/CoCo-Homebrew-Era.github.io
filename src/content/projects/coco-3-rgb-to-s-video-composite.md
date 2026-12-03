@@ -1,5 +1,6 @@
 ---
 name: "CoCo 3 RGB to S-video & composite"
+section: "Peripherals"
 category: "Video"
 type: "Hardware"
 description: "Converts the CoCo 3's analog RGB output to S-video and composite."

@@ -1,5 +1,6 @@
 ---
 name: "CoCoVGA SAM Accelerator"
+section: "Internal hardware"
 category: "Memory & CPU"
 type: "Hardware"
 description: "Speed-up board for CoCo 1/2 machines fitted with CoCoVGA."

@@ -1,5 +1,6 @@
 ---
 name: "Asteroids RX"
+section: "Games"
 category: "Games"
 type: "Software"
 description: "Asteroids-style shooter (2025)."

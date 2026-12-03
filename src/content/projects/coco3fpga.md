@@ -1,5 +1,6 @@
 ---
 name: "CoCo3FPGA"
+section: "Other"
 category: "FPGA machines & boards"
 type: "Hardware"
 description: "CoCo 3 rebuilt in FPGA on Terasic DE1/DE2 boards, with extras such as a second serial port, real-time clock, WiFi module and dual analog joystick ports."

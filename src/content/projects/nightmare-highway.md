@@ -1,5 +1,6 @@
 ---
 name: "Nightmare Highway"
+section: "Games"
 category: "Games"
 type: "Software"
 description: "Racing game; Final and CoCoFEST 2025 editions."

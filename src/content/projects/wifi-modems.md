@@ -1,5 +1,6 @@
 ---
 name: "WiFi modems"
+section: "Peripherals"
 category: "Networking"
 type: "Hardware"
 description: "ESP8266-style WiFi modems on an RS-232 Pak, used for telnet BBSes."

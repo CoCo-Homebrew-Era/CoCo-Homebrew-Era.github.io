@@ -1,5 +1,6 @@
 ---
 name: "MiSTer CoCo 2 core"
+section: "Other"
 category: "FPGA machines & boards"
 type: "Hardware"
 description: "CoCo 1/2 core for the MiSTer FPGA platform."

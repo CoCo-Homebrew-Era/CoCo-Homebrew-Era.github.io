@@ -1,5 +1,6 @@
 ---
 name: "Cloud-9 DOS adapter"
+section: "Peripherals"
 category: "Memory & CPU"
 type: "Hardware"
 description: "Lets 28-pin EPROMs go in the disk controller's 24-pin ROM socket."

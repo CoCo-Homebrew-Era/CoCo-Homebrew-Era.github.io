@@ -1,5 +1,6 @@
 ---
 name: "Xmas Rush"
+section: "Games"
 category: "Games"
 type: "Software"
 description: "ROM-Pak game released at CoCoFEST! in a custom die-cut cardboard box."

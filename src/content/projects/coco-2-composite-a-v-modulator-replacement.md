@@ -1,5 +1,6 @@
 ---
 name: "CoCo 2 composite A/V modulator replacement"
+section: "Internal hardware"
 category: "Video"
 type: "Hardware"
 description: "Drop-in replacement for the CoCo 2's RF modulator, giving composite video and audio."

@@ -1,5 +1,6 @@
 ---
 name: "CoCopedia"
+section: "Other"
 category: "Archives & references"
 type: "Software"
 description: "Community wiki for Tandy/Radio Shack Color Computer hardware, software and history."

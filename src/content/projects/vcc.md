@@ -1,5 +1,6 @@
 ---
 name: "VCC"
+section: "Applications"
 category: "Emulators"
 type: "Software"
 description: "CoCo 3 emulator for Windows (originally called Bjork), now maintained on GitHub; 6809/6309, floppy and IDE emulation."

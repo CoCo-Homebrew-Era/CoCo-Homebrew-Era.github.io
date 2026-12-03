@@ -1,5 +1,6 @@
 ---
 name: "Matchbox CoCo"
+section: "Other"
 category: "FPGA machines & boards"
 type: "Hardware"
 description: "DIY CoCo 3 clone on a DE0-Nano FPGA board, with NanoMate/Nanolog add-on boards, case and kit. Started 2015."

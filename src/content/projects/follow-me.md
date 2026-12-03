@@ -1,5 +1,6 @@
 ---
 name: "Follow Me"
+section: "Games"
 category: "Games"
 type: "Software"
 description: "Cartridge game released at the 2016 CoCoFEST in a molded case and printed box."

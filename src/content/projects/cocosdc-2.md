@@ -1,5 +1,6 @@
 ---
 name: "CoCoSDC 2"
+section: "Peripherals"
 category: "Storage"
 type: "Hardware"
 description: "Successor to the CoCoSDC, kept under wraps until its announcement in late Nov 2026."

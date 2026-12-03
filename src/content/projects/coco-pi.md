@@ -1,5 +1,6 @@
 ---
 name: "CoCo-Pi"
+section: "Other"
 category: "FPGA machines & boards"
 type: "Hardware"
 description: "Raspberry Pi 3/4 build that bundles CoCo 1/2/3 emulators and a DriveWire server; often fitted inside real CoCo cases."

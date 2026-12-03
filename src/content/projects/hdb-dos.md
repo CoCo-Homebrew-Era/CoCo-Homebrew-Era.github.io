@@ -1,5 +1,6 @@
 ---
 name: "HDB-DOS"
+section: "OS"
 category: "Operating systems"
 type: "Software"
 description: "Disk BASIC replacement for hard drives and DriveWire."

@@ -1,5 +1,6 @@
 ---
 name: "Bomb Squad"
+section: "Games"
 category: "Games"
 type: "Software"
 description: "ROM-Pak game released at CoCoFEST! in a reproduction Radio Shack box."

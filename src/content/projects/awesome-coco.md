@@ -1,5 +1,6 @@
 ---
 name: "awesome-coco"
+section: "Other"
 category: "Archives & references"
 type: "Software"
 description: "Curated GitHub list of CoCo hardware, software, docs and tools."

@@ -1,5 +1,6 @@
 ---
 name: "Rocky Hill"
+section: "Internal hardware"
 category: "Video"
 type: "Hardware"
 description: "6847 breakout board feeding RGBtoHDMI or GBS-Control scalers."

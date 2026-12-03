@@ -1,5 +1,6 @@
 ---
 name: "NitrOS-9 Ease of Use (EOU)"
+section: "OS"
 category: "Operating systems"
 type: "Software"
 description: "Preconfigured NitrOS-9 distribution with tools and utilities ready to boot."

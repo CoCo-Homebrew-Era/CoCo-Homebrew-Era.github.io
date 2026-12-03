@@ -1,5 +1,6 @@
 ---
 name: "CoCo DECB Disk Library"
+section: "Applications"
 category: "Dev tools"
 type: "Software"
 description: "Assembly library for LOADM, SAVEM and file I/O without the Disk BASIC ROM."

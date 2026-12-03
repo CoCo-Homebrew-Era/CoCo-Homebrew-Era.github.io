@@ -1,5 +1,6 @@
 ---
 name: "Gate Crasher"
+section: "Games"
 category: "Games"
 type: "Software"
 description: "CoCo 3 arcade-style game."

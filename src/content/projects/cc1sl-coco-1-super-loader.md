@@ -1,5 +1,6 @@
 ---
 name: "cc1sl (CoCo 1 Super Loader)"
+section: "Applications"
 category: "Dev tools"
 type: "Software"
 description: "Makes large machine-language programs loadable on the CoCo 1."

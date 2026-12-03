@@ -1,5 +1,6 @@
 ---
 name: "Janky Joe in Retro Hell"
+section: "Games"
 category: "Games"
 type: "Software"
 description: "Platformer with Dragon and CoCo versions."

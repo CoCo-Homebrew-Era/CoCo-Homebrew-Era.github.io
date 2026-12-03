@@ -1,5 +1,6 @@
 ---
 name: "ESP32 CoCo"
+section: "Other"
 category: "FPGA machines & boards"
 type: "Hardware"
 description: "Small standalone CoCo 3 emulator running on an ESP32 microcontroller (2026)."

@@ -1,5 +1,6 @@
 ---
 name: "spotlessmind1975 ugBASIC games"
+section: "Games"
 category: "Games"
 type: "Software"
 description: "Multi-platform games written in ugBASIC with CoCo builds, including Air Attack!, Alien Storm, The Elevator, TOTTO!, Hangword! and SOKO64+."

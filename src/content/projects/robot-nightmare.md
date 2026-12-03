@@ -1,5 +1,6 @@
 ---
 name: "Robot Nightmare"
+section: "Games"
 category: "Games"
 type: "Software"
 description: "Semigraphics maze shooter for CoCo and Dragon."

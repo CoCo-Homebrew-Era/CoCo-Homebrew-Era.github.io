@@ -1,5 +1,6 @@
 ---
 name: "CoCo Am9511 Pak"
+section: "Peripherals"
 category: "Memory & CPU"
 type: "Hardware"
 description: "Cartridge adding an AMD Am9511 math coprocessor; about 10x faster floating-point than the BASIC ROM."

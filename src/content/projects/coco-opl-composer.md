@@ -1,5 +1,6 @@
 ---
 name: "CoCo OPL Composer"
+section: "Applications"
 category: "Demos & utilities"
 type: "Software"
 description: "Tool and examples for writing OPL3 FM music on the CoCo."

@@ -1,5 +1,6 @@
 ---
 name: "Bomb Threat"
+section: "Games"
 category: "Games"
 type: "Software"
 description: "Puzzle game for CoCo 1/2/3 or Dragon."

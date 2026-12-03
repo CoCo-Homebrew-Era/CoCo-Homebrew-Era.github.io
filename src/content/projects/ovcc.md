@@ -1,5 +1,6 @@
 ---
 name: "OVCC"
+section: "Applications"
 category: "Emulators"
 type: "Software"
 description: "Portable fork of VCC for Linux and macOS."

@@ -1,5 +1,6 @@
 ---
 name: "Phoenix IDE"
+section: "Applications"
 category: "Dev tools"
 type: "Software"
 description: "Windows IDE for 6809/6309 development."

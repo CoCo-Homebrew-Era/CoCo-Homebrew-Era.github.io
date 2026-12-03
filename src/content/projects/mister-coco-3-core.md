@@ -1,5 +1,6 @@
 ---
 name: "MiSTer CoCo 3 core"
+section: "Other"
 category: "FPGA machines & boards"
 type: "Hardware"
 description: "CoCo 3 core for the MiSTer FPGA platform, with up to 2MB RAM, virtual floppies and hard drives."

@@ -1,5 +1,6 @@
 ---
 name: "Tank Out"
+section: "Games"
 category: "Games"
 type: "Software"
 description: "Mini shooter recreating the opening stages of an Atari 2600 tank game, with sound matched to the original when a CoCo PSG cartridge is fitted."

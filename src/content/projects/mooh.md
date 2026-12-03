@@ -1,5 +1,6 @@
 ---
 name: "MOOH"
+section: "Peripherals"
 category: "Storage"
 type: "Hardware"
 description: "Cartridge combining 512K memory expansion with an SD card interface, for Dragon and CoCo."

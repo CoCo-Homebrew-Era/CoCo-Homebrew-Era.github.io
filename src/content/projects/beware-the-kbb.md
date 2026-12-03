@@ -1,5 +1,6 @@
 ---
 name: "Beware the KBB"
+section: "Games"
 category: "Games"
 type: "Software"
 description: "Homebrew game; version 1.10 added to the Color Computer Archive in June 2025."

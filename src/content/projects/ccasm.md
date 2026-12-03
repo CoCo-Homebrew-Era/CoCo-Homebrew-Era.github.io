@@ -1,5 +1,6 @@
 ---
 name: "CCASM"
+section: "Applications"
 category: "Dev tools"
 type: "Software"
 description: "6809 cross assembler."

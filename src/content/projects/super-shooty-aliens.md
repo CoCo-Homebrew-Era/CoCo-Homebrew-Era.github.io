@@ -1,5 +1,6 @@
 ---
 name: "Super Shooty Aliens"
+section: "Games"
 category: "Games"
 type: "Software"
 description: "Alien-invasion shooter from the maker of Bob and the Alien Fireflies, tagged for the CoCo on itch.io."

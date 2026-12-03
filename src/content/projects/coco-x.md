@@ -1,5 +1,6 @@
 ---
 name: "CoCo-X"
+section: "Other"
 category: "FPGA machines & boards"
 type: "Hardware"
 description: "Next-generation CoCo design project that followed CoCo3FPGA."

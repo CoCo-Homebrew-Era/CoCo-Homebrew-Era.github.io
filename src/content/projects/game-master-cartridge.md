@@ -1,5 +1,6 @@
 ---
 name: "Game Master Cartridge"
+section: "Peripherals"
 category: "Sound"
 type: "Hardware"
 description: "Game cartridge platform with an SN76489 sound chip and bank-switched ROM."

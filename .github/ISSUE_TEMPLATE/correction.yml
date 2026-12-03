@@ -5,12 +5,12 @@ labels: [correction]
 body:
   - type: input
     id: project
-    attributes: { label: Which project?, description: Name or page link }
+    attributes: { label: "Which project?", description: Name or page link }
     validations: { required: true }
   - type: textarea
     id: wrong
-    attributes: { label: What's wrong, and what should it say? }
+    attributes: { label: "What's wrong, and what should it say?" }
     validations: { required: true }
   - type: textarea
     id: source
-    attributes: { label: How do you know?, description: "A link, or 'I'm the maker' is fine" }
+    attributes: { label: "How do you know?", description: "A link, or 'I'm the maker' is fine" }

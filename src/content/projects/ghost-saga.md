@@ -1,5 +1,6 @@
 ---
 name: "Ghost Saga"
+section: "Games"
 category: "Games"
 type: "Software"
 description: "Released 2025."

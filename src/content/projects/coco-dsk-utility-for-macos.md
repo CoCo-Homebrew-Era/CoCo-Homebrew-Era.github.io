@@ -1,5 +1,6 @@
 ---
 name: "CoCo DSK Utility for macOS"
+section: "Applications"
 category: "Dev tools"
 type: "Software"
 description: "Drag-and-drop tool for moving files in and out of .DSK images, with a hex viewer."

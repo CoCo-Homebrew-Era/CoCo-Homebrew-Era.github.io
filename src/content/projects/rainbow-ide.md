@@ -1,5 +1,6 @@
 ---
 name: "Rainbow IDE"
+section: "Applications"
 category: "Dev tools"
 type: "Software"
 description: "Windows IDE for CoCo assembly projects."

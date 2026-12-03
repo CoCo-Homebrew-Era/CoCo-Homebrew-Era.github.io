@@ -1,5 +1,6 @@
 ---
 name: "MiST / MiSTica CoCo 3"
+section: "Other"
 category: "FPGA machines & boards"
 type: "Hardware"
 description: "Port of the MiSTer CoCo 3 to the older MiST board, reworked to run entirely from SDRAM."

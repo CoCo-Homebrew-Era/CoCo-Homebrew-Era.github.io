@@ -1,5 +1,6 @@
 ---
 name: "Spooks"
+section: "Games"
 category: "Games"
 type: "Software"
 description: "Halloween-themed arcade platformer."

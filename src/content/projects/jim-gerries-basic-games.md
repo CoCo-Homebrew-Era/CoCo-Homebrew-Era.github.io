@@ -1,5 +1,6 @@
 ---
 name: "Jim Gerrie's BASIC games"
+section: "Games"
 category: "Games"
 type: "Software"
 description: "Large, ever-growing collection of BASIC games, mostly MC-10 with many CoCo versions."

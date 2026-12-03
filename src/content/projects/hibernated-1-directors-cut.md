@@ -1,5 +1,6 @@
 ---
 name: "Hibernated 1 (Director's Cut)"
+section: "Games"
 category: "Games"
 type: "Software"
 description: "Infocom-style science-fiction text adventure released for dozens of systems; the CoCo and Dragon 64 versions arrived with release 7."

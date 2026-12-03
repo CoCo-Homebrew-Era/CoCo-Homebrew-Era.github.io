@@ -1,5 +1,6 @@
 ---
 name: "The Man with the Golden Joystick"
+section: "Games"
 category: "Games"
 type: "Software"
 description: "Free Jet Set Willy-style platformer starring streamer RetroHitch, converted from the ZX Spectrum to the Dragon and CoCo by Pere Serrat."

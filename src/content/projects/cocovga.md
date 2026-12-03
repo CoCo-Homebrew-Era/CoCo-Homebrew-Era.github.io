@@ -1,5 +1,6 @@
 ---
 name: "CoCoVGA"
+section: "Internal hardware"
 category: "Video"
 type: "Hardware"
 description: "FPGA daughterboard in the 6847 socket giving CoCo 1/2 a VGA output."

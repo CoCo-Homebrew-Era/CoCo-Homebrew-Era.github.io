@@ -1,5 +1,6 @@
 ---
 name: "Temple of ROM II"
+section: "Games"
 category: "Games"
 type: "Software"
 description: "Update of the classic Temple of ROM, CoCo 1/2/3."

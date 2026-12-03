@@ -1,5 +1,6 @@
 ---
 name: "RGBtoHDMI"
+section: "Peripherals"
 category: "Video"
 type: "Hardware"
 description: "Pi Zero-based scaler with CoCo support; CoCo 3 RGB needs an extra ADC board, and artifact colors are emulated."

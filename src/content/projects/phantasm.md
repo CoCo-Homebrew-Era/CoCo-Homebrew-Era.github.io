@@ -1,5 +1,6 @@
 ---
 name: "Phantasm"
+section: "Games"
 category: "Games"
 type: "Software"
 description: "CoCo 3 game added to the Color Computer Archive in June 2025."

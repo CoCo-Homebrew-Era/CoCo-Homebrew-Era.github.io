@@ -1,5 +1,6 @@
 ---
 name: "Page flipping demos / Fractals"
+section: "Applications"
 category: "Demos & utilities"
 type: "Software"
 description: "CoCo 3 graphics demos (2025)."

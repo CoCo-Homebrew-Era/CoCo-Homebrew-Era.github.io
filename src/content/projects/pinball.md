@@ -1,5 +1,6 @@
 ---
 name: "PINBALL"
+section: "Games"
 category: "Games"
 type: "Software"
 description: "Vintage-style pinball for the CoCo 3."

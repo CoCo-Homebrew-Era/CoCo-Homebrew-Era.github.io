@@ -1,5 +1,6 @@
 ---
 name: "FlashPak"
+section: "Peripherals"
 category: "Storage"
 type: "Hardware"
 description: "512KB flash ROM cartridge for loading program paks."

@@ -1,5 +1,6 @@
 ---
 name: "MegaMiniMPI"
+section: "Peripherals"
 category: "Peripherals & I/O"
 type: "Hardware"
 description: "Four-slot Multi-Pak Interface replacement that adds an OPL3 FM synth and two high-speed UARTs."

@@ -1,5 +1,6 @@
 ---
 name: "CoCo2 Plus (CoCo 1/2 clone)"
+section: "Other"
 category: "FPGA machines & boards"
 type: "Hardware"
 description: "Ed Snider's clone system board compatible with the CoCo 1 and 2."

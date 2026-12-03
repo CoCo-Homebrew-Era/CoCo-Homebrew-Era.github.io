@@ -1,0 +1,17 @@
+---
+import Base from '../layouts/Base.astro';
+import CatalogueTable from '../components/CatalogueTable.astro';
+import { getCollection } from 'astro:content';
+import { SECTIONS } from '../lib/sections';
+
+export function getStaticPaths() {
+  return SECTIONS.map((s) => ({ params: { section: s.slug }, props: { section: s } }));
+}
+const { section } = Astro.props;
+const projects = await getCollection('projects', (p) => p.data.section === section.name);
+---
+<Base title={section.name} description={section.blurb}>
+  <h1>{section.name}</h1>
+  <p class="lede">{section.blurb}</p>
+  <CatalogueTable projects={projects} />
+</Base>

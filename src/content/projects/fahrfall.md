@@ -1,5 +1,6 @@
 ---
 name: "Fahrfall"
+section: "Games"
 category: "Games"
 type: "Software"
 description: "Falling-platform action game."

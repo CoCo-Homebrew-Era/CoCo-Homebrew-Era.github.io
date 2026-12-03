@@ -1,5 +1,6 @@
 ---
 name: "lwwire"
+section: "Applications"
 category: "Storage"
 type: "Software"
 description: "Lightweight DriveWire server."

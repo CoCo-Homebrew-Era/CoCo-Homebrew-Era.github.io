@@ -1,5 +1,6 @@
 ---
 name: "CoCo HID"
+section: "Peripherals"
 category: "Peripherals & I/O"
 type: "Hardware"
 description: "Arduino-based interface: CoCo joysticks and keyboards on a modern computer, or USB mice and keyboards on a CoCo."

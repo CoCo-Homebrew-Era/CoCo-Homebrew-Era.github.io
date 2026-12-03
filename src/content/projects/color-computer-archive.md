@@ -1,5 +1,6 @@
 ---
 name: "Color Computer Archive"
+section: "Other"
 category: "Archives & references"
 type: "Software"
 description: "Main preservation archive for CoCo software and documents, with ready-made CoCoSDC image sets."

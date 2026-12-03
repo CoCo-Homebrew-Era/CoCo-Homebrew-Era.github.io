@@ -1,5 +1,6 @@
 ---
 name: "CoCoTANG"
+section: "Internal hardware"
 category: "FPGA machines & boards"
 type: "Hardware"
 description: "Open-source upgrade built on a Tang Nano 20K FPGA that gives a CoCo 1/2 CoCo 3 features. Keeps the original 6809E and PIAs; the FPGA does GIME video and memory (up to 8 MB), HDMI and analog video, and an SD-card Glenside-compatible IDE."

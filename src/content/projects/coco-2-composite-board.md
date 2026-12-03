@@ -1,5 +1,6 @@
 ---
 name: "CoCo 2 composite board"
+section: "Internal hardware"
 category: "Video"
 type: "Hardware"
 description: "Add-on board giving the CoCo 2 composite video output; Snider's first CoCo project."

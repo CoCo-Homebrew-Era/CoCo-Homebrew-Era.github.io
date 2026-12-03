@@ -1,5 +1,6 @@
 ---
 name: "CocoMEM Jr."
+section: "Internal hardware"
 category: "Memory & CPU"
 type: "Hardware"
 description: "Smaller companion to CocoMEM; no details published yet."

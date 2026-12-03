@@ -1,5 +1,6 @@
 ---
 name: "Rick Dangerous (CoCo 3)"
+section: "Games"
 category: "Games"
 type: "Software"
 description: "Port needing a 6309 and 2MB RAM (2026)."

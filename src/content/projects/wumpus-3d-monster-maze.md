@@ -1,5 +1,6 @@
 ---
 name: "Wumpus / 3D Monster Maze"
+section: "Games"
 category: "Games"
 type: "Software"
 description: "Hunt the Wumpus for the 64K CoCo 2, and a 3D maze game."

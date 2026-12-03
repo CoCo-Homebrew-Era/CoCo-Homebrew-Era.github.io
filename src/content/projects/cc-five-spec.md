@@ -1,5 +1,6 @@
 ---
 name: "CC-Five spec"
+section: "Other"
 category: "FPGA machines & boards"
 type: "Hardware"
 description: "Collaborative CoCopedia effort to specify a next-generation CoCo, emulation first, hardware later."

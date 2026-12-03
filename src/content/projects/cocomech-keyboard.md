@@ -1,5 +1,6 @@
 ---
 name: "CoCoMECH keyboard"
+section: "Internal hardware"
 category: "Peripherals & I/O"
 type: "Hardware"
 description: "Drop-in mechanical replacement keyboard in the CoCo 3 layout, with Gateron green switches and laser-marked keycaps. The design also fits later CoCo 1s and the CoCo 2."

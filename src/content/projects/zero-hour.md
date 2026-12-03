@@ -1,5 +1,6 @@
 ---
 name: "Zero Hour"
+section: "Games"
 category: "Games"
 type: "Software"
 description: "Platform arcade game for the CoCo 3, built on the GunStar engine."

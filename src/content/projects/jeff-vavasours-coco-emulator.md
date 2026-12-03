@@ -1,5 +1,6 @@
 ---
 name: "Jeff Vavasour's CoCo emulator"
+section: "Applications"
 category: "Emulators"
 type: "Software"
 description: "Early MS-DOS CoCo emulator from the 1990s."

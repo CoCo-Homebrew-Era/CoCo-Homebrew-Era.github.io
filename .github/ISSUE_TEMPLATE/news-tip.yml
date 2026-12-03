@@ -5,11 +5,11 @@ labels: [news]
 body:
   - type: textarea
     id: what
-    attributes: { label: What happened? }
+    attributes: { label: "What happened?" }
     validations: { required: true }
   - type: input
     id: projects
-    attributes: { label: Which project(s)? }
+    attributes: { label: "Which project(s)?" }
   - type: textarea
     id: links
     attributes: { label: Links, description: Announcement, video, store page, etc. }

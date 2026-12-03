@@ -1,5 +1,6 @@
 ---
 name: "BasTo6809"
+section: "Applications"
 category: "Dev tools"
 type: "Software"
 description: "BASIC-to-6809 compiler written in QB64pe, with binaries for major operating systems."

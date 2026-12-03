@@ -1,5 +1,6 @@
 ---
 name: "MAME (formerly MESS)"
+section: "Applications"
 category: "Emulators"
 type: "Software"
 description: "Multi-system emulator covering CoCo 1/2/3, Dragon and MC-10."

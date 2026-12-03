@@ -1,5 +1,6 @@
 ---
 name: "Return of Junior's Revenge"
+section: "Games"
 category: "Games"
 type: "Software"
 description: "CoCo 3 remake with arcade-style graphics (2025)."

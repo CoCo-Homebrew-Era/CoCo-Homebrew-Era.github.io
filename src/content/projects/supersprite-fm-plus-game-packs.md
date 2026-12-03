@@ -1,5 +1,6 @@
 ---
 name: "SuperSprite FM+ game packs"
+section: "Games"
 category: "Games"
 type: "Software"
 description: "Packs of AGD games ported to the Super Sprite FM+ for Dragon and CoCo; at least 14 packs by 2025."

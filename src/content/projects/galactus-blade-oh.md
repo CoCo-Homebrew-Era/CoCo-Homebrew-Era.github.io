@@ -1,5 +1,6 @@
 ---
 name: "Galactus (blade-oh)"
+section: "Games"
 category: "Games"
 type: "Software"
 description: "Homage to a famous arcade game, for a CoCo 3 with 512K, with an optional 6309 mode."

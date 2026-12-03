@@ -1,5 +1,6 @@
 ---
 name: "FUZIX"
+section: "OS"
 category: "Operating systems"
 type: "Software"
 description: "Small Unix-like OS with a CoCo 2/3 port."

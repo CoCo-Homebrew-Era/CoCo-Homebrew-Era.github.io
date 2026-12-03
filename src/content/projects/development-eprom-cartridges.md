@@ -1,5 +1,6 @@
 ---
 name: "Development / EPROM cartridges"
+section: "Peripherals"
 category: "Peripherals & I/O"
 type: "Hardware"
 description: "Assorted open cartridge boards for burning and testing your own program paks."

@@ -1,5 +1,6 @@
 ---
 name: "CoCo 3 RGB-to-SCART-to-HDMI cable"
+section: "Peripherals"
 category: "Video"
 type: "Hardware"
 description: "Cable route from CoCo 3 analog RGB to modern HDMI displays."

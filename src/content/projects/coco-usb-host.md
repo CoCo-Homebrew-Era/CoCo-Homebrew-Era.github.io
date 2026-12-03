@@ -1,5 +1,6 @@
 ---
 name: "CoCo USB Host"
+section: "Peripherals"
 category: "Peripherals & I/O"
 type: "Hardware"
 description: "Cartridge with a CH376S USB 2.0 host controller, so a CoCo can use USB devices."

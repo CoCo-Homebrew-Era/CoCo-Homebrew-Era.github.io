@@ -1,5 +1,6 @@
 ---
 name: "Asteroids (CoCo 3)"
+section: "Games"
 category: "Games"
 type: "Software"
 description: "Transcode of Atari's arcade Asteroids from 6502 to 6809; needs a CoCo 3 with 512K."

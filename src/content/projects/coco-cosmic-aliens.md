@@ -1,5 +1,6 @@
 ---
 name: "CoCo Cosmic Aliens"
+section: "Games"
 category: "Games"
 type: "Software"
 description: "Shooter for CoCo 1/2/3 and Dragon."

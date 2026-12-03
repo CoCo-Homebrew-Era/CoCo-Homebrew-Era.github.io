@@ -1,5 +1,6 @@
 ---
 name: "Pac-Man (CoCo 3)"
+section: "Games"
 category: "Games"
 type: "Software"
 description: "Transcode of the arcade Pac-Man from Z80 to 6809."

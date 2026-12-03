@@ -1,5 +1,6 @@
 ---
 name: "Apple2CoCo"
+section: "Applications"
 category: "Dev tools"
 type: "Software"
 description: "Apple II emulator that runs on the CoCo."

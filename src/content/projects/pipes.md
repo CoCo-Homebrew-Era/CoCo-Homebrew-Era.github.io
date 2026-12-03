@@ -1,5 +1,6 @@
 ---
 name: "Pipes"
+section: "Games"
 category: "Games"
 type: "Software"
 description: "Puzzle arcade game for CoCo 1/2/3 and Dragon (16K)."

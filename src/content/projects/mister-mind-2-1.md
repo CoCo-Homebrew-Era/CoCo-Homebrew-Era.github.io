@@ -1,5 +1,6 @@
 ---
 name: "Mister Mind 2.1"
+section: "Games"
 category: "Games"
 type: "Software"
 description: "Mastermind-style puzzle."

@@ -1,5 +1,6 @@
 ---
 name: "PyDriveWire"
+section: "Applications"
 category: "Storage"
 type: "Software"
 description: "DriveWire server written in Python."

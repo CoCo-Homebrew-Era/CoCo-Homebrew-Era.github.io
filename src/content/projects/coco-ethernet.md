@@ -1,5 +1,6 @@
 ---
 name: "CoCo Ethernet"
+section: "Peripherals"
 category: "Networking"
 type: "Hardware"
 description: "Project to connect a CoCo to Ethernet."

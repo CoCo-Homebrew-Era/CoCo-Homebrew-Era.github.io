@@ -1,5 +1,6 @@
 ---
 name: "Audio Spectrum Analyzer"
+section: "Applications"
 category: "Demos & utilities"
 type: "Software"
 description: "CoCo 3 audio spectrum display (2025)."

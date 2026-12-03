@@ -1,5 +1,6 @@
 ---
 name: "Pop Star Pilot"
+section: "Games"
 category: "Games"
 type: "Software"
 maker: "Nick Marentes"

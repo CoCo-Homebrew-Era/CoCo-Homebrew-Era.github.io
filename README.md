@@ -18,7 +18,8 @@ Copy an existing file in `src/content/projects/`, rename it (lowercase, hyphens)
 ```yaml
 ---
 name: "CoCoSDC"
-category: "Storage"
+section: "Peripherals"     # Games | Applications | OS | Internal hardware | Peripherals | Other
+category: "Storage"       # finer grouping within the section
 type: "Hardware"          # Hardware | Software
 description: "One or two sentences."
 maker: "Darren Atkinson"
@@ -33,6 +34,8 @@ sources:
 
 Write-up goes here.
 ```
+
+Internal hardware goes inside the case (chips, RAM, video boards, keyboards, mods); Peripherals plug in from outside (cartridges, cables, adapters); Other is for whole machines, FPGA cores and reference sites. The six sections are defined in `src/lib/sections.ts`.
 
 The build fails with a clear message if a field is missing or misspelled, so mistakes can't reach the live site.
 

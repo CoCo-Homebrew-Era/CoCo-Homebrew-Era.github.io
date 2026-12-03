@@ -1,5 +1,6 @@
 ---
 name: "CoCo game list"
+section: "Other"
 category: "Archives & references"
 type: "Software"
 description: "Catalogue of every known CoCo game (859 listed as of 2025)."

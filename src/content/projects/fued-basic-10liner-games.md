@@ -1,5 +1,6 @@
 ---
 name: "FUED BASIC 10Liner games"
+section: "Games"
 category: "Games"
 type: "Software"
 description: "CoCo entries in the BASIC 10Liner contest, including 5 Tides at the Purple Oyster Beach and ACK-ACK-REC (both 2025)."

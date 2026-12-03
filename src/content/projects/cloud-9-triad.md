@@ -1,5 +1,6 @@
 ---
 name: "Cloud-9 Triad"
+section: "Internal hardware"
 category: "Memory & CPU"
 type: "Hardware"
 description: "512K SRAM memory upgrade for the CoCo 3."

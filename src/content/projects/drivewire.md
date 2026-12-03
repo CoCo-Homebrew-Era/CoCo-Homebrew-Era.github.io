@@ -1,5 +1,6 @@
 ---
 name: "DriveWire"
+section: "Applications"
 category: "Storage"
 type: "Software"
 description: "Virtual disks, printer and networking served from a PC over the CoCo's bit-banger serial port; DW4 added a Java server."

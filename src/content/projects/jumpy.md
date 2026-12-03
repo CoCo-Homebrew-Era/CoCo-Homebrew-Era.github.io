@@ -1,5 +1,6 @@
 ---
 name: "Jumpy"
+section: "Games"
 category: "Games"
 type: "Software"
 description: "Doodle Jump clone for the CoCo, with support for the CoCo PSG sound cartridge."

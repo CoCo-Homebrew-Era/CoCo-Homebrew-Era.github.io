@@ -1,5 +1,6 @@
 ---
 name: "Quest for Fire (CoCo port)"
+section: "Games"
 category: "Games"
 type: "Software"
 description: "Port of a Sanyo/CIP game (2025)."

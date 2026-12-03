@@ -1,5 +1,6 @@
 ---
 name: "Demon Fire"
+section: "Games"
 category: "Games"
 type: "Software"
 description: "Released 2025."

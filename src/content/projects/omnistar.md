@@ -1,5 +1,6 @@
 ---
 name: "Omnistar"
+section: "Games"
 category: "Games"
 type: "Software"
 description: "Puzzle game for the CoCo 3 with an RGB monitor."

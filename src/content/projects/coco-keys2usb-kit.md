@@ -1,5 +1,6 @@
 ---
 name: "CoCo Keys2USB kit"
+section: "Peripherals"
 category: "Peripherals & I/O"
 type: "Hardware"
 description: "PCB and microcontroller kit that turns a CoCo 2/3 keyboard into a USB keyboard."

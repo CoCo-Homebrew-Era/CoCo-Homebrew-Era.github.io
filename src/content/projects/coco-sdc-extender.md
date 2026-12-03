@@ -1,5 +1,6 @@
 ---
 name: "CoCo SDC Extender"
+section: "Peripherals"
 category: "Storage"
 type: "Hardware"
 description: "Companion board for the CoCoSDC adding 512K RAM, 512K flash and an OPL3 stereo sound chip."

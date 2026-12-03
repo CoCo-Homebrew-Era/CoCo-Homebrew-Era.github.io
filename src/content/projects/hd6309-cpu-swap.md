@@ -1,5 +1,6 @@
 ---
 name: "HD6309 CPU swap"
+section: "Internal hardware"
 category: "Memory & CPU"
 type: "Hardware"
 description: "Drop-in Hitachi 6309 replacement for the 6809; NitrOS-9 and some new games use its native mode."

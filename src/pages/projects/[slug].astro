@@ -2,6 +2,7 @@
 import Base from '../../layouts/Base.astro';
 import { getCollection, render } from 'astro:content';
 import { url, statusClass, REPO_URL, makerSlug } from '../../lib/url';
+import { sectionSlug } from '../../lib/sections';
 import refLinks from '../../data/reference-links.json';
 
 export async function getStaticPaths() {
@@ -39,12 +40,13 @@ const refs = [
 const yearText = d.year ? (d.yearConfidence === 'approx.' ? `c. ${d.year}` : String(d.year)) : 'Unknown';
 ---
 <Base title={d.name} description={d.description}>
-  <p><a href={url('/')}>← Catalogue</a></p>
+  <p><a href={url(`/${sectionSlug(d.section)}/`)}>← {d.section}</a></p>
   <h1>{d.name}</h1>
   <p class="lede">{d.description}</p>
 
   <dl class="facts">
     <dt>Status</dt><dd><span class={`status ${statusClass(d.status)}`}>{d.status}</span></dd>
+    <dt>Section</dt><dd><a href={url(`/${sectionSlug(d.section)}/`)}>{d.section}</a></dd>
     <dt>Category</dt><dd>{d.category} ({d.type})</dd>
     <dt>Maker</dt><dd>{d.maker ?? 'Unknown'}{d.makers.length > 0 && (
       <div class="approx">More from {d.makers.map((m, i) => <>{i > 0 && (i === d.makers.length - 1 ? ' and ' : ', ')}<a href={url(`/makers/#${makerSlug(m)}`)}>{m}</a></>)}</div>

@@ -1,5 +1,6 @@
 ---
 name: "Glenside IDE controller"
+section: "Peripherals"
 category: "Storage"
 type: "Hardware"
 description: "IDE hard drive controller cartridge."
