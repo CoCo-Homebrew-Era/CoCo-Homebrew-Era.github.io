@@ -2,6 +2,7 @@
 import Base from '../../layouts/Base.astro';
 import { getCollection, render } from 'astro:content';
 import { url, statusClass, REPO_URL } from '../../lib/url';
+import refLinks from '../../data/reference-links.json';
 
 export async function getStaticPaths() {
   const projects = await getCollection('projects');
@@ -17,6 +18,24 @@ const related = (await getCollection('news'))
   .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
 const editUrl = `${REPO_URL}/edit/main/src/content/projects/${project.id}.md`;
 const correctionUrl = `${REPO_URL}/issues/new?template=correction.yml&title=${encodeURIComponent('Correction: ' + d.name)}`;
+// Links to the big community references. A value counts as "present" when the
+// project has a page, a mention or files there; those are shown as links.
+const PRESENT = ['Own page', 'Mentioned', 'Yes', 'Related (Mini-MPI manual only)'];
+const exact = (refLinks as Record<string, Record<string, string>>)[project.id] ?? {};
+const refs = [
+  {
+    label: 'CoCopedia', value: d.cocopedia,
+    href: exact.cocopedia ?? `https://www.cocopedia.com/wiki/index.php?search=${encodeURIComponent(d.name)}`,
+  },
+  {
+    label: 'Color Computer Archive', value: d.cca,
+    href: exact.cca ?? (d.category === 'Games' ? 'https://colorcomputerarchive.com/repo/Disks/Games/' : 'https://colorcomputerarchive.com/'),
+  },
+  {
+    label: "Curtis Boyle's game list", value: d.boyle,
+    href: exact.boyle ?? 'https://lcurtisboyle.com/nitros9/coco_game_list.html',
+  },
+].filter((r) => r.value && !['Not checked', 'n/a'].includes(r.value) && !r.value.startsWith('n/a'));
 const yearText = d.year ? (d.yearConfidence === 'approx.' ? `c. ${d.year}` : String(d.year)) : 'Unknown';
 ---
 <Base title={d.name} description={d.description}>
@@ -29,9 +48,12 @@ const yearText = d.year ? (d.yearConfidence === 'approx.' ? `c. ${d.year}` : Str
     <dt>Category</dt><dd>{d.category} ({d.type})</dd>
     <dt>Maker</dt><dd>{d.maker ?? 'Unknown'}</dd>
     <dt>First released</dt><dd>{yearText}{d.yearConfidence !== 'confirmed' && d.year ? ' (approximate)' : ''}{d.yearNote && <span class="approx"> — {d.yearNote}</span>}</dd>
-    {d.cocopedia && d.cocopedia !== 'Not checked' && <><dt>CoCopedia</dt><dd>{d.cocopedia}</dd></>}
-    {d.cca && d.cca !== 'Not checked' && <><dt>Color Computer Archive</dt><dd>{d.cca}</dd></>}
-    {d.boyle && !['n/a','Not checked'].includes(d.boyle) && <><dt>Curtis Boyle's game list</dt><dd>{d.boyle}</dd></>}
+    {refs.map((r) => (
+      <>
+        <dt>{r.label}</dt>
+        <dd>{PRESENT.includes(r.value!) ? <a href={r.href}>{r.value}</a> : r.value}</dd>
+      </>
+    ))}
   </dl>
 
   {hasBody ? <Content /> : (
