@@ -5,7 +5,7 @@ import { url } from '../lib/url';
 import { SECTIONS } from '../lib/sections';
 
 const projects = await getCollection('projects');
-const news = (await getCollection('news')).sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf()).slice(0, 3);
+const news = (await getCollection('news')).sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf()).slice(0, 7);
 const count = (name: string) => projects.filter((p) => p.data.section === name).length;
 ---
 <Base>
@@ -26,6 +26,7 @@ const count = (name: string) => projects.filter((p) => p.data.section === name).
           </li>
         ))}
       </ul>
+      <p><a href={url('/news/')}>All news →</a></p>
     </section>
   )}
 
