@@ -10,7 +10,7 @@ makers:
   - "FujiNet team"
 year: 2024
 yearConfidence: "confirmed"
-yearNote: "Official CoCo support in FujiNet firmware 1.4 (2024); prototypes earlier."
+yearNote: "Official CoCo support in FujiNet firmware 1.4 (August 2024); prototypes earlier."
 status: "Active"
 cocopedia: "No page"
 cca: "Yes"
@@ -18,6 +18,12 @@ boyle: "n/a"
 sources:
   - "https://fujinet.online/?p=3426"
   - "https://fujinetwifi.github.io/fujinet-docs"
+  - "https://fujinet.online/2025/04/02/fujinet-firmware-1-5-released/"
+  - "https://fujinet.online/2026/05/02/fujinet-firmware-1-6-0-released/"
+  - "https://fujinet.online/2026/06/19/fujinet-firmware-1-6-1-released/"
+  - "https://fujinet.online/2026/11/15/fujiblast-now-available-in-lobby/"
+  - "https://github.com/FujiNetWIFI/fujinet-hardware/tree/master/Coco"
+  - "https://retropolis.com.br/2026/01/26/wi-fi-pro-trs-color-cp400-e-cia-ltda-temos/"
 ---
 
 FujiNet is an open-source WiFi device for 8-bit computers. It started on the Atari and now also supports the Apple II, Coleco Adam, Commodore machines and the Color Computer. On the CoCo it plugs into the cartridge port and runs a short cable to the serial port.
@@ -30,4 +36,24 @@ It gives a CoCo:
 
 The CoCo version uses the DriveWire protocol, so it works with Disk BASIC and NitrOS-9 alike. Owners report booting OS-9 and NitrOS-9 straight from TNFS servers. The configuration screen loads instantly from the cartridge.
 
-Prototype hardware came first. Official CoCo support arrived in FujiNet firmware 1.4 in 2024, along with a cartridge version built on the ESP32-S3. Firmware 1.5 followed in April 2025. Ready-made units have been sold on Tindie.
+Prototype hardware came first. Official CoCo support arrived in FujiNet firmware 1.4 in 2024, along with a cartridge version built on the ESP32-S3. Firmware 1.5 followed in April 2025. Ready-made units have been sold on Tindie, and the hardware design files are in the [fujinet-hardware repository](https://github.com/FujiNetWIFI/fujinet-hardware/tree/master/Coco).
+
+## Firmware 1.6
+
+Firmware 1.6.0 (May 2026) brought a large set of CoCo changes:
+
+- Dragon support
+- file copy, and the Lobby command, now working in the configuration program
+- scrolling display of long file and directory names in the configuration program
+- full clock functions
+- fixes to WiFi connection and saved network settings, DriveWire disk counts, and file handle leaks in long sessions
+
+Firmware 1.6.1 (June 2026) followed with what the release notes call "tons of bugfixes" for the CoCo.
+
+## Games in the Lobby
+
+FujiNet's Lobby lists online multiplayer games across all its platforms. Games there that support the CoCo 1, 2 and 3 include FujiBlast, added in November 2026.
+
+## Brazilian batch
+
+In January 2026 Retrópolis reported a group buy for Brazilian TRS-Color and CP 400 owners, with Maurício Matte organising it and Victor Trucco building the cartridges. It had enough buyers to go ahead.
