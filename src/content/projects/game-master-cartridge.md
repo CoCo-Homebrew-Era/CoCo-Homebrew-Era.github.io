@@ -17,6 +17,8 @@ boyle: "n/a"
 sources:
   - "https://www.cocopedia.com/wiki/Game_Master_Cart"
   - "https://www.vintageisthenewold.com/game-master-cartridge-enables-better-games-for-coco"
+  - "https://thecoconation.com/the-coco-nation-news-stories-for-episode-491-november-14-2026-nov-7-13/"
+  - "https://thecoconation.com/the-coco-nation-news-stories-for-episode-493-november-28-2026-nov-21-27/"
 ---
 
 The Game Master Cartridge (GMC) is John Linville's game-cartridge platform for the Color Computer. It was previewed in the Glenside club newsletter in winter 2017; CoCopedia dates it to February 2018.
@@ -31,3 +33,8 @@ Games and tools that use the GMC include:
 - a CoCo chiptunes player
 
 [XRoar](../xroar/) emulates the GMC, sound chip included.
+
+## Latest news
+
+- Mid-November 2026: Guillaume Major's updated CoCo 3 Sierra games added Game Master Cartridge music and sound.
+- Late November 2026: John Linville previewed PSGlib, a sound library for the cartridge that is still in progress.

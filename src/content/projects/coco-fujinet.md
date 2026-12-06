@@ -24,6 +24,9 @@ sources:
   - "https://fujinet.online/2026/11/15/fujiblast-now-available-in-lobby/"
   - "https://github.com/FujiNetWIFI/fujinet-hardware/tree/master/Coco"
   - "https://retropolis.com.br/2026/01/26/wi-fi-pro-trs-color-cp400-e-cia-ltda-temos/"
+  - "https://thecoconation.com/the-coco-nation-news-stories-for-episode-490-november-7-2026-oct-31-nov-6/"
+  - "https://thecoconation.com/the-coco-nation-news-stories-for-episode-492-november-21-2026-nov-14-20/"
+  - "https://thecoconation.com/the-coco-nation-news-stories-for-episode-493-november-28-2026-nov-21-27/"
 ---
 
 FujiNet is an open-source WiFi device for 8-bit computers. It started on the Atari and now also supports the Apple II, Coleco Adam, Commodore machines and the Color Computer. On the CoCo it plugs into the cartridge port and runs a short cable to the serial port.
@@ -57,3 +60,8 @@ FujiNet's Lobby lists online multiplayer games across all its platforms. Games t
 ## Brazilian batch
 
 In January 2026 Retrópolis reported a group buy for Brazilian TRS-Color and CP 400 owners, with Maurício Matte organising it and Victor Trucco building the cartridges. It had enough buyers to go ahead.
+
+## Latest news
+
+- Early November 2026: FujiNet is dropping its Google Drive, Gmail and Calendar services because of their cost. FujiNet Blackjack by Rich Stephens came out for the CoCo 1/2 and CoCo 3.
+- Late November 2026: FujiBarrage, a multiplayer artillery game for up to 10 players, came out for the CoCo 1/2 and CoCo 3.

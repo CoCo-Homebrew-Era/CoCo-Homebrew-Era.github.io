@@ -20,6 +20,8 @@ sources:
   - "https://www.cocopedia.com/wiki/DriveWire"
   - "https://github.com/boisy/drivewire"
   - "https://hathaway3.github.io/DriveWire/"
+  - "https://github.com/DrPitre/DriveWire"
+  - "https://thecoconation.com/the-coco-nation-news-stories-for-episode-490-november-7-2026-oct-31-nov-6/"
 ---
 
 DriveWire lets a Color Computer use a modern computer as its disk drive. A server program on the PC holds virtual disk images, and the CoCo reads and writes them over its built-in serial ("bit-banger") port. No floppy hardware is needed.
@@ -29,3 +31,7 @@ DriveWire began in 2003, when working floppy drives were getting scarce. Boisy P
 The protocol now has several independent servers, including Mike Furman's Python [PyDriveWire](../pydrivewire/), and it reaches beyond the serial port. The [Becker Port](../becker-port/) lets emulators and FPGA machines talk DriveWire at high speed, and [CoCo-FujiNet](../coco-fujinet/) uses the DriveWire protocol over WiFi. [NitrOS-9](../nitros-9/) has DriveWire drivers, so the whole operating system can boot and run from virtual disks.
 
 The official DriveWire repository moved to GitHub in 2023.
+
+## Latest news
+
+- Early November 2026: Boisy Pitre added a Remote File Manager that lets NitrOS-9 run files straight from the host computer, and the DriveWire desktop server now runs on Windows, Mac and Linux. The Swift server reached v0.2.0-rc.3 on 15 November.

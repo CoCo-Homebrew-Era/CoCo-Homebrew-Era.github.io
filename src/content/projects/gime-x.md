@@ -17,6 +17,7 @@ cca: "Not found"
 boyle: "n/a"
 sources:
   - "https://thezippsterzone.com/2019/03/27/gime-x/"
+  - "https://thecoconation.com/the-coco-nation-news-stories-for-episode-490-november-7-2026-oct-31-nov-6/"
 ---
 
 The GIME-X is an FPGA-based replacement for the CoCo 3's GIME, its custom graphics and memory chip. That matters because original GIMEs are no longer made, so a failed one is hard to replace. Gary Becker, of [CoCo3FPGA](../coco3fpga/), wrote the logic; Ed Snider designed and built the hardware around an Altera Cyclone IV FPGA.
@@ -29,3 +30,7 @@ Beyond replacing the chip, it adds:
 - **memory:** up to 2MB of RAM directly, without a separate memory-management board, and a DMA mode
 
 It plugs into the GIME's socket using a low-profile plug Snider designed with a 3D-printed body. The project page dates from March 2019, with prototypes tested later that year. The [MiSTer CoCo 3 core](../mister-coco-3-core/) supports GIME-X's turbo interface, and Roger Taylor's FPGA clones also aim for GIME-X compatibility.
+
+## Latest news
+
+- Early November 2026: Nine Finger Tom showed a video of what is likely to be the first game made for GIME-X, a clone of Ascent. It needs GIME-X, a 6309 and at least 2 MB, and runs in a true 256-colour mode.
