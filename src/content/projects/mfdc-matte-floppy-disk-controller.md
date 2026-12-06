@@ -32,10 +32,12 @@ The controller uses a WD2793 floppy controller chip and a CPLD, and works with r
 
 ## MFDC-DOS
 
-At first the board ran existing DOS ROMs. On 4 December 2026 Matte released MFDC-DOS 1.0, a DOS written for the controller. It is Disk BASIC 1.1 compatible and adds new features, some of which use the Gotek. The ROM image and an English manual are linked from [Matte's announcement](https://www.facebook.com/groups/2359462640/permalink/10165246574612641/) in the TRS-80 Color Computer (CoCo) Facebook group.
+At first the board ran existing DOS ROMs. On 4 December 2026 Matte released MFDC-DOS 1.0, a DOS written for the controller. It is Disk BASIC 1.1 compatible and adds new features, some of which use the Gotek. Matte's examples: a `LOADM ,F` that loads faster than the normal `LOADM`, and support for 720 KB DSK images on a Gotek. The ROM image and an English manual are linked from [Matte's announcement](https://www.facebook.com/groups/2359462640/permalink/10165246574612641/) in the TRS-80 Color Computer (CoCo) Facebook group.
 
 ## Getting one
 
 The board isn't sold from stock. When Retrópolis wrote it up in December 2025 it was out of stock, with future batches to be made for the WhatsApp and Facebook groups of Clube Color Brasil: interested buyers sign up, get a quote, and a batch is produced.
+
+After the MFDC-DOS release, people in the TRS-80 Color Computer (CoCo) Facebook group asked where to buy a board. On 5 December 2026 Matte replied that he would talk with Victor Trucco and that they might produce another batch. No batch has been announced yet.
 
 Details still to confirm: which machines it has been tested on, and price.
