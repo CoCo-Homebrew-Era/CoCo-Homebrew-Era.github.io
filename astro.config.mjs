@@ -10,4 +10,9 @@ export default defineConfig({
   base: process.env.BASE ?? '/',
   trailingSlash: 'always',
   integrations: [sitemap()],
+  // Old news URLs from before the file names were matched to the post dates.
+  redirects: {
+    '/news/2026-12-02-cocotang/': '/news/2026-12-01-cocotang/',
+    '/news/2026-12-03-cocosdc-2-announced/': '/news/2026-11-29-cocosdc-2-announced/',
+  },
 });
